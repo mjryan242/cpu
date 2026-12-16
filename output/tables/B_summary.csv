@@ -1,0 +1,151 @@
+"spec","series","min_beta","h_at_min","n_sig90_neg","n_sig90_pos","n_sig68_neg","n_sig68_pos","sig90_h","min_nobs","max_k"
+"B baseline","ag_invint",-20.4,5,4,0,5,0,"3,4,5,6",93,44
+"B baseline","ag_activity",-16.58,5,3,0,5,0,"2,3,5",93,44
+"B baseline","ag_export",-12.68,5,2,0,3,0,"5,6",93,44
+"B baseline","ag_conf",-18.57,5,0,0,2,0,"",93,44
+"B baseline","gdp_ag",-5.46,4,1,0,7,0,"2",95,44
+"B baseline","gdp_foodbev",-2.29,6,0,0,1,0,"",95,44
+"B baseline","gdp_forestry",-4.66,3,0,0,1,0,"",95,44
+"B baseline","gdp_fish",-4.85,6,4,0,5,0,"3,4,5,6",95,44
+"B baseline","aff",-4.81,4,2,0,6,0,"2,3",93,44
+"B baseline","aglend",-1.71,5,0,0,1,0,"",93,44
+"Full sample, no COVID control","ag_invint",-21.74,5,4,0,5,0,"3,4,5,6",93,43
+"Full sample, no COVID control","ag_activity",-18.27,5,4,0,5,0,"2,3,4,5",93,43
+"Full sample, no COVID control","ag_export",-14.21,5,4,0,4,0,"3,4,5,6",93,43
+"Full sample, no COVID control","ag_conf",-19.39,3,1,0,3,0,"3",93,43
+"Full sample, no COVID control","gdp_ag",-6.02,4,0,0,7,0,"",95,43
+"Full sample, no COVID control","gdp_foodbev",-1.94,3,0,0,1,0,"",95,43
+"Full sample, no COVID control","gdp_forestry",-4.67,3,0,0,1,0,"",95,43
+"Full sample, no COVID control","gdp_fish",-4.04,6,0,0,6,0,"",95,43
+"Full sample, no COVID control","aff",-4.89,4,2,0,7,0,"2,3",93,43
+"Full sample, no COVID control","aglend",-0.22,1,0,0,0,0,"",93,43
+"No new controls (Phase A)","ag_invint",-20.46,5,5,0,5,0,"2,3,4,5,6",93,27
+"No new controls (Phase A)","ag_activity",-17.41,5,4,0,5,0,"2,3,4,5",93,27
+"No new controls (Phase A)","ag_export",-11.25,5,2,0,5,0,"3,5",93,27
+"No new controls (Phase A)","ag_conf",-23.4,3,1,0,4,0,"3",93,27
+"No new controls (Phase A)","gdp_ag",-6.07,4,2,0,6,0,"2,3",95,27
+"No new controls (Phase A)","gdp_foodbev",-2.01,6,0,0,1,0,"",95,27
+"No new controls (Phase A)","gdp_forestry",-4.73,3,0,0,1,0,"",95,27
+"No new controls (Phase A)","gdp_fish",-3.26,6,1,0,6,0,"2",95,27
+"No new controls (Phase A)","aff",-4.83,3,2,0,6,0,"2,3",93,27
+"No new controls (Phase A)","aglend",-0.2,1,0,0,0,0,"",93,27
+"B no EPU","ag_invint",-20.27,5,4,0,5,0,"3,4,5,6",93,39
+"B no EPU","ag_activity",-16.98,5,4,0,5,0,"2,3,5,6",93,39
+"B no EPU","ag_export",-12.19,5,2,0,4,0,"5,6",93,39
+"B no EPU","ag_conf",-18.28,5,2,0,3,0,"2,3",93,39
+"B no EPU","gdp_ag",-5.87,4,2,0,6,0,"2,3",95,39
+"B no EPU","gdp_foodbev",-2.39,6,0,0,4,0,"",95,39
+"B no EPU","gdp_forestry",-4.69,3,0,0,1,0,"",95,39
+"B no EPU","gdp_fish",-4.63,6,4,0,6,0,"3,4,5,6",95,39
+"B no EPU","aff",-4.89,4,2,0,6,0,"2,3",93,39
+"B no EPU","aglend",-0.9,5,0,0,0,0,"",93,39
+"B no dairy","ag_invint",-19.41,5,4,0,5,0,"3,4,5,6",93,39
+"B no dairy","ag_activity",-15.15,5,3,0,5,0,"2,3,5",93,39
+"B no dairy","ag_export",-10.32,5,0,0,2,0,"",93,39
+"B no dairy","ag_conf",-22.69,5,1,0,3,0,"3",93,39
+"B no dairy","gdp_ag",-5.4,4,1,0,6,0,"2",95,39
+"B no dairy","gdp_foodbev",-2.6,6,0,0,4,0,"",95,39
+"B no dairy","gdp_forestry",-4.9,3,0,0,1,0,"",95,39
+"B no dairy","gdp_fish",-4.16,6,4,0,5,0,"3,4,5,6",95,39
+"B no dairy","aff",-4.79,3,3,0,6,0,"1,2,3",93,39
+"B no dairy","aglend",-0.57,5,0,0,0,0,"",93,39
+"B no drought","ag_invint",-20.42,5,4,0,5,0,"3,4,5,6",93,38
+"B no drought","ag_activity",-16.68,5,4,0,5,0,"2,3,4,5",93,38
+"B no drought","ag_export",-12.48,5,2,0,4,0,"5,6",93,38
+"B no drought","ag_conf",-18.41,5,1,0,3,0,"3",93,38
+"B no drought","gdp_ag",-6,4,2,0,7,0,"2,3",95,38
+"B no drought","gdp_foodbev",-2.33,6,0,0,1,0,"",95,38
+"B no drought","gdp_forestry",-4.2,3,0,0,1,0,"",95,38
+"B no drought","gdp_fish",-4.64,6,4,0,6,0,"3,4,5,6",95,38
+"B no drought","aff",-5.05,4,3,0,7,0,"1,2,3",93,38
+"B no drought","aglend",-1.17,5,0,0,0,0,"",93,38
+"B all-commodity index","ag_invint",-20.89,5,3,0,5,0,"3,5,6",93,44
+"B all-commodity index","ag_activity",-16.96,5,3,0,5,0,"2,3,5",93,44
+"B all-commodity index","ag_export",-13.07,5,2,0,4,0,"5,6",93,44
+"B all-commodity index","ag_conf",-19.09,2,1,0,3,0,"2",93,44
+"B all-commodity index","gdp_ag",-5.85,4,1,0,6,0,"2",95,44
+"B all-commodity index","gdp_foodbev",-2.73,6,0,0,4,0,"",95,44
+"B all-commodity index","gdp_forestry",-4.59,3,0,0,1,0,"",95,44
+"B all-commodity index","gdp_fish",-4.89,6,4,0,5,0,"3,4,5,6",95,44
+"B all-commodity index","aff",-5.02,4,3,0,6,0,"1,2,3",93,44
+"B all-commodity index","aglend",-1.13,5,0,0,0,0,"",93,44
+"B NZD dairy","ag_invint",-19,5,3,0,5,0,"3,4,5",93,44
+"B NZD dairy","ag_activity",-14.92,5,3,0,5,0,"2,3,5",93,44
+"B NZD dairy","ag_export",-11.3,5,1,0,4,0,"5",93,44
+"B NZD dairy","ag_conf",-14.9,5,0,0,1,0,"",93,44
+"B NZD dairy","gdp_ag",-5.2,3,1,0,6,0,"2",95,44
+"B NZD dairy","gdp_foodbev",-2.25,6,0,0,0,0,"",95,44
+"B NZD dairy","gdp_forestry",-5.11,3,0,0,1,0,"",95,44
+"B NZD dairy","gdp_fish",-4.28,6,4,0,6,0,"3,4,5,6",95,44
+"B NZD dairy","aff",-4.52,3,2,0,6,0,"2,3",93,44
+"B NZD dairy","aglend",-1.87,5,0,0,1,0,"",93,44
+"B CPU ordered last","ag_invint",-17.01,5,2,0,6,0,"3,5",93,49
+"B CPU ordered last","ag_activity",-14.48,5,3,0,5,0,"2,3,5",93,49
+"B CPU ordered last","ag_export",-10.83,5,2,0,3,0,"5,6",93,49
+"B CPU ordered last","ag_conf",-10.37,2,0,0,0,0,"",93,49
+"B CPU ordered last","gdp_ag",-5.22,3,0,0,2,0,"",95,49
+"B CPU ordered last","gdp_foodbev",-3.45,6,1,0,6,0,"3",95,49
+"B CPU ordered last","gdp_forestry",-4.2,3,0,0,0,0,"",95,49
+"B CPU ordered last","gdp_fish",-3.38,6,0,0,4,0,"",95,49
+"B CPU ordered last","aff",-4.51,4,2,0,3,0,"2,3",93,49
+"B CPU ordered last","aglend",-3.02,6,0,0,3,0,"",93,49
+"Full sample, no COVID control, CPU ordered last","ag_invint",-19.05,5,3,0,6,0,"3,4,5",93,48
+"Full sample, no COVID control, CPU ordered last","ag_activity",-16.64,5,4,0,5,0,"2,3,4,5",93,48
+"Full sample, no COVID control, CPU ordered last","ag_export",-12.96,5,4,0,4,0,"3,4,5,6",93,48
+"Full sample, no COVID control, CPU ordered last","ag_conf",-14.2,3,0,0,1,0,"",93,48
+"Full sample, no COVID control, CPU ordered last","gdp_ag",-5.96,4,0,0,5,0,"",95,48
+"Full sample, no COVID control, CPU ordered last","gdp_foodbev",-3.11,3,1,0,4,0,"3",95,48
+"Full sample, no COVID control, CPU ordered last","gdp_forestry",-4.23,3,0,0,0,0,"",95,48
+"Full sample, no COVID control, CPU ordered last","gdp_fish",-2.44,6,0,0,4,0,"",95,48
+"Full sample, no COVID control, CPU ordered last","aff",-4.73,4,1,0,5,0,"3",93,48
+"Full sample, no COVID control, CPU ordered last","aglend",-0.62,5,0,0,0,0,"",93,48
+"B + COVID dummy at t","ag_invint",-20.39,5,4,0,5,0,"3,4,5,6",93,45
+"B + COVID dummy at t","ag_activity",-16.87,5,3,0,5,0,"2,3,5",93,45
+"B + COVID dummy at t","ag_export",-12.89,5,2,0,2,0,"5,6",93,45
+"B + COVID dummy at t","ag_conf",-20.93,5,0,0,3,0,"",93,45
+"B + COVID dummy at t","gdp_ag",-6.49,4,2,0,7,0,"2,3",95,45
+"B + COVID dummy at t","gdp_foodbev",-2.59,5,0,0,1,0,"",95,45
+"B + COVID dummy at t","gdp_forestry",-4.69,3,0,0,1,0,"",95,45
+"B + COVID dummy at t","gdp_fish",-5.06,6,4,0,5,0,"3,4,5,6",95,45
+"B + COVID dummy at t","aff",-5.65,4,4,0,6,0,"2,3,4,5",93,45
+"B + COVID dummy at t","aglend",-1.1,5,0,0,0,0,"",93,45
+"B p=4","ag_invint",-18.25,5,4,0,5,0,"3,4,5,6",94,36
+"B p=4","ag_activity",-14.8,5,3,0,3,0,"2,3,5",94,36
+"B p=4","ag_export",-11.12,5,1,0,4,0,"5",94,36
+"B p=4","ag_conf",-16.49,5,0,0,3,0,"",94,36
+"B p=4","gdp_ag",-4.38,3,0,0,6,0,"",96,36
+"B p=4","gdp_foodbev",-2.53,4,1,0,4,0,"4",96,36
+"B p=4","gdp_forestry",-5.27,3,0,0,3,0,"",96,36
+"B p=4","gdp_fish",-3.89,4,3,0,4,0,"3,4,6",96,36
+"B p=4","aff",-4.02,3,2,0,6,0,"2,3",94,36
+"B p=4","aglend",0,5,0,0,0,0,"",94,36
+"B p=6","ag_invint",-20.6,5,4,0,4,0,"3,4,5,6",92,52
+"B p=6","ag_activity",-12.62,5,1,0,5,0,"3",92,52
+"B p=6","ag_export",-11.96,6,0,0,2,0,"",92,52
+"B p=6","ag_conf",-20.44,5,0,0,2,0,"",92,52
+"B p=6","gdp_ag",-7.5,4,1,0,5,0,"2",94,52
+"B p=6","gdp_foodbev",-1.93,4,0,0,0,0,"",94,52
+"B p=6","gdp_forestry",-5.25,3,0,0,1,0,"",94,52
+"B p=6","gdp_fish",-5.29,6,4,0,5,0,"3,4,5,6",94,52
+"B p=6","aff",-6.83,4,2,0,6,0,"2,3",92,52
+"B p=6","aglend",-0.95,5,0,0,0,0,"",92,52
+"B HC1","ag_invint",-20.4,5,5,0,5,0,"2,3,4,5,6",93,44
+"B HC1","ag_activity",-16.58,5,5,0,6,0,"2,3,4,5,6",93,44
+"B HC1","ag_export",-12.68,5,3,0,4,0,"3,5,6",93,44
+"B HC1","ag_conf",-18.57,5,3,0,3,0,"2,3,5",93,44
+"B HC1","gdp_ag",-5.46,4,3,0,7,0,"1,2,3",95,44
+"B HC1","gdp_foodbev",-2.29,6,0,0,5,0,"",95,44
+"B HC1","gdp_forestry",-4.66,3,0,0,1,1,"",95,44
+"B HC1","gdp_fish",-4.85,6,4,0,6,0,"3,4,5,6",95,44
+"B HC1","aff",-4.81,4,5,0,7,0,"1,2,3,4,5",93,44
+"B HC1","aglend",-1.71,5,0,0,2,0,"",93,44
+"B detrended CPU","ag_invint",-14.02,5,4,0,5,0,"2,3,4,5",93,44
+"B detrended CPU","ag_activity",-11.8,5,4,0,5,0,"2,3,5,6",93,44
+"B detrended CPU","ag_export",-9.34,5,2,0,4,0,"5,6",93,44
+"B detrended CPU","ag_conf",-14.79,5,0,0,2,0,"",93,44
+"B detrended CPU","gdp_ag",-3.79,3,1,0,4,0,"2",95,44
+"B detrended CPU","gdp_foodbev",-0.76,4,0,0,0,0,"",95,44
+"B detrended CPU","gdp_forestry",-3.54,3,0,0,1,0,"",95,44
+"B detrended CPU","gdp_fish",-4.54,6,4,0,6,0,"3,4,5,6",95,44
+"B detrended CPU","aff",-3.54,3,3,0,5,0,"1,2,3",93,44
+"B detrended CPU","aglend",-1.88,5,0,0,2,0,"",93,44

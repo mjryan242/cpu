@@ -1,0 +1,29 @@
+# Licensed ANZ data (Business Outlook survey, commodity price index) -- not redistributable
+data/panel.csv
+data/panel_b.csv
+output/*.rds
+
+# Internal results memos and superseded outputs
+results_memo_*.md
+_superseded/
+
+# Build artefacts
+paper_overleaf.zip
+paper_preview.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+paper/*.pdf
+
+# R / OS
+.Rhistory
+.RData
+.Rproj.user/
+~$*
+Thumbs.db
+desktop.ini

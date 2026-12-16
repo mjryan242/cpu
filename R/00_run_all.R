@@ -1,0 +1,16 @@
+# 00_run_all.R -- rebuild everything from Sophie's source spreadsheets.
+# Run from the ajare_rebuild/ folder:  Rscript R/00_run_all.R
+
+stopifnot(file.exists(file.path("R", "lp_functions.R")))
+for (d in c("data", "output", file.path("output", "figures"), file.path("output", "tables")))
+  dir.create(d, showWarnings = FALSE)
+
+source(file.path("R", "01_build_panel.R"), echo = FALSE)
+source(file.path("R", "02_replicate.R"),   echo = FALSE)
+source(file.path("R", "03_gating.R"),      echo = FALSE)
+source(file.path("R", "04_phaseB.R"),      echo = FALSE)
+source(file.path("R", "05_fig_covid_control.R"), echo = FALSE)
+source(file.path("R", "06_fig_cpu_index.R"),   echo = FALSE)
+
+writeLines(capture.output(sessionInfo()), file.path("output", "sessionInfo.txt"))
+cat("\nDone. Figures in output/figures, tables in output/tables.\n")
