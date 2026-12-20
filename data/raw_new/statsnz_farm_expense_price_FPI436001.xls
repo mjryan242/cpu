@@ -1,0 +1,1296 @@
+<html xmlns:x="urn:schemas-microsoft-com:office:excel">
+	<head>
+		<meta http-equiv="Content-Type" content="charset=windows-1252" />
+		<!--[if gte mso 9]>
+		<xml>
+			<x:ExcelWorkbook>
+				<x:ExcelWorksheets>
+					<x:ExcelWorksheet>
+						<x:Name>matrix</x:Name>
+						<x:WorksheetOptions>
+							<x:Print>
+								<x:ValidPrinterInfo/>
+							</x:Print>
+						</x:WorksheetOptions>
+					</x:ExcelWorksheet>
+				</x:ExcelWorksheets>
+			</x:ExcelWorkbook>
+		</xml>
+		<![endif]-->
+	</head>
+	<body>
+		<style>
+			.stub1 {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+				vertical-align:middle;
+			}
+			.headfirst {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+			}
+			.headlast {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+			}
+			.headmid {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+			}
+			.title
+				mso-style-parent:style0;
+				text-align:left;
+			}
+		</style>
+<table class="pxtable" cellpadding="0" cellspacing="0" border="0">
+	<tr>
+		<th colspan="5">Farm expense price index - Expense categories -  (Base Dec 2013 = 1000) (Qrtly-Mar/Jun/Sep/Dec)</th>
+	</tr>
+	<tr>
+		<td class="headfirst" colspan="1" rowspan="1">&nbsp;</td>
+		<th class="headfirst" colspan="1">Sheep, beef, and grain farms - Fertiliser</th>
+		<th class="headfirst" colspan="1">All farms - Fertiliser</th>
+		<th class="headfirst" colspan="1">All farms - Fertiliser, lime and seeds</th>
+		<th class="headfirst" colspan="1">All farms - ALL INPUTS INCLUDING LIVESTOCK</th>
+	</tr>
+	<tr>
+		<td class="stub1">1982Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">463.699300</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">462.771902</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">464.162999</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">460.917104</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">456.280112</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">455.816412</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">460.453405</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">485.956866</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">500.331545</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">521.198014</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">530.471999</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">600.954293</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">581.942622</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">585.652216</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">585.652216</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">622.748160</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">620.429664</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">624.139258</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">628.312552</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">625.530356</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">630.167349</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">626.921454</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">625.530356</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">622.284461</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">624.602957</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">648.251622</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">678.392076</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">722.443510</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">725.225705</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">716.879118</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">713.633223</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">715.488020</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">712.242126</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">714.096922</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">717.806517</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">714.096922</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">715.951720</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">710.851028</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">710.387328</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">722.907209</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">725.689405</td>
+		<td style="white-space: nowrap;">632.511069</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">727.866473</td>
+		<td style="white-space: nowrap;">640.733713</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">728.592163</td>
+		<td style="white-space: nowrap;">646.426312</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">735.849057</td>
+		<td style="white-space: nowrap;">647.058824</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">728.592163</td>
+		<td style="white-space: nowrap;">637.571158</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">711.901306</td>
+		<td style="white-space: nowrap;">636.306135</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">713.352685</td>
+		<td style="white-space: nowrap;">634.408602</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">708.272859</td>
+		<td style="white-space: nowrap;">636.938646</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">707.547170</td>
+		<td style="white-space: nowrap;">643.896268</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">706.821480</td>
+		<td style="white-space: nowrap;">649.588868</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">708.272859</td>
+		<td style="white-space: nowrap;">650.221379</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">697.387518</td>
+		<td style="white-space: nowrap;">644.528779</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">697.387518</td>
+		<td style="white-space: nowrap;">643.896268</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">692.307692</td>
+		<td style="white-space: nowrap;">643.896268</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">689.404935</td>
+		<td style="white-space: nowrap;">643.896268</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">674.891147</td>
+		<td style="white-space: nowrap;">652.751423</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">673.439768</td>
+		<td style="white-space: nowrap;">656.546490</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">672.714078</td>
+		<td style="white-space: nowrap;">654.648956</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">672.714078</td>
+		<td style="white-space: nowrap;">650.221379</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">670.537010</td>
+		<td style="white-space: nowrap;">653.383934</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">675.616836</td>
+		<td style="white-space: nowrap;">659.076534</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">678.519594</td>
+		<td style="white-space: nowrap;">659.076534</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">679.245283</td>
+		<td style="white-space: nowrap;">662.871600</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">692.307692</td>
+		<td style="white-space: nowrap;">662.239089</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">692.307692</td>
+		<td style="white-space: nowrap;">645.793801</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">684.325109</td>
+		<td style="white-space: nowrap;">643.896268</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">683.599419</td>
+		<td style="white-space: nowrap;">638.203669</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">685.776488</td>
+		<td style="white-space: nowrap;">638.836180</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">681.422351</td>
+		<td style="white-space: nowrap;">646.426312</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">674.891147</td>
+		<td style="white-space: nowrap;">657.179001</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">674.165457</td>
+		<td style="white-space: nowrap;">667.299178</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">684.325109</td>
+		<td style="white-space: nowrap;">681.214421</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">699.564586</td>
+		<td style="white-space: nowrap;">699.557242</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">748.185776</td>
+		<td style="white-space: nowrap;">709.677419</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">752.539913</td>
+		<td style="white-space: nowrap;">722.960152</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">764.150943</td>
+		<td style="white-space: nowrap;">729.917774</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">769.230769</td>
+		<td style="white-space: nowrap;">732.447818</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">769.956459</td>
+		<td style="white-space: nowrap;">743.833017</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">771.407837</td>
+		<td style="white-space: nowrap;">755.218216</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">769.230769</td>
+		<td style="white-space: nowrap;">759.013283</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">770.682148</td>
+		<td style="white-space: nowrap;">759.013283</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">764.876633</td>
+		<td style="white-space: nowrap;">753.953194</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">764.876633</td>
+		<td style="white-space: nowrap;">743.833017</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">763.425254</td>
+		<td style="white-space: nowrap;">740.670462</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">755.442670</td>
+		<td style="white-space: nowrap;">740.670462</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">747.460087</td>
+		<td style="white-space: nowrap;">743.200506</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">753.991292</td>
+		<td style="white-space: nowrap;">753.953194</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">750.362845</td>
+		<td style="white-space: nowrap;">764.073371</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">751.088534</td>
+		<td style="white-space: nowrap;">774.826060</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">762.699565</td>
+		<td style="white-space: nowrap;">783.681214</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">777.939042</td>
+		<td style="white-space: nowrap;">797.596458</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">792.452830</td>
+		<td style="white-space: nowrap;">811.511702</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">790.275762</td>
+		<td style="white-space: nowrap;">814.041746</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">804.789550</td>
+		<td style="white-space: nowrap;">817.204301</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">808.417997</td>
+		<td style="white-space: nowrap;">827.956989</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">814.949202</td>
+		<td style="white-space: nowrap;">832.384567</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">819.303338</td>
+		<td style="white-space: nowrap;">829.222011</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">826.560232</td>
+		<td style="white-space: nowrap;">833.017078</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">835.268505</td>
+		<td style="white-space: nowrap;">843.137255</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">856.313498</td>
+		<td style="white-space: nowrap;">857.685010</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">863.570392</td>
+		<td style="white-space: nowrap;">869.702720</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">902.031930</td>
+		<td style="white-space: nowrap;">878.557875</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">951.378810</td>
+		<td style="white-space: nowrap;">909.550917</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1005.079826</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1040.638607</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">989.114659</td>
+		<td style="white-space: nowrap;">914.611006</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">986.937591</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">983.309144</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">984.760522</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">977.503628</td>
+		<td style="white-space: nowrap;">920.936116</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">967.343977</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">957.184325</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">961.538462</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">954.281568</td>
+		<td style="white-space: nowrap;">966.476913</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">965.166909</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">984.034833</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">995.645864</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">999.274311</td>
+		<td style="white-space: nowrap;">1030.993042</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1002.177068</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1009.433962</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q4</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1009.433962</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q1</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1009.433962</td>
+		<td style="white-space: nowrap;">1004.427577</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q2</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1007.256894</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q3</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">1000.000000</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q4</td>
+		<td style="white-space: nowrap;">1000.000000</td>
+		<td style="white-space: nowrap;">1000.000000</td>
+		<td style="white-space: nowrap;">1000.000000</td>
+		<td style="white-space: nowrap;">1000.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q1</td>
+		<td style="white-space: nowrap;">980.000000</td>
+		<td style="white-space: nowrap;">978.000000</td>
+		<td style="white-space: nowrap;">982.000000</td>
+		<td style="white-space: nowrap;">1009.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q2</td>
+		<td style="white-space: nowrap;">986.000000</td>
+		<td style="white-space: nowrap;">984.000000</td>
+		<td style="white-space: nowrap;">987.000000</td>
+		<td style="white-space: nowrap;">1030.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q3</td>
+		<td style="white-space: nowrap;">947.000000</td>
+		<td style="white-space: nowrap;">936.000000</td>
+		<td style="white-space: nowrap;">950.000000</td>
+		<td style="white-space: nowrap;">1036.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q4</td>
+		<td style="white-space: nowrap;">949.000000</td>
+		<td style="white-space: nowrap;">940.000000</td>
+		<td style="white-space: nowrap;">954.000000</td>
+		<td style="white-space: nowrap;">1037.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q1</td>
+		<td style="white-space: nowrap;">947.000000</td>
+		<td style="white-space: nowrap;">938.000000</td>
+		<td style="white-space: nowrap;">950.000000</td>
+		<td style="white-space: nowrap;">1032.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q2</td>
+		<td style="white-space: nowrap;">952.000000</td>
+		<td style="white-space: nowrap;">941.000000</td>
+		<td style="white-space: nowrap;">953.000000</td>
+		<td style="white-space: nowrap;">1036.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q3</td>
+		<td style="white-space: nowrap;">958.000000</td>
+		<td style="white-space: nowrap;">946.000000</td>
+		<td style="white-space: nowrap;">958.000000</td>
+		<td style="white-space: nowrap;">1028.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q4</td>
+		<td style="white-space: nowrap;">965.000000</td>
+		<td style="white-space: nowrap;">951.000000</td>
+		<td style="white-space: nowrap;">964.000000</td>
+		<td style="white-space: nowrap;">1020.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q1</td>
+		<td style="white-space: nowrap;">952.000000</td>
+		<td style="white-space: nowrap;">931.000000</td>
+		<td style="white-space: nowrap;">945.000000</td>
+		<td style="white-space: nowrap;">1017.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q2</td>
+		<td style="white-space: nowrap;">949.000000</td>
+		<td style="white-space: nowrap;">922.000000</td>
+		<td style="white-space: nowrap;">938.000000</td>
+		<td style="white-space: nowrap;">1019.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q3</td>
+		<td style="white-space: nowrap;">899.000000</td>
+		<td style="white-space: nowrap;">873.000000</td>
+		<td style="white-space: nowrap;">901.000000</td>
+		<td style="white-space: nowrap;">1018.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q4</td>
+		<td style="white-space: nowrap;">902.000000</td>
+		<td style="white-space: nowrap;">873.000000</td>
+		<td style="white-space: nowrap;">903.000000</td>
+		<td style="white-space: nowrap;">1018.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q1</td>
+		<td style="white-space: nowrap;">904.000000</td>
+		<td style="white-space: nowrap;">880.000000</td>
+		<td style="white-space: nowrap;">909.000000</td>
+		<td style="white-space: nowrap;">1023.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q2</td>
+		<td style="white-space: nowrap;">900.000000</td>
+		<td style="white-space: nowrap;">877.000000</td>
+		<td style="white-space: nowrap;">905.000000</td>
+		<td style="white-space: nowrap;">1030.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q3</td>
+		<td style="white-space: nowrap;">872.000000</td>
+		<td style="white-space: nowrap;">849.000000</td>
+		<td style="white-space: nowrap;">885.000000</td>
+		<td style="white-space: nowrap;">1034.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q4</td>
+		<td style="white-space: nowrap;">874.000000</td>
+		<td style="white-space: nowrap;">857.000000</td>
+		<td style="white-space: nowrap;">891.000000</td>
+		<td style="white-space: nowrap;">1043.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q1</td>
+		<td style="white-space: nowrap;">896.000000</td>
+		<td style="white-space: nowrap;">877.000000</td>
+		<td style="white-space: nowrap;">908.000000</td>
+		<td style="white-space: nowrap;">1055.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q2</td>
+		<td style="white-space: nowrap;">891.000000</td>
+		<td style="white-space: nowrap;">871.000000</td>
+		<td style="white-space: nowrap;">904.000000</td>
+		<td style="white-space: nowrap;">1061.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q3</td>
+		<td style="white-space: nowrap;">905.000000</td>
+		<td style="white-space: nowrap;">888.000000</td>
+		<td style="white-space: nowrap;">921.000000</td>
+		<td style="white-space: nowrap;">1073.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q4</td>
+		<td style="white-space: nowrap;">952.000000</td>
+		<td style="white-space: nowrap;">950.000000</td>
+		<td style="white-space: nowrap;">972.000000</td>
+		<td style="white-space: nowrap;">1089.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q1</td>
+		<td style="white-space: nowrap;">961.000000</td>
+		<td style="white-space: nowrap;">958.000000</td>
+		<td style="white-space: nowrap;">976.000000</td>
+		<td style="white-space: nowrap;">1088.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q2</td>
+		<td style="white-space: nowrap;">960.000000</td>
+		<td style="white-space: nowrap;">952.000000</td>
+		<td style="white-space: nowrap;">975.000000</td>
+		<td style="white-space: nowrap;">1087.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q3</td>
+		<td style="white-space: nowrap;">953.000000</td>
+		<td style="white-space: nowrap;">946.000000</td>
+		<td style="white-space: nowrap;">971.000000</td>
+		<td style="white-space: nowrap;">1095.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q4</td>
+		<td style="white-space: nowrap;">955.000000</td>
+		<td style="white-space: nowrap;">947.000000</td>
+		<td style="white-space: nowrap;">970.000000</td>
+		<td style="white-space: nowrap;">1097.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q1</td>
+		<td style="white-space: nowrap;">950.000000</td>
+		<td style="white-space: nowrap;">934.000000</td>
+		<td style="white-space: nowrap;">961.000000</td>
+		<td style="white-space: nowrap;">1096.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q2</td>
+		<td style="white-space: nowrap;">945.000000</td>
+		<td style="white-space: nowrap;">930.000000</td>
+		<td style="white-space: nowrap;">956.000000</td>
+		<td style="white-space: nowrap;">1095.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q3</td>
+		<td style="white-space: nowrap;">921.000000</td>
+		<td style="white-space: nowrap;">911.000000</td>
+		<td style="white-space: nowrap;">944.000000</td>
+		<td style="white-space: nowrap;">1094.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q4</td>
+		<td style="white-space: nowrap;">936.000000</td>
+		<td style="white-space: nowrap;">930.000000</td>
+		<td style="white-space: nowrap;">961.000000</td>
+		<td style="white-space: nowrap;">1095.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q1</td>
+		<td style="white-space: nowrap;">958.000000</td>
+		<td style="white-space: nowrap;">955.000000</td>
+		<td style="white-space: nowrap;">980.000000</td>
+		<td style="white-space: nowrap;">1106.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q2</td>
+		<td style="white-space: nowrap;">993.000000</td>
+		<td style="white-space: nowrap;">993.000000</td>
+		<td style="white-space: nowrap;">1009.000000</td>
+		<td style="white-space: nowrap;">1121.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q3</td>
+		<td style="white-space: nowrap;">1073.000000</td>
+		<td style="white-space: nowrap;">1097.000000</td>
+		<td style="white-space: nowrap;">1094.000000</td>
+		<td style="white-space: nowrap;">1141.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q4</td>
+		<td style="white-space: nowrap;">1144.000000</td>
+		<td style="white-space: nowrap;">1196.000000</td>
+		<td style="white-space: nowrap;">1177.000000</td>
+		<td style="white-space: nowrap;">1175.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q1</td>
+		<td style="white-space: nowrap;">1231.000000</td>
+		<td style="white-space: nowrap;">1305.000000</td>
+		<td style="white-space: nowrap;">1262.000000</td>
+		<td style="white-space: nowrap;">1213.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q2</td>
+		<td style="white-space: nowrap;">1332.000000</td>
+		<td style="white-space: nowrap;">1396.000000</td>
+		<td style="white-space: nowrap;">1337.000000</td>
+		<td style="white-space: nowrap;">1271.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q3</td>
+		<td style="white-space: nowrap;">1432.000000</td>
+		<td style="white-space: nowrap;">1501.000000</td>
+		<td style="white-space: nowrap;">1424.000000</td>
+		<td style="white-space: nowrap;">1312.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q4</td>
+		<td style="white-space: nowrap;">1465.000000</td>
+		<td style="white-space: nowrap;">1534.000000</td>
+		<td style="white-space: nowrap;">1453.000000</td>
+		<td style="white-space: nowrap;">1346.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q1</td>
+		<td style="white-space: nowrap;">1416.000000</td>
+		<td style="white-space: nowrap;">1478.000000</td>
+		<td style="white-space: nowrap;">1409.000000</td>
+		<td style="white-space: nowrap;">1355.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q2</td>
+		<td style="white-space: nowrap;">1366.000000</td>
+		<td style="white-space: nowrap;">1406.000000</td>
+		<td style="white-space: nowrap;">1357.000000</td>
+		<td style="white-space: nowrap;">1364.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q3</td>
+		<td style="white-space: nowrap;">1294.000000</td>
+		<td style="white-space: nowrap;">1324.000000</td>
+		<td style="white-space: nowrap;">1298.000000</td>
+		<td style="white-space: nowrap;">1372.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q4</td>
+		<td style="white-space: nowrap;">1316.000000</td>
+		<td style="white-space: nowrap;">1343.000000</td>
+		<td style="white-space: nowrap;">1312.000000</td>
+		<td style="white-space: nowrap;">1372.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q1</td>
+		<td style="white-space: nowrap;">1344.000000</td>
+		<td style="white-space: nowrap;">1376.000000</td>
+		<td style="white-space: nowrap;">1338.000000</td>
+		<td style="white-space: nowrap;">1371.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q2</td>
+		<td style="white-space: nowrap;">1344.000000</td>
+		<td style="white-space: nowrap;">1375.000000</td>
+		<td style="white-space: nowrap;">1340.000000</td>
+		<td style="white-space: nowrap;">1373.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q3</td>
+		<td style="white-space: nowrap;">1260.000000</td>
+		<td style="white-space: nowrap;">1290.000000</td>
+		<td style="white-space: nowrap;">1279.000000</td>
+		<td style="white-space: nowrap;">1370.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q4</td>
+		<td style="white-space: nowrap;">1304.000000</td>
+		<td style="white-space: nowrap;">1335.000000</td>
+		<td style="white-space: nowrap;">1313.000000</td>
+		<td style="white-space: nowrap;">1370.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q1</td>
+		<td style="white-space: nowrap;">1330.000000</td>
+		<td style="white-space: nowrap;">1362.000000</td>
+		<td style="white-space: nowrap;">1334.000000</td>
+		<td style="white-space: nowrap;">1374.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q2</td>
+		<td style="white-space: nowrap;">1351.000000</td>
+		<td style="white-space: nowrap;">1384.000000</td>
+		<td style="white-space: nowrap;">1351.000000</td>
+		<td style="white-space: nowrap;">1381.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q3</td>
+		<td style="white-space: nowrap;">1434.000000</td>
+		<td style="white-space: nowrap;">1464.000000</td>
+		<td style="white-space: nowrap;">1415.000000</td>
+		<td style="white-space: nowrap;">1402.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q4</td>
+		<td style="white-space: nowrap;">1431.000000</td>
+		<td style="white-space: nowrap;">1468.000000</td>
+		<td style="white-space: nowrap;">1420.000000</td>
+		<td style="white-space: nowrap;">1414.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2026Q1</td>
+		<td style="white-space: nowrap;">1452.000000</td>
+		<td style="white-space: nowrap;">1490.000000</td>
+		<td style="white-space: nowrap;">1440.000000</td>
+		<td style="white-space: nowrap;">1438.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2026Q2</td>
+		<td style="white-space: nowrap;">1555.000000</td>
+		<td style="white-space: nowrap;">1618.000000</td>
+		<td style="white-space: nowrap;">1543.000000</td>
+		<td style="white-space: nowrap;">1492.000000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2026Q3</td>
+		<td style="white-space: nowrap;">1664.000000</td>
+		<td style="white-space: nowrap;">1743.000000</td>
+		<td style="white-space: nowrap;">1649.000000</td>
+		<td style="white-space: nowrap;">1517.000000</td>
+	</tr>
+	<tr>
+		<td class="footnote" colspan="5">
+			<a id="information">
+				<b>Table information:</b>
+			</a>
+			<br />Units:<br />Index, Magnitude = Units<br /><br /><a id="footnotes"><b>Footnotes:</b></a><br /> <br />Symbols:<br />.. figure not available<br />C: Confidential<br />E: Early Estimate<br />P: Provisional<br />R: Revised<br />S: Suppressed<br /><br />Status flags are not displayed<br /><br />Table reference: <br />FPI007AA<br /><br />Last updated:<br />18 November 2026 10:45am<br /><br />Source: Statistics New Zealand<br />Contact: Information Centre<br />Telephone: 0508 525 525<br />Email:<a href="mailto:info@stats.govt.nz">info@stats.govt.nz</a><br /><br /><br /></td>
+	</tr>
+</table>	</body>
+</html>

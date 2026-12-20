@@ -6,11 +6,20 @@ for (d in c("data", "output", file.path("output", "figures"), file.path("output"
   dir.create(d, showWarnings = FALSE)
 
 source(file.path("R", "01_build_panel.R"), echo = FALSE)
+source(file.path("R", "13_build_farm_invest.R"), echo = FALSE)   # farm building consents + fertiliser/tractor imports
 source(file.path("R", "02_replicate.R"),   echo = FALSE)
 source(file.path("R", "03_gating.R"),      echo = FALSE)
 source(file.path("R", "04_phaseB.R"),      echo = FALSE)
 source(file.path("R", "05_fig_covid_control.R"), echo = FALSE)
 source(file.path("R", "06_fig_cpu_index.R"),   echo = FALSE)
+source(file.path("R", "07_narrative.R"),      echo = FALSE)
+source(file.path("R", "08_narrative_ag.R"),   echo = FALSE)
+source(file.path("R", "09_h24.R"),            echo = FALSE)
+source(file.path("R", "10_ag_event_h24.R"),   echo = FALSE)
+source(file.path("R", "11_fx_control.R"),     echo = FALSE)
+source(file.path("R", "12_twi.R"),            echo = FALSE)
+source(file.path("R", "14_farm_invest_lp.R"), echo = FALSE)
+source(file.path("R", "15_fert_price.R"),     echo = FALSE)
 
 writeLines(capture.output(sessionInfo()), file.path("output", "sessionInfo.txt"))
 cat("\nDone. Figures in output/figures, tables in output/tables.\n")

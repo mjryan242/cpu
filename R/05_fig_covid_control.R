@@ -9,7 +9,8 @@ res <- readRDS(file.path("output", "phaseB_results.rds"))
 
 key  <- c("ag_invint", "ag_activity", "ag_export", "gdp_ag")
 labs <- c(ag_invint = "Ag investment intentions (net %)", ag_activity = "Ag own-activity expectations (net %)",
-          ag_export = "Ag export intentions (net %)", gdp_ag = "Agriculture GDP, cumulative (% level)")
+          ag_export = "Ag export intentions (net %)", gdp_ag = "Agriculture GDP, cumulative (% level)",
+          gdp_foodbev = "Food & beverage manufacturing GDP, cumulative (% level)")
 ctl <- "controls: EPU, world dairy prices, GDP, inflation, OCR, drought"
 
 orderings <- list(
@@ -39,18 +40,20 @@ for (o in names(orderings)) {
              ncol = 2, width = 9, height = 13, caption = note)
   save_panel(pair("gdp_ag"), file.path("output", "figures", sprintf("fig_B_aggdp_covid%s.png", sfx)),
              ncol = 2, width = 9, height = 4.2, caption = note)
+  save_panel(pair("gdp_foodbev"), file.path("output", "figures", sprintf("fig_B_foodbev_covid%s.png", sfx)),
+             ncol = 2, width = 9, height = 4.2, caption = note)
   # paper version: no embedded caption (the caption is in paper/main.tex)
   dir.create(file.path("paper", "figures"), recursive = TRUE, showWarnings = FALSE)
   save_panel(unlist(lapply(key, pair), recursive = FALSE),
              file.path("paper", "figures", sprintf("fig_B_covid_control%s.png", sfx)),
              ncol = 2, width = 9, height = 12.5)
 
-  tab <- do.call(rbind, lapply(key, function(s) do.call(rbind, Map(function(v, nm)
+  tab <- do.call(rbind, lapply(c(key, "gdp_foodbev"), function(s) do.call(rbind, Map(function(v, nm)
     cbind(ordering = o, series = s, version = nm, res[[v]][[s]][, c("h", "beta", "se", "lo90", "hi90", "lo68", "hi68", "nobs")]),
     versions, names(versions)))))
   all_tab[[o]] <- tab
   cat(sprintf("\n=== %s: full sample vs baseline, horizons significant (h0-12) ===\n", orderings[[o]]$order_txt))
-  for (s in key) for (nm in names(versions)) { r <- tab[tab$series == s & tab$version == nm, ]
+  for (s in c(key, "gdp_foodbev")) for (nm in names(versions)) { r <- tab[tab$series == s & tab$version == nm, ]
     cat(sprintf("%-12s %-38s trough %7.2f at h%-2d sig90: %-12s sig68: %s\n", s, nm, min(r$beta), r$h[which.min(r$beta)],
                 paste(r$h[r$hi90 < 0 | r$lo90 > 0], collapse = ","), paste(r$h[r$hi68 < 0 | r$lo68 > 0], collapse = ","))) }
 }

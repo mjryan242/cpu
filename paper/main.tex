@@ -7,6 +7,7 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
+\usepackage{placeins}
 \usepackage{booktabs,tabularx}
 \usepackage{setspace}
 \usepackage[authoryear,round]{natbib}
@@ -82,7 +83,9 @@ of uncertainty. In New Zealand, economic and policy uncertainty
 has been associated with weaker economic activity and, in particular,
 investment \citep{ryan2024TODO, ryan2025effect}. Internationally,
 climate policy uncertainty has been linked to lower investment
-and output \citep{gavriilidis2026macroeconomic, basaglia2025climate}. The impact of climate change uncertainty on agriculture is less well studied. Using a rolling Granger Causality test between the two variables, \citep{du2026agricultural} document that climate policy uncertainty has a negative impact on agricultural investment. The bivariate nature of this paper means it is silent on the mechanisms through which climate policy uncertainty impacts on agricultural investment [claude to check].  It is also silent on if this fall in investment ultimately impacts agriculturial output. 
+and output \citep{gavriilidis2026macroeconomic, basaglia2025climate}. The impact of climate policy uncertainty on agriculture is less well studied. \citet{du2026agricultural} apply bootstrap rolling-window Granger causality tests to a bivariate vector autoregression in China's climate policy uncertainty index and agricultural fixed-asset investment, using monthly data for 2012--2024. They find no causality from climate policy uncertainty to agricultural investment over the full sample, but significant effects in some sub-periods, which they characterise as predominantly negative, particularly during periods of policy ambiguity. Because the approach tests for predictive causality between two variables, it does not identify the mechanisms through which climate policy uncertainty affects agricultural investment: the authors discuss real-options and other channels but do not test them. Nor does it examine whether lower investment ultimately affects agricultural output. % CHECK: full-sample result (CPU does not Granger-cause investment, bootstrap p = 0.675) is from
+% Du et al. Table 3 as reported in a summary of the article; confirm against the paper.
+
 
 To investigate these issues, we construct a quarterly newspaper-based
 Climate Policy Uncertainty (CPU) Index for New Zealand covering
@@ -758,6 +761,64 @@ portfolios but their analysis focuses on the consequences of different policy se
 than uncertainty about future policy. The aggregate lending series cannot distinguish changes in
 credit demand from changes in credit supply or debt repayment behaviour.
 
+\subsection{Realised investment and input use}\label{sec:imports}
+
+The survey measures record what farmers intend to do rather than what they spend. To examine whether
+the decline in intentions carries through to realised expenditure, we estimate the baseline
+specification for two measures of farm capital and input purchases constructed from Stats NZ
+Harmonised Trade import statistics: tractors (HS heading 8701) and fertilisers (HS chapter 31).
+Both are largely imported in New Zealand, so imports provide a quarterly measure of purchases that
+is available over the full sample.
+
+The import statistics are reported at cost including insurance and freight (CIF) for a set of
+country groups (APEC, ASEAN, Asia, the European Union, the Gulf Cooperation Council, the OECD and
+South America) rather than as a single all-country total. Because several groups overlap (ASEAN
+lies within Asia, APEC includes seven ASEAN members, and the OECD includes most EU members), we
+construct each series by summing groups that share no members, which gives a lower bound on total
+imports. Of the disjoint combinations available, we use the one with the largest value: OECD +
+ASEAN + GCC for tractors, which is the largest in every quarter and covers the main suppliers
+(Japan, Korea, the United States, the United Kingdom, Turkey and the European Union), and APEC +
+EU + GCC for fertilisers, which is the largest in 80\% of quarters and covers China, Russia,
+Australia, North America, South-East Asia and the Gulf states. The fertiliser series is therefore the sum of imports from APEC, EU and GCC member countries, and the tractor series the sum of imports from OECD, ASEAN and GCC member countries. The alternative aggregations have
+quarterly growth rates that are highly correlated with these (0.98 for tractors and 0.96 for
+fertilisers), and give similar results. Tractor imports are deflated by the consumer price index.
+Fertiliser imports are deflated by the Stats NZ farm expense price index for fertiliser, lime and
+seeds, so that the series approximates import volumes rather than reflecting the large swings in
+world fertiliser prices in 2008 and 2022. Each outcome enters as the cumulative change in its log
+level, $z_{t+h} = 100\,(\ln X_{t+h} - \ln X_{t-1})$, so responses are per cent changes in the
+level. Because the import series are not seasonally adjusted, the regressions add quarter
+dummies; with the outcome measured relative to $t-1$, the seasonal component at each horizon
+depends only on the quarter of the shock, so these dummies absorb it. All other controls, the
+lag structure and inference follow the baseline. The sample for both series ends in 2025Q4.
+
+Figure~\ref{fig:imports} reports the responses. Real tractor imports drift down after a CPU shock,
+reaching roughly 20\% below their pre-shock level after seven quarters and 29--36\% after
+twelve, but the response is imprecise: no horizon is significant at the 90\% level and the average
+over quarters two to five is close to zero ($-1.9\%$, $p = 0.93$). Fertiliser import volumes show
+no systematic response. Both series are volatile at a quarterly frequency (the standard deviation
+of quarterly growth is about 33\% for tractors and 60\% for fertilisers) because imports arrive in
+lumpy shipments, which limits what can be inferred from them. Heading 8701 also includes road
+tractors for semi-trailers, so the tractor series mixes farm machinery with heavy transport
+equipment. We therefore read these results as neither confirming nor contradicting the survey
+evidence: the point estimates for tractors are consistent with deferred machinery purchases, but
+the data are too noisy to establish that realised investment falls.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_D_tractor_fert.png}
+\caption{Responses of tractor and fertiliser imports to a climate policy uncertainty shock}
+\label{fig:imports}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Responses to a one-standard-deviation increase in the CPU index, as cumulative per
+cent changes in the level. Tractor imports: HS 8701, sum of the CIF values of imports from OECD, ASEAN and GCC members,
+deflated by the CPI. Fertiliser import volume: HS chapter 31, sum of the CIF values of imports
+from APEC, EU and GCC member countries (groups with no members in common), deflated by the Stats NZ farm expense price index for fertiliser, lime and seeds. Left
+column: full sample without a COVID-19 control. Right column: baseline with the COVID-19 dummy
+aligned with the outcome date. Specification as in Figure~\ref{fig:main}, with quarter dummies
+added. Dark bands: 68\% confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
+
 \subsection{Robustness}\label{sec:robust}
 
 % TODO: robustness text. CPU ordered last (pooled h=2..5): full sample -- investment
@@ -778,6 +839,56 @@ the outcome date. Dark bands: 68\% confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 
+\paragraph{Exchange rate.} The baseline controls for world dairy prices but not for the exchange
+rate through which they are converted into New Zealand dollar returns. If periods of high CPU
+coincided with exchange-rate movements, the estimated responses could partly reflect changes in
+farm-gate returns rather than uncertainty. We therefore add the quarterly per cent change in the
+Reserve Bank of New Zealand's nominal trade-weighted index (TWI-17), averaged from monthly data,
+to the set of lagged controls. Figure~\ref{fig:twi} shows that the responses of investment
+intentions and own-activity expectations are essentially unchanged. Investment intentions reach a
+trough of $-19.8$ net per cent in quarter five, compared with $-20.4$ in the baseline, and the
+average response over quarters two to five is $-10.7$ ($t = -3.1$), against $-10.4$ ($t = -3.9$)
+in the baseline. Own-activity expectations reach $-16.2$ in quarter five ($-16.6$ in the baseline)
+and remain significant at the 90\% level in quarters two, three and five; the average over
+quarters two to five is $-8.6$ ($t = -2.6$). Using the real TWI instead gives almost identical
+results.
+
+Figure~\ref{fig:twiresp} reports the response of the TWI itself, estimated with the same
+specification and expressed as the cumulative per cent change in its level. The New Zealand
+dollar depreciates by around 3\% within three quarters of a CPU shock and remains 3--5\% lower
+over the following two years. The response is significant at the 68\% level in quarters three to
+six and eight but not at the 90\% level. A depreciation of this kind would raise New Zealand
+dollar returns for exporters and so partly offset the effect of the shock on the agricultural
+sector, rather than account for it.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_B_twi_control.png}
+\caption{Robustness: controlling for the exchange rate}
+\label{fig:twi}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Responses to a one-standard-deviation increase in the CPU index. Left column:
+baseline, as in the right column of Figure~\ref{fig:main}. Right column: baseline with five lags
+of the quarterly per cent change in the RBNZ nominal trade-weighted index (TWI-17) added to the
+controls. Dark bands: 68\% confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_B_twi_response.png}
+\caption{Response of the trade-weighted exchange rate to a climate policy uncertainty shock}
+\label{fig:twiresp}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Cumulative per cent change in the RBNZ nominal trade-weighted index (TWI-17)
+following a one-standard-deviation increase in the CPU index; a negative value is a depreciation of
+the New Zealand dollar. Specification as in Figure~\ref{fig:main}, with the TWI as the outcome.
+Left column: full sample without a COVID-19 control. Right column: baseline with the COVID-19
+dummy aligned with the outcome date. Dark bands: 68\% confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
+
+\FloatBarrier
 % =====================================================================================
 \section{Conclusion}\label{sec:conclusion}
 % =====================================================================================
