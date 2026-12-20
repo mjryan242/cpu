@@ -694,9 +694,11 @@ agricultural sector exposed to evolving climate-policy requirements.
 % ---- Output responses: agriculture, food & beverage manufacturing, total GDP ----------------
 Figure~\ref{fig:gdp} turns from expectations to output. It reports the responses of real GDP in
 agriculture, in food and beverage manufacturing (the main downstream processor of farm output) and
-in the economy as a whole, each measured as the cumulative per cent change in its level (Stats NZ
-production GDP, seasonally adjusted chain volumes). The specification is the baseline; for total
-GDP, which is already one of the controls, the outcome's own lags are the GDP lags in $W$.
+in the economy as a whole, each measured as the cumulative per cent change in its level. The
+industry series are Stats NZ production GDP, seasonally adjusted chain volumes. Total GDP is the
+official Stats NZ production measure of GDP in chain-volume terms, which is not seasonally
+adjusted, so for this outcome the regression adds quarter dummies, as for the import and consent
+series in Section~\ref{sec:imports}. The specification is otherwise the baseline.
 Agriculture GDP falls after a CPU shock, to about 5.5\% below its pre-shock level after three to
 four quarters, and remains around 4--5\% lower until quarter nine before recovering. The 68\% bands
 exclude zero at most horizons up to quarter nine, but the 90\% bands do so only at single horizons
@@ -704,9 +706,10 @@ exclude zero at most horizons up to quarter nine, but the 90\% bands do so only 
 quarters two to five, $-5.0\%$, is not statistically significant ($p = 0.17$). Food and beverage
 manufacturing GDP declines more gradually, by about 2\% over the first year and 4\% by quarter
 nine, but the response is significant only at the 68\% level and only at quarters three and nine
-(average over quarters two to five $-1.8\%$, $p = 0.28$). Total real GDP shows no comparable
-decline: it is about 1\% higher on impact, falls by roughly 1\% at quarters three and four, and is
-never significant at the 90\% level (average over quarters two to five $-0.5\%$, $p = 0.58$). The
+(average over quarters two to five $-1.8\%$, $p = 0.28$). Total real GDP shows a much smaller
+response: it is about 1.5\% higher on impact, falls to roughly 1\% below its pre-shock level at
+quarters three to five and to about 2.4\% below at quarter ten, but it is never significant at the
+90\% level (average over quarters two to five $-0.7\%$, $p = 0.54$). The
 output declines are therefore concentrated in agriculture and, more weakly, in its processing
 industry rather than reflecting a broader economic slowdown, which is consistent with a
 sector-specific channel running through farmers' exposure to climate policy.
@@ -719,7 +722,9 @@ policy uncertainty shock}
 \label{fig:gdp}
 \begin{minipage}{\textwidth}\footnotesize
 \textit{Notes:} Responses to a one-standard-deviation increase in the CPU index, as cumulative per
-cent changes in the level of real GDP (Stats NZ production GDP, seasonally adjusted chain volumes).
+cent changes in the level of real GDP. Agriculture and food and beverage manufacturing: Stats NZ
+production GDP by industry, seasonally adjusted chain volumes. Real GDP: Stats NZ production
+measure of GDP, chain volume, not seasonally adjusted; quarter dummies are added for this outcome.
 Left column: full sample without a COVID-19 control. Right column: baseline with the COVID-19 dummy
 aligned with the outcome date. Specification as in Figure~\ref{fig:main}. Dark bands: 68\%
 confidence intervals; light bands: 90\%.
