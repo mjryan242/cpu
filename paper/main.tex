@@ -439,14 +439,15 @@ higher than in many earlier periods. Overall, the historical movements provide s
 for the constructed CPU measure, with major increases often coinciding with periods of
 substantial climate-policy development or debate.
 
-% [DISS 3.3]  Comparison with EPU (the dissertation's Figure 2 is not included here).
-% TODO: either add a CPU-vs-EPU figure or replace the figure references with statistics.
-% In the estimation panel the correlation between CPU and standardised log NZ EPU is 0.53.
-% Note the dissertation's EPU-news series; the paper uses the policyuncertainty.com NZ EPU.
-One concern is that our approach might pick up general economic policy uncertainty. In fgiure we compare our New Zealand Climate Policy Uncertainty (CPU) index with the Economic Policy
+% [DISS 3.3]  Comparison with EPU. Figure drawn by R/19_fig_cpu_epu.R (both indices standardised
+% in levels; correlation with the log-EPU control used in the LPs is 0.53).
+One concern is that our approach might pick up general economic policy uncertainty. In
+Figure~\ref{fig:cpuepu} we compare our New Zealand Climate Policy Uncertainty (CPU) index with the Economic Policy
 Uncertainty (EPU) index of \cite{ali2022economic} from 2000Q1 to 2025Q4.   Both indices show similar movements, and this is
 clear in the 2016 period and onward, when uncertainty generally rises across both measures.
-However, the timing and magnitude of their fluctuations differ. For example, the EPU index
+However, the timing and magnitude of their fluctuations differ. The two indices have a correlation
+of 0.50 in levels, which largely reflects this common upward movement, but their quarter-to-quarter
+changes are essentially uncorrelated (correlation $-0.03$). For example, the EPU index
 records a substantial increase around 2009 in line with the Global Financial Crisis, while the
 CPU index rises more sharply around 2019 and reaches a particularly high level in 2023. The EPU
 index sees a sharp rise in 2025, while the CPU index does not rise by a similarly large amount.
@@ -460,6 +461,20 @@ economic policy uncertainty but may be capturing uncertainty associated with cli
 developments. While this comparison does not independently establish the index's validity, it is
 useful to see the shared movements and periods of divergence that demonstrate that the measure
 captures a distinct trait of policy uncertainty in New Zealand.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{fig_cpu_vs_epu.png}
+\caption{New Zealand climate policy uncertainty and economic policy uncertainty, 2000Q1--2025Q4}
+\label{fig:cpuepu}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Quarterly. The CPU index is as in Figure~\ref{fig:cpu}. The EPU index is the
+news-based New Zealand Economic Policy Uncertainty index of \citet{ali2022economic}, averaged over
+the months of each quarter. Both series are standardised to a mean of zero and a standard
+deviation of one over 2000Q1--2025Q4. Correlation: 0.50 in levels, $-0.03$ in quarterly changes.
+ETS: Emissions Trading Scheme; ERP: Emissions Reduction Plan; HWEN: He Waka Eke Noa.
+\end{minipage}
+\end{figure}
 
 % =====================================================================================
 \section{Data}\label{sec:data}

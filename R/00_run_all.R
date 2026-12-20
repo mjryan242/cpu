@@ -12,6 +12,7 @@ source(file.path("R", "03_gating.R"),      echo = FALSE)
 source(file.path("R", "04_phaseB.R"),      echo = FALSE)
 source(file.path("R", "05_fig_covid_control.R"), echo = FALSE)
 source(file.path("R", "06_fig_cpu_index.R"),   echo = FALSE)
+source(file.path("R", "19_fig_cpu_epu.R"),     echo = FALSE)   # Figure 2: CPU vs EPU
 source(file.path("R", "07_narrative.R"),      echo = FALSE)
 source(file.path("R", "08_narrative_ag.R"),   echo = FALSE)
 source(file.path("R", "09_h24.R"),            echo = FALSE)
