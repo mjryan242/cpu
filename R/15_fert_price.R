@@ -98,14 +98,7 @@ pt <- rbind(
 write.csv(pt, file.path("output", "tables", "D_fert_price_pooled.csv"), row.names = FALSE)
 cat("\n=== Pooled h2-5 unless stated ===\n"); print(pt, row.names = FALSE, digits = 3)
 
-# ---- paper figure: tractor imports and fertiliser import volume (no embedded caption) ---------------
+# ---- tractor imports (real); the paper figure is drawn by 16_paper_figs.R ---------------------------
 tr_res <- lapply(versions, function(cv) lp1("trac", cv, exog = seas))
-plabs  <- c(trac = "Tractor imports, real (% level)", fert_vol = "Fertiliser import volume (% level)")
-pr <- list(trac = tr_res, fert_vol = fr$fert_vol)
-pairp <- function(s) { yl <- range(unlist(lapply(pr[[s]], function(r) c(r$lo90, r$hi90))))
-  Map(function(r, nm) plot_irf(r, sprintf("%s\n%s", plabs[s], nm)) + coord_cartesian(ylim = yl), pr[[s]], names(versions)) }
-dir.create(file.path("paper", "figures"), recursive = TRUE, showWarnings = FALSE)
-suppressMessages(save_panel(c(pairp("trac"), pairp("fert_vol")), file.path("paper", "figures", "fig_D_tractor_fert.png"),
-                            ncol = 2, width = 9, height = 6.4))
 cat("\n=== Tractor imports (real), h0-12 ===\n")
 for (nm in names(versions)) cat(sprintf("%-38s %s\n", nm, sig(tr_res[[nm]])))

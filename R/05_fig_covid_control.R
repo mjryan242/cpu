@@ -42,9 +42,10 @@ for (o in names(orderings)) {
              ncol = 2, width = 9, height = 4.2, caption = note)
   save_panel(pair("gdp_foodbev"), file.path("output", "figures", sprintf("fig_B_foodbev_covid%s.png", sfx)),
              ncol = 2, width = 9, height = 4.2, caption = note)
-  # paper version: no embedded caption (the caption is in paper/main.tex)
+  # paper version of the CPU-last robustness figure: no embedded caption (the caption is in paper/main.tex).
+  # The headline paper figures (surveys, GDP) are drawn by 16_paper_figs.R.
   dir.create(file.path("paper", "figures"), recursive = TRUE, showWarnings = FALSE)
-  save_panel(unlist(lapply(key, pair), recursive = FALSE),
+  if (o == "last") save_panel(unlist(lapply(key, pair), recursive = FALSE),
              file.path("paper", "figures", sprintf("fig_B_covid_control%s.png", sfx)),
              ncol = 2, width = 9, height = 12.5)
 

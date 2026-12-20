@@ -20,6 +20,7 @@ source(file.path("R", "11_fx_control.R"),     echo = FALSE)
 source(file.path("R", "12_twi.R"),            echo = FALSE)
 source(file.path("R", "14_farm_invest_lp.R"), echo = FALSE)
 source(file.path("R", "15_fert_price.R"),     echo = FALSE)
+source(file.path("R", "16_paper_figs.R"),     echo = FALSE)   # main-text figures 2-4
 
 writeLines(capture.output(sessionInfo()), file.path("output", "sessionInfo.txt"))
 cat("\nDone. Figures in output/figures, tables in output/tables.\n")

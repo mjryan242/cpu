@@ -624,17 +624,16 @@ the unusual conditions during this period.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.92\textwidth]{fig_B_covid_control.png}
-\caption{Responses of agricultural expectations and output to a climate policy uncertainty shock}
+\includegraphics[width=0.92\textwidth]{fig_B_surveys.png}
+\caption{Responses of agricultural expectations to a climate policy uncertainty shock}
 \label{fig:main}
 \begin{minipage}{\textwidth}\footnotesize
 \textit{Notes:} Responses to a one-standard-deviation increase in the CPU index. Left column: full
 sample without a COVID-19 control. Right column: baseline, which adds the COVID-19 alert-level 3--4
 dummy aligned with the outcome date. Lag-augmented local projections with five lags of CPU, EPU,
 world dairy price growth, GDP growth, inflation, the OCR and the outcome; the drought index enters
-contemporaneously and with five lags; HC3 standard errors. Survey balances are in net per cent;
-agriculture GDP is the cumulative per cent change in its level. Dark bands: 68\% confidence
-intervals; light bands: 90\%.
+contemporaneously and with five lags; HC3 standard errors. Survey balances are in net per cent.
+Dark bands: 68\% confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 
@@ -697,6 +696,41 @@ output are not as precise. The distinction between forward-looking indicators an
 economic outcomes is particularly relevant to understanding how uncertainty may influence an
 agricultural sector exposed to evolving climate-policy requirements.
 
+% ---- Output responses: agriculture, food & beverage manufacturing, total GDP ----------------
+Figure~\ref{fig:gdp} turns from expectations to output. It reports the responses of real GDP in
+agriculture, in food and beverage manufacturing (the main downstream processor of farm output) and
+in the economy as a whole, each measured as the cumulative per cent change in its level (Stats NZ
+production GDP, seasonally adjusted chain volumes). The specification is the baseline; for total
+GDP, which is already one of the controls, the outcome's own lags are the GDP lags in $W$.
+Agriculture GDP falls after a CPU shock, to about 5.5\% below its pre-shock level after three to
+four quarters, and remains around 4--5\% lower until quarter nine before recovering. The 68\% bands
+exclude zero at most horizons up to quarter nine, but the 90\% bands do so only at single horizons
+(quarter two in the baseline, quarter nine in the full sample), and the average response over
+quarters two to five, $-5.0\%$, is not statistically significant ($p = 0.17$). Food and beverage
+manufacturing GDP declines more gradually, by about 2\% over the first year and 4\% by quarter
+nine, but the response is significant only at the 68\% level and only at quarters three and nine
+(average over quarters two to five $-1.8\%$, $p = 0.28$). Total real GDP shows no comparable
+decline: it is about 1\% higher on impact, falls by roughly 1\% at quarters three and four, and is
+never significant at the 90\% level (average over quarters two to five $-0.5\%$, $p = 0.58$). The
+output declines are therefore concentrated in agriculture and, more weakly, in its processing
+industry rather than reflecting a broader economic slowdown, which is consistent with a
+sector-specific channel running through farmers' exposure to climate policy.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_B_gdp.png}
+\caption{Responses of agriculture, food and beverage manufacturing and total GDP to a climate
+policy uncertainty shock}
+\label{fig:gdp}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Responses to a one-standard-deviation increase in the CPU index, as cumulative per
+cent changes in the level of real GDP (Stats NZ production GDP, seasonally adjusted chain volumes).
+Left column: full sample without a COVID-19 control. Right column: baseline with the COVID-19 dummy
+aligned with the outcome date. Specification as in Figure~\ref{fig:main}. Dark bands: 68\%
+confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
+
 % ---- Agricultural output: dissertation text (6.3.1) ------------------------------------
 % [DISS 6.3.1]  REFRAME: written for AFF output growth; the paper uses agriculture GDP
 % (cumulative level). The forestry-offset argument applied to the combined AFF series.
@@ -748,10 +782,15 @@ credit demand from changes in credit supply or debt repayment behaviour.
 
 The survey measures record what farmers intend to do rather than what they spend. To examine whether
 the decline in intentions carries through to realised expenditure, we estimate the baseline
-specification for two measures of farm capital and input purchases constructed from Stats NZ
-Harmonised Trade import statistics: tractors (HS heading 8701) and fertilisers (HS chapter 31).
-Both are largely imported in New Zealand, so imports provide a quarterly measure of purchases that
-is available over the full sample.
+specification for three measures of farm capital and input purchases: building consents for farm
+buildings, and imports of tractors (HS heading 8701) and fertilisers (HS chapter 31) from Stats NZ
+Harmonised Trade statistics. Building consents record approved construction of sheds, barns,
+dairy sheds and other farm buildings before work begins, and so are an early indicator of farm
+construction investment. We use the floor area of new farm buildings consented (Stats NZ building
+consents issued, farm buildings), a volume measure that needs no deflator; the value of consents
+combines new buildings and alterations and has no farm-specific construction price deflator.
+Tractors and fertilisers are largely imported in New Zealand, so imports provide a quarterly
+measure of purchases that is available over the full sample.
 
 The import statistics are reported at cost including insurance and freight (CIF) for a set of
 country groups (APEC, ASEAN, Asia, the European Union, the Gulf Cooperation Council, the OECD and
@@ -769,12 +808,25 @@ Fertiliser imports are deflated by the Stats NZ farm expense price index for fer
 seeds, so that the series approximates import volumes rather than reflecting the large swings in
 world fertiliser prices in 2008 and 2022. Each outcome enters as the cumulative change in its log
 level, $z_{t+h} = 100\,(\ln X_{t+h} - \ln X_{t-1})$, so responses are per cent changes in the
-level. Because the import series are not seasonally adjusted, the regressions add quarter
+level. Because the consent and import series are not seasonally adjusted, the regressions add quarter
 dummies; with the outcome measured relative to $t-1$, the seasonal component at each horizon
 depends only on the quarter of the shock, so these dummies absorb it. All other controls, the
-lag structure and inference follow the baseline. The sample for both series ends in 2025Q4.
+lag structure and inference follow the baseline. The import series end in 2025Q4, when the
+deflators end; the consent series runs to 2026Q3.
 
-Figure~\ref{fig:imports} reports the responses. Real tractor imports drift down after a CPU shock,
+Figure~\ref{fig:imports} reports the responses. The floor area of farm buildings consented falls
+with a delay. It is little changed in the first year, falls to 28\% below its pre-shock level at
+quarter six, where the 90\% band excludes zero in both specifications, and remains 12--24\% lower
+through quarter twelve in the baseline, with the 68\% bands excluding zero at quarter four and at
+quarters six to nine. The average response over quarters two to five is small ($-5.9\%$, $p = 0.52$), while
+the average over quarters six to nine is $-19.4\%$ ($p = 0.15$; $-18.8\%$, $p = 0.13$, in the full
+sample). The number of new farm buildings consented shows a similar delayed fall (about 17\% at
+quarter nine), whereas the real value of consents shows no clear response. The timing, with the
+fall in consents following the trough in investment intentions at quarter five, is consistent with
+intentions translating into fewer construction projects once planning lags have passed, although
+the evidence rests on individual horizons rather than on a significant average effect.
+
+Real tractor imports drift down after a CPU shock,
 reaching roughly 20\% below their pre-shock level after seven quarters and 29--36\% after
 twelve, but the response is imprecise: no horizon is significant at the 90\% level and the average
 over quarters two to five is close to zero ($-1.9\%$, $p = 0.93$). Fertiliser import volumes show
@@ -782,18 +834,20 @@ no systematic response. Both series are volatile at a quarterly frequency (the s
 of quarterly growth is about 33\% for tractors and 60\% for fertilisers) because imports arrive in
 lumpy shipments, which limits what can be inferred from them. Heading 8701 also includes road
 tractors for semi-trailers, so the tractor series mixes farm machinery with heavy transport
-equipment. We therefore read these results as neither confirming nor contradicting the survey
-evidence: the point estimates for tractors are consistent with deferred machinery purchases, but
-the data are too noisy to establish that realised investment falls.  [need to add busilding consents]
+equipment. Taken together, the realised measures point in the same direction as the survey
+evidence, most clearly for farm buildings, but they are noisy enough that we do not regard them
+as establishing that realised investment falls.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.92\textwidth]{fig_D_tractor_fert.png}
-\caption{Responses of tractor and fertiliser imports to a climate policy uncertainty shock}
+\includegraphics[width=0.92\textwidth]{fig_D_invest_imports.png}
+\caption{Responses of farm building consents and tractor and fertiliser imports to a climate
+policy uncertainty shock}
 \label{fig:imports}
 \begin{minipage}{\textwidth}\footnotesize
 \textit{Notes:} Responses to a one-standard-deviation increase in the CPU index, as cumulative per
-cent changes in the level. Tractor imports: HS 8701, sum of the CIF values of imports from OECD, ASEAN and GCC members,
+cent changes in the level. Farm building consents: floor area of new farm buildings consented
+(Stats NZ). Tractor imports: HS 8701, sum of the CIF values of imports from OECD, ASEAN and GCC members,
 deflated by the CPI. Fertiliser import volume: HS chapter 31, sum of the CIF values of imports
 from APEC, EU and GCC member countries (groups with no members in common), deflated by the Stats NZ farm expense price index for fertiliser, lime and seeds. Left
 column: full sample without a COVID-19 control. Right column: baseline with the COVID-19 dummy
