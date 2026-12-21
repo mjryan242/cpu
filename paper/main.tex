@@ -583,8 +583,8 @@ policy is set through legislative and electoral processes that unfold over month
 which makes a within-quarter feedback from economic activity to the index unlikely; feedback at
 longer horizons is captured by the lags. The main threat is instead news that moves both CPU and
 agricultural outcomes in the same quarter. We control for drought contemporaneously, and in
-Section~\ref{sec:robust} we reverse the ordering so that EPU, world dairy prices, GDP, inflation
-and the OCR can all respond within the quarter (this is analagous to to climate policy uncertainty being ordered last in an SVAR);  our results are robust to this change. Our approach differs from \citet{gavriilidis2026macroeconomic}, who use
+Section~\ref{sec:robust} we order CPU last, so that it can respond within the quarter to EPU,
+world dairy prices, GDP, inflation and the OCR; our results are robust to this change. Our approach differs from \citet{gavriilidis2026macroeconomic}, who use
 climate policy events as an instrument for exogenous changes in climate policy uncertainty. With
 relatively few distinct policy events in New Zealand over 2000--2025, such an instrument would
 be weak, so we rely on the timing assumption instead.\footnote{Indeed, we tried this approach and we found our instrument to be weak.}
@@ -625,9 +625,9 @@ quarters two to five, $-5.0\%$, is not statistically significant ($p = 0.17$). F
 manufacturing GDP declines more gradually, by about 2\% over the first year and 4\% by quarter
 nine, but the response is significant only at the 68\% level and only at quarters three and nine
 (average over quarters two to five $-1.8\%$, $p = 0.28$). Total real GDP shows a much smaller
-response: it is about 1.5\% higher on impact, falls to roughly 1\% below its pre-shock level at
-quarters three to five and to about 2.4\% below at quarter ten, but it is never significant at the
-90\% level (average over quarters two to five $-0.7\%$, $p = 0.54$). The
+response: it is about 1\% higher on impact, falls to a little over 1\% below its pre-shock level at
+quarters three and four and to about 1.9\% below at quarter ten, but it is never significant at the
+90\% level (average over quarters two to five $-0.7\%$, $p = 0.43$). The
 output declines are therefore concentrated in agriculture and, more weakly, in its processing
 industry rather than reflecting a broader economic slowdown, which is consistent with a
 sector-specific channel running through farmers' exposure to climate policy.
@@ -645,7 +645,7 @@ policy uncertainty shock}
 \textit{Notes:} Responses to a one-standard-deviation increase in the CPU index, as cumulative per
 cent changes in the level of real GDP. Agriculture and food and beverage manufacturing: Stats NZ
 production GDP by industry, seasonally adjusted chain volumes. Real GDP: Stats NZ production
-measure of GDP, chain volume, not seasonally adjusted; quarter dummies are added for this outcome.
+measure of GDP, seasonally adjusted chain volume.
 Left column: full sample without a COVID-19 control. Right column: baseline with the COVID-19 dummy
 aligned with the outcome date. Specification as in Figure~\ref{fig:main}. Dark bands: 68\%
 confidence intervals; light bands: 90\%.

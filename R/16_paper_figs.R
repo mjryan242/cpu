@@ -2,7 +2,7 @@
 # Main-text figures for the paper (no embedded captions; captions are in paper/main.tex):
 #   fig_B_surveys.png      Figure 2: investment intentions, own-activity expectations, export intentions
 #   fig_B_gdp.png          Figure 3: agriculture GDP, food & beverage manufacturing GDP, total real GDP
-#                          (total GDP: official Stats NZ GDP(P), chain volume, not seasonally adjusted -> quarter dummies)
+#                          (total GDP: official Stats NZ GDP(P), chain volume, seasonally adjusted)
 #   fig_D_invest_imports.png  Figure 4: farm building consents (floor area), tractor imports, fertiliser volume
 # Each row: full sample without a COVID control (left) vs baseline with the COVID dummy at the outcome date (right).
 # Baseline system: lag-augmented LP, p = 5, HC3, h = 0..12; W = [CPU, EPU, world dairy, GDP, inflation, OCR, own];
@@ -22,7 +22,7 @@ g   <- function(x) c(NA, 100 * diff(log(x)))
 pb$fb_floor <- g(pb$fb_floor_new)                    # floor area of new farm buildings consented (volume)
 pb$trac     <- g(pb$trac_cif) - pb$infl              # real tractor imports (OECD + ASEAN + GCC)
 pb$fert_vol <- g(pb$fert_cif) - g(pb$fpi_fls)        # fertiliser imports (APEC + EU + GCC) / FPI fertiliser
-go <- read.csv(file.path("..", "final", "GDP_P.csv"), check.names = FALSE)   # Stats NZ GDP(P), $m, actual (NSA)
+go <- read.csv(file.path("..", "final", "GDP_P.csv"), check.names = FALSE)   # Stats NZ GDP(P), $m, chain volume, seasonally adjusted
 names(go) <- c("q", "lvl"); go$quarter <- sub("Q", " Q", go$q)
 go$gdp_p <- c(NA, 100 * diff(log(as.numeric(gsub(",", "", go$lvl)))))
 pb <- merge(pb, go[, c("quarter", "gdp_p")], by = "quarter", all.x = TRUE)
@@ -44,7 +44,7 @@ pool1 <- function(s, covid, exog = NULL, hs = 2:5)
 R <- list()
 for (s in c("ag_invint", "ag_activity", "ag_export", "gdp_ag", "gdp_foodbev"))
   R[[s]] <- lapply(phaseB_names, function(v) res[[v]][[s]])
-R$gdp_p    <- lapply(versions, function(cv) lp1("gdp_p", cv, exog = seas))   # W keeps the dissertation GDP control
+R$gdp_p    <- lapply(versions, function(cv) lp1("gdp_p", cv))   # W keeps the dissertation GDP control
 R$fb_floor <- lapply(versions, function(cv) lp1("fb_floor", cv, exog = seas))
 R$trac     <- lapply(versions, function(cv) lp1("trac", cv, exog = seas))
 R$fert_vol <- lapply(versions, function(cv) lp1("fert_vol", cv, exog = seas))
@@ -77,7 +77,7 @@ write.csv(tab, file.path("output", "tables", "paper_fig_irfs.csv"), row.names = 
 cat("\n=== Paper figures: responses h0-12 ===\n")
 for (s in names(R)) for (nm in names(versions)) cat(sprintf("%-11s %-38s %s\n", s, nm, sig(R[[s]][[nm]])))
 
-new_series <- list(gdp_p = seas, fb_floor = seas, trac = seas, fert_vol = seas)
+new_series <- list(gdp_p = NULL, fb_floor = seas, trac = seas, fert_vol = seas)
 P <- do.call(rbind, lapply(names(new_series), function(s) do.call(rbind, lapply(c(2, 6), function(h0)
   do.call(rbind, Map(function(cv, nm) cbind(version = nm, hs = sprintf("h%d-%d", h0, h0 + 3),
     pool1(s, cv, exog = new_series[[s]], hs = h0:(h0 + 3))), versions, names(versions)))))))

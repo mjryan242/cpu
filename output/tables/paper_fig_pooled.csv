@@ -1,8 +1,8 @@
 "version","hs","outcome","avg","se","t","p","nobs","k"
-"Full sample, no COVID control","h2-5","gdp_p",-0.545,1.214,-0.449,0.654,96,46
-"Baseline: COVID dummy at outcome date","h2-5","gdp_p",-0.703,1.154,-0.609,0.542,96,47
-"Full sample, no COVID control","h6-9","gdp_p",-0.571,1.399,-0.408,0.683,92,46
-"Baseline: COVID dummy at outcome date","h6-9","gdp_p",-0.739,1.513,-0.489,0.625,92,47
+"Full sample, no COVID control","h2-5","gdp_p",-0.549,0.929,-0.591,0.555,96,43
+"Baseline: COVID dummy at outcome date","h2-5","gdp_p",-0.727,0.928,-0.783,0.434,96,44
+"Full sample, no COVID control","h6-9","gdp_p",-0.742,1.073,-0.691,0.489,92,43
+"Baseline: COVID dummy at outcome date","h6-9","gdp_p",-0.904,1.161,-0.778,0.436,92,44
 "Full sample, no COVID control","h2-5","fb_floor",-4.836,9.795,-0.494,0.621,95,46
 "Baseline: COVID dummy at outcome date","h2-5","fb_floor",-5.875,9.041,-0.65,0.516,95,47
 "Full sample, no COVID control","h6-9","fb_floor",-18.832,12.405,-1.518,0.129,91,46
