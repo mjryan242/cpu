@@ -24,6 +24,7 @@ source(file.path("R", "15_fert_price.R"),     echo = FALSE)
 source(file.path("R", "16_paper_figs.R"),     echo = FALSE)   # main-text figures 2-4
 source(file.path("R", "17_gdp_sector_decomp.R"), echo = FALSE) # industry decomposition of the GDP response
 source(file.path("R", "18_gdp_official.R"),   echo = FALSE)   # official GDP(P) vs dissertation GDP series
+source(file.path("R", "20_svar_figs.R"),      echo = FALSE)   # SVAR alternative to the expectations and output figures (~3 min)
 
 writeLines(capture.output(sessionInfo()), file.path("output", "sessionInfo.txt"))
 cat("\nDone. Figures in output/figures, tables in output/tables.\n")

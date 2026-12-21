@@ -888,6 +888,12 @@ the outcome date. Dark bands: 68\% confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 
+\paragraph{Structural VAR.} Appendix~\ref{sec:appsvar} replaces the local projections with a
+recursive structural VAR that contains the same variables, again with CPU ordered first
+(Figure~\ref{fig:svar}). The SVAR gives the same sign and timing for the falls in agricultural
+expectations and agricultural GDP, but the effects are smaller and less persistent than in the
+local projections.
+
 \paragraph{Exchange rate.} The baseline controls for world dairy prices but not for the exchange
 rate through which they are converted into New Zealand dollar returns. If periods of high CPU
 coincided with exchange-rate movements, the estimated responses could partly reflect changes in
@@ -1013,5 +1019,62 @@ part of climate policy itself.
 
 \bibliographystyle{apalike}
 \bibliography{references}
+
+\clearpage
+\appendix
+\renewcommand{\thefigure}{A\arabic{figure}}
+\setcounter{figure}{0}
+% =====================================================================================
+\section{Structural VAR estimates}\label{sec:appsvar}
+% =====================================================================================
+% Figure and numbers: R/20_svar_figs.R (output/tables/svar_fig_irfs.csv).
+
+As an alternative to the local projections, we estimate a recursive structural VAR for each
+outcome. The system contains the same variables as the local projections: the CPU index, the EPU
+index, world dairy price growth, GDP growth, inflation, the OCR and the outcome, in that order,
+with five lags. The drought index enters as an exogenous variable, contemporaneously and with five
+lags, and the baseline adds the COVID-19 dummy. The CPU shock is identified by a Cholesky
+decomposition with CPU ordered first and is scaled to raise the index by one standard deviation on
+impact, so the responses are on the same scale as the local projection estimates. The responses of
+agricultural and food and beverage manufacturing GDP growth are cumulated, so they measure the per
+cent change in the level. Confidence bands are percentile intervals from a recursive-design wild
+bootstrap with 2,000 replications \citep{goncalves2004bootstrapping}. Before resampling, each
+residual is divided by one minus its leverage, the bootstrap analogue of the HC3 standard errors
+used for the local projections.
+
+With CPU ordered first and the same lags, the SVAR and the local projections give identical
+responses on impact. Figure~\ref{fig:svar} shows that the SVAR responses have the same sign and
+timing as the local projections but are smaller and less persistent. Investment intentions fall
+by about 11 points by the third quarter, own-activity expectations by about 12 points and export
+intentions by about 8 points. The falls are significant at the 90 per cent level in quarters three
+to five for investment intentions, quarters two to five for own-activity expectations and quarter
+three for export intentions, and none is significant at that level after the fifth quarter.
+Agricultural GDP falls by about 4 per cent by the third quarter in the baseline (4.6 per cent by
+the fourth quarter in the full sample), significant at the 90 per cent level from impact to the
+third quarter, and then returns towards its pre-shock level. Food and beverage manufacturing GDP
+declines gradually to about 4 per cent below its pre-shock level after three years, but the
+decline is significant at the 90 per cent level only in quarter six of the baseline. The SVAR
+bands are narrower than the local projection bands. This is expected: the VAR's parametric
+structure gives more precise estimates at longer horizons, at the cost of possible bias if its
+dynamics are misspecified \citep{li2024local}. The SVAR therefore confirms the direction and
+timing of the main results, while the local projections point to larger and longer-lasting
+effects.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.70\textwidth]{fig_svar_combined.png}
+\caption{Structural VAR: responses of agricultural expectations and output to a climate policy
+uncertainty shock}
+\label{fig:svar}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Recursive SVAR with CPU ordered first: [CPU, EPU, world dairy price growth, GDP
+growth, inflation, OCR, outcome], five lags, drought index (contemporaneous and five lags) as an
+exogenous variable. Left column: full sample without a COVID-19 control. Right column: baseline
+with the COVID-19 dummy. The shock raises CPU by one standard deviation on impact. Survey balances
+are in net per cent; GDP responses are cumulative per cent changes in the level. Dark bands: 68\%
+confidence intervals; light bands: 90\%. Recursive-design wild bootstrap percentile intervals
+with leverage-adjusted residuals, 2,000 replications.
+\end{minipage}
+\end{figure}
 
 \end{document}
