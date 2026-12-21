@@ -13,8 +13,9 @@ source(file.path("R", "plot_functions.R"))
 suppressMessages(library(sandwich))
 pb <- read.csv(file.path("data", "panel_b.csv"))
 fi <- read.csv(file.path("data", "farm_invest.csv"))
-pb <- merge(pb, fi, by = "quarter", all.x = TRUE)
-pb <- pb[order(pb$year, pb$qtr), ]
+pq <- pb$quarter
+pb <- merge(pb, fi, by = "quarter", all = TRUE)        # keep pre-2000 quarters so growth in 2000 Q1 is defined
+pb <- pb[order(pb$quarter), ]
 g  <- function(x) c(NA, 100 * diff(log(x)))
 
 pb$fert_vol   <- g(pb$fert_cif) - g(pb$fpi_fls)      # approximate import volume
@@ -22,6 +23,7 @@ pb$fert_vol_B <- g(pb$fert_cif_alt) - g(pb$fpi_fls)  # alternative country aggre
 pb$fpi_g      <- g(pb$fpi_fls)                       # nominal fertiliser price inflation (control)
 pb$fpi_real   <- g(pb$fpi_fls) - pb$infl             # real fertiliser price (outcome)
 pb$trac       <- g(pb$trac_cif) - pb$infl             # real tractor imports (for the paper figure)
+pb <- pb[pb$quarter %in% pq, ]                       # back to the panel quarters
 for (k in 2:4) pb[[paste0("q", k)]] <- as.numeric(pb$qtr == k)
 seas  <- c("q2", "q3", "q4")
 ctrlB <- c("epu", "dairy_w", "gdp", "infl", "ocr")

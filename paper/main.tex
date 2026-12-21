@@ -709,8 +709,8 @@ credit demand from changes in credit supply or debt repayment behaviour.
 
 The survey measures record what farmers intend to do rather than what they spend. To examine whether
 the decline in intentions carries through to realised expenditure, we estimate the baseline
-specification for three measures of farm capital and input purchases: building consents for farm
-buildings, imports of farm machinery, and imports of fertilisers. The import data are from the Stats NZ
+specification for two measures of farm investment, building consents for farm buildings and imports of
+farm machinery, and one measure of input use, imports of fertilisers. The import data are from the Stats NZ
 Harmonised Trade statistics.
 
 \paragraph{Farm building consents.} Building consents record approved construction of sheds, barns,
@@ -789,35 +789,38 @@ Imports. Countries: OECD, ASEAN and GCC members, China and India.
 \end{minipage}
 \end{table}
 
-\paragraph{Fertiliser imports.} Fertilisers (HS chapter 31) are also largely imported. These data are measured
-at cost including insurance and freight (CIF) for a set of country groups. Because several groups overlap
-(ASEAN lies within Asia, APEC includes seven ASEAN members, and the OECD includes most EU members), we
-sum groups that share no members, which gives a lower bound on total imports. Of the disjoint
-combinations available, we use APEC + EU + GCC, which is the largest in 80\% of quarters and
-covers China, Russia, Australia, North America, South-East Asia and the Gulf states. The main alternative
-(OECD + ASEAN + GCC) has a quarterly growth rate that is highly correlated with this series (0.96) and gives
-similar results. Fertiliser imports are deflated by the Stats NZ farm expense price index for fertiliser, lime and
-seeds, so that the series approximates import volumes rather than reflecting the large swings in
-world fertiliser prices in 2008 and 2022.
+\paragraph{Fertiliser imports.} Fertiliser is a running cost rather than an investment, so we use it to examine
+whether farmers also cut back on inputs. New Zealand imports much of its finished fertiliser, but
+superphosphate is manufactured domestically from imported phosphate rock. We therefore sum imports of finished
+fertilisers (HS chapter 31) and of phosphate rock (natural calcium phosphates, HS 2510). The two do not overlap,
+and phosphate rock accounts for 17\% of the total over 2000--2025. As with machinery, imports are measured by value
+for duty, but here we sum over all countries individually. This matters because Morocco, the source of 61\% of phosphate
+rock imports, does not belong to any of the main country groups. We seasonally adjust the logged total with the same STL
+procedure ($F$-test for remaining seasonality, $p = 0.45$). The adjustment is applied to the total rather than to each
+component because phosphate rock arrives in a few large shipments and is close to zero in some quarters. We then
+deflate by the Stats NZ farm expense price index for fertiliser, lime and seeds, so that the series approximates
+import volumes rather than reflecting the large swings in world fertiliser prices in 2008 and 2022. Because
+manufacturers and distributors hold stocks, the series measures supply to the farm sector and need not
+match the timing of fertiliser use on farms.
 
 \paragraph{Specification.} Each outcome enters as the cumulative change in its log
 level, $z_{t+h} = 100\,(\ln X_{t+h} - \ln X_{t-1})$, so responses are per cent changes in the
-level. Because the consent and fertiliser series are not seasonally adjusted, their regressions add quarter
+level. Because the consent series is not seasonally adjusted, its regression adds quarter
 dummies; with the outcome measured relative to $t-1$, the seasonal component at each horizon
 depends only on the quarter of the shock, so these dummies absorb it. All other controls, the
 lag structure and inference follow the baseline.
 
 Figure~\ref{fig:imports} reports the responses. The floor area of farm buildings consented falls
-with a delay. It is little changed in the first year, falls to 28\% below its pre-shock level at
-quarter six, where the 90\% band excludes zero in both specifications, and remains 12--24\% lower
-through quarter twelve in the baseline, with the 68\% bands excluding zero at quarter four and at
-quarters six to nine. The average response over quarters two to five is small ($-5.9\%$, $p = 0.52$), while
-the average over quarters six to nine is $-19.4\%$ ($p = 0.15$; $-18.8\%$, $p = 0.13$, in the full
-sample). The number of new farm buildings consented shows a similar delayed fall (about 17\% at
+with a delay. It shows no fall up to quarter two, is 27\% below its pre-shock level at
+quarter six (24\% in the full sample), where the 90\% band excludes zero in both specifications, and remains 13--26\% lower
+through quarter twelve in the baseline, with the 68\% bands excluding zero at quarters four, six to
+nine and eleven. The average response over quarters two to five is small ($-6.6\%$, $p = 0.47$), while
+the average over quarters six to nine is $-20.9\%$ ($p = 0.10$; $-20.1\%$, $p = 0.09$, in the full
+sample). The number of new farm buildings consented shows a similar delayed fall (about 18\% at
 quarter nine), whereas the real value of consents shows no clear response. The timing, with the
 fall in consents following the trough in investment intentions at quarter five, is consistent with
 intentions translating into fewer construction projects once planning lags have passed, although
-the evidence rests on individual horizons rather than on a significant average effect.
+the average effect is only marginally significant.
 
 Real farm machinery imports also fall with a delay. They show no fall up to
 quarter two, are 16\% below their pre-shock level at quarter five and 19\% below at quarter seven in the
@@ -828,10 +831,11 @@ baseline, but the 90\% band does so only at quarter twelve, and only narrowly; i
 significant at the 90\% level. The average response is $-7.0\%$ over quarters two to five ($p = 0.51$) and
 $-12.9\%$ over quarters six to nine ($p = 0.34$). The path is similar if we use the unadjusted
 series with quarter dummies, or exclude harvesting and mowing machinery and with it lawn mowers,
-although quarter twelve is then no longer significant at the 90\% level. Fertiliser import volumes show
-no systematic response. Both import series are volatile at a quarterly frequency (the standard deviation
-of quarterly growth is about 18\% for farm machinery after seasonal adjustment and 60\% for fertilisers) because
-imports arrive in lumpy shipments, which limits what can be inferred from them. Taken together, the realised measures point in the same direction as the survey
+although quarter twelve is then no longer significant at the 90\% level. Fertiliser imports show
+no systematic response: the estimates change sign across horizons, neither band excludes zero at any horizon in either
+specification, and the average over quarters two to five is $-3.7\%$ ($p = 0.67$). Both import series are volatile at a quarterly frequency (the standard deviation
+of quarterly growth after seasonal adjustment is about 18\% for farm machinery and 31\% for fertilisers) because
+imports arrive in lumpy shipments, which limits what can be inferred from them. Taken together, the two investment measures point in the same direction as the survey
 evidence, most clearly for farm buildings, but they are noisy enough that we do not regard them
 as establishing that realised investment falls.
 
@@ -845,11 +849,12 @@ policy uncertainty shock}
 \textit{Notes:} Responses to a one-standard-deviation increase in the CPU index, as cumulative per
 cent changes in the level. Farm building consents: floor area of new farm buildings consented
 (Stats NZ). Farm machinery imports: value for duty of the products in Table~\ref{tab:machinery}, seasonally adjusted and
-deflated by the capital goods price index for agricultural or forestry machinery. Fertiliser import volume: HS chapter 31, sum of the CIF values of imports
-from APEC, EU and GCC member countries (groups with no members in common), deflated by the Stats NZ farm expense price index for fertiliser, lime and seeds. Left
+deflated by the capital goods price index for agricultural or forestry machinery. Fertiliser imports: value for duty of finished
+fertilisers and phosphate rock from all countries, seasonally adjusted and deflated by the farm expense price index for
+fertiliser, lime and seeds. Left
 column: full sample without a COVID-19 control. Right column: baseline with the COVID-19 dummy
 aligned with the outcome date. Specification as in Figure~\ref{fig:main}, with quarter dummies
-added for consents and fertiliser. Dark bands: 68\% confidence intervals; light bands: 90\%.
+added for consents. Dark bands: 68\% confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 

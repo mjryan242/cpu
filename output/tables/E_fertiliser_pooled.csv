@@ -1,0 +1,29 @@
+"spec","version","hs","outcome","avg","se","t","p","nobs","k"
+"headline","Full sample, no COVID control","h2-5","f_main",-0.419,9.996,-0.042,0.967,96,43
+"headline","Full sample, no COVID control","h6-9","f_main",8.651,13.682,0.632,0.527,92,43
+"headline","Baseline: COVID dummy at outcome date","h2-5","f_main",-3.749,8.794,-0.426,0.67,96,44
+"headline","Baseline: COVID dummy at outcome date","h6-9","f_main",1.823,11.148,0.164,0.87,92,44
+"quarter dummies","Full sample, no COVID control","h2-5","f_nsa",-1.086,12.944,-0.084,0.933,96,46
+"quarter dummies","Full sample, no COVID control","h6-9","f_nsa",11.166,16.426,0.68,0.497,92,46
+"quarter dummies","Baseline: COVID dummy at outcome date","h2-5","f_nsa",-3.294,11.116,-0.296,0.767,96,47
+"quarter dummies","Baseline: COVID dummy at outcome date","h6-9","f_nsa",4.989,12.792,0.39,0.697,92,47
+"chapter 31 only","Full sample, no COVID control","h2-5","f_31",-3.846,8.363,-0.46,0.646,96,43
+"chapter 31 only","Full sample, no COVID control","h6-9","f_31",2.533,10.63,0.238,0.812,92,43
+"chapter 31 only","Baseline: COVID dummy at outcome date","h2-5","f_31",-6.432,7.102,-0.906,0.365,96,44
+"chapter 31 only","Baseline: COVID dummy at outcome date","h6-9","f_31",-3.678,7.582,-0.485,0.628,92,44
+"nominal","Full sample, no COVID control","h2-5","f_nom",3.619,13.198,0.274,0.784,96,43
+"nominal","Full sample, no COVID control","h6-9","f_nom",16.418,17.857,0.919,0.358,92,43
+"nominal","Baseline: COVID dummy at outcome date","h2-5","f_nom",-1.414,11.875,-0.119,0.905,96,44
+"nominal","Baseline: COVID dummy at outcome date","h6-9","f_nom",5.867,14.452,0.406,0.685,92,44
+"CPI","Full sample, no COVID control","h2-5","f_cpi",3.86,13.508,0.286,0.775,94,43
+"CPI","Full sample, no COVID control","h6-9","f_cpi",10.363,18.876,0.549,0.583,90,43
+"CPI","Baseline: COVID dummy at outcome date","h2-5","f_cpi",-1.548,11.378,-0.136,0.892,94,44
+"CPI","Baseline: COVID dummy at outcome date","h6-9","f_cpi",1.725,16.4,0.105,0.916,90,44
+"CPU last","Full sample, no COVID control","h2-5","f_main",-5.95,8.528,-0.698,0.485,96,48
+"CPU last","Full sample, no COVID control","h6-9","f_main",10.714,14.595,0.734,0.463,92,48
+"CPU last","Baseline: COVID dummy at outcome date","h2-5","f_main",-10.772,7.162,-1.504,0.133,96,49
+"CPU last","Baseline: COVID dummy at outcome date","h6-9","f_main",0.798,12.598,0.063,0.95,92,49
+"previous series","Full sample, no COVID control","h2-5","f_old",-3.301,12.306,-0.268,0.788,96,46
+"previous series","Full sample, no COVID control","h6-9","f_old",2.299,10.704,0.215,0.83,92,46
+"previous series","Baseline: COVID dummy at outcome date","h2-5","f_old",-5.219,10.72,-0.487,0.626,96,47
+"previous series","Baseline: COVID dummy at outcome date","h6-9","f_old",-2.527,7.603,-0.332,0.74,92,47

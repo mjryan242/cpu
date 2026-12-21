@@ -5,6 +5,7 @@
 #   fb_n     number of new farm building consents
 #   trac     tractor imports, CIF, real (OECD + ASEAN + GCC)
 #   fert     fertiliser imports, CIF, real (APEC + EU + GCC)
+# The import series in the paper are built in 21_farm_machinery.R and 22_fertiliser.R; trac and fert here are the earlier versions.
 # Outcomes enter as cumulative quarterly log growth x 100, i.e. the response is the % change in the level.
 # The series are not seasonally adjusted, so quarter-of-shock dummies enter as exogenous regressors: with
 # z = log y_{t+h} - log y_{t-1}, the seasonal component depends only on the quarter of t for given h.
@@ -17,8 +18,9 @@ source(file.path("R", "plot_functions.R"))
 suppressMessages(library(sandwich))
 pb <- read.csv(file.path("data", "panel_b.csv"))
 fi <- read.csv(file.path("data", "farm_invest.csv"))
-pb <- merge(pb, fi, by = "quarter", all.x = TRUE)
-pb <- pb[order(pb$year, pb$qtr), ]
+pq <- pb$quarter
+pb <- merge(pb, fi, by = "quarter", all = TRUE)        # keep pre-2000 quarters so growth in 2000 Q1 is defined
+pb <- pb[order(pb$quarter), ]
 
 g    <- function(x) c(NA, 100 * diff(log(x)))
 roll4 <- function(x) as.numeric(stats::filter(x, rep(1, 4), sides = 1))
@@ -34,6 +36,7 @@ pb$fb_val_nom <- g(pb$fb_val_tot);     pb$trac_nom <- g(pb$trac_cif); pb$fert_no
 pb$fb_val_s4 <- g(roll4(pb$fb_val_tot)) - pb$infl      # growth of 4-quarter moving sums (smooths lumpiness)
 pb$trac_s4   <- g(roll4(pb$trac_cif)) - pb$infl
 pb$fert_s4   <- g(roll4(pb$fert_cif)) - pb$infl
+pb <- pb[pb$quarter %in% pq, ]                         # back to the panel quarters
 for (k in 2:4) pb[[paste0("q", k)]] <- as.numeric(pb$qtr == k)
 seas <- c("q2", "q3", "q4")
 

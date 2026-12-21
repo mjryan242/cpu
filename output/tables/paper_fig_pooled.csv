@@ -3,15 +3,15 @@
 "Baseline: COVID dummy at outcome date","h2-5","gdp_p",-0.727,0.928,-0.783,0.434,96,44
 "Full sample, no COVID control","h6-9","gdp_p",-0.742,1.073,-0.691,0.489,92,43
 "Baseline: COVID dummy at outcome date","h6-9","gdp_p",-0.904,1.161,-0.778,0.436,92,44
-"Full sample, no COVID control","h2-5","fb_floor",-4.836,9.795,-0.494,0.621,95,46
-"Baseline: COVID dummy at outcome date","h2-5","fb_floor",-5.875,9.041,-0.65,0.516,95,47
-"Full sample, no COVID control","h6-9","fb_floor",-18.832,12.405,-1.518,0.129,91,46
-"Baseline: COVID dummy at outcome date","h6-9","fb_floor",-19.434,13.441,-1.446,0.148,91,47
+"Full sample, no COVID control","h2-5","fb_floor",-5.674,9.862,-0.575,0.565,96,46
+"Baseline: COVID dummy at outcome date","h2-5","fb_floor",-6.578,9.025,-0.729,0.466,96,47
+"Full sample, no COVID control","h6-9","fb_floor",-20.149,11.97,-1.683,0.092,92,46
+"Baseline: COVID dummy at outcome date","h6-9","fb_floor",-20.873,12.559,-1.662,0.097,92,47
 "Full sample, no COVID control","h2-5","mach",-5.65,11.198,-0.505,0.614,96,43
 "Baseline: COVID dummy at outcome date","h2-5","mach",-6.959,10.563,-0.659,0.51,96,44
 "Full sample, no COVID control","h6-9","mach",-8.648,14.052,-0.615,0.538,92,43
 "Baseline: COVID dummy at outcome date","h6-9","mach",-12.868,13.621,-0.945,0.345,92,44
-"Full sample, no COVID control","h2-5","fert_vol",-2.205,12.291,-0.179,0.858,95,46
-"Baseline: COVID dummy at outcome date","h2-5","fert_vol",-4.32,10.789,-0.4,0.689,95,47
-"Full sample, no COVID control","h6-9","fert_vol",3.166,10.248,0.309,0.757,91,46
-"Baseline: COVID dummy at outcome date","h6-9","fert_vol",-1.862,7.397,-0.252,0.801,91,47
+"Full sample, no COVID control","h2-5","fert_vol",-0.419,9.996,-0.042,0.967,96,43
+"Baseline: COVID dummy at outcome date","h2-5","fert_vol",-3.749,8.794,-0.426,0.67,96,44
+"Full sample, no COVID control","h6-9","fert_vol",8.651,13.682,0.632,0.527,92,43
+"Baseline: COVID dummy at outcome date","h6-9","fert_vol",1.823,11.148,0.164,0.87,92,44
