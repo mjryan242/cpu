@@ -561,73 +561,43 @@ Zealand was in COVID-19 alert level 3 or 4 and 0 assigned to all other quarters.
 periods received the dummy, we used media statements.}
 
 
-Local projections provide an alternative to estimating impulse responses using vector
-autoregressions (VARs). While VAR-based impulse responses are derived from an estimated dynamic
-system, which imposes restrictions on the shape of the response path, local projections estimate
-the response directly at each horizon without imposing the same cross-horizon restrictions
-\citep{jorda2005estimation}. This can reduce sensitivity to misspecification of the underlying
-dynamics, but it does involve a trade-off between bias and variance. Compared with VAR
-estimators, local projections may have lower bias but higher sampling variance
-\citep{inoue2026inference}, implying that greater flexibility can come at the cost of less
-precise estimates.
-
-% TODO: specification and inference. Suggested draft matching the code (04_phaseB.R):
-%
-% \begin{equation}\label{eq:lp}
-% z_{i,t+h} = \alpha_h + \beta_h \,\mathrm{CPU}_t + \sum_{l=1}^{5} \Gamma_{h,l}' W_{t-l}
-%   + \sum_{l=0}^{5} \delta_{h,l}\, D_{t-l} + \phi_h\, c_{t,h} + u_{t+h},
-% \end{equation}
-%
-% z = y_{t+h} for survey balances; z = sum_{k=0}^{h} g_{t+k} (cumulative % change in level)
-% for growth-rate outcomes. W = [CPU, EPU, world dairy price growth, GDP growth, inflation,
-% OCR, own outcome]; D = drought index; c_{t,h} = COVID dummy aligned with the outcome date
-% (covid_{t+h}, or its cumulative sum for cumulative outcomes); the full-sample comparison omits
-% c. Lag augmentation with p = 5 and Eicker--Huber--White (HC3) standard errors
-% (Montiel Olea & Plagborg-Moller 2021: \citet{montielolea2021local}); 90% and 68% bands;
-% h = 0..12. Pooled average response over h = 2..5 estimated in a single regression.
-% Shock size: 1 SD of the index; 1-SD CPU innovation = 0.343 index SD.
-
-\subsection{Identification}
+Impulse responses have traditionally been estimated with vector autoregressions (VARs), which
+estimate a single dynamic system and obtain the responses at each horizon by iterating it
+forward. Local projections instead estimate the response directly at each horizon, without the
+cross-horizon restrictions that a VAR imposes. This makes them less sensitive to
+misspecification of the underlying dynamics, but it involves a trade-off between bias and
+variance: compared with VARs, local projections tend to have lower bias but higher sampling
+variance \citep{li2024local, inoue2026inference}.  Appendix~\ref{sec:appsvar} therefore reports the
+main results estimated with a recursive structural VAR, again with CPU ordered first. The key conclusions are the same regardless of the estimation technique.
+ 
 
 % [DISS 5.2]
-A key distinction between our study and \citet{gavriilidis2026macroeconomic} is how we identify
-climate policy uncertainty shocks. \citeauthor{gavriilidis2026macroeconomic} use policy events as
-an instrument to identify exogenous changes in climate policy uncertainty, while this study
-directly incorporates the standardised New Zealand CPU index into the local projection
-regressions. The identification strategy of including the Climate Policy Uncertainty shock in
-quarter $t$, but lags of all the other variables, is equivalent to recursive identification of the
-uncertainty shock in a SVAR model where uncertainty is ordered first and assumes that, conditional
-on lagged climate policy uncertainty and macroeconomic variables, contemporaneous changes in
-economic activity do not influence climate policy uncertainty within the same quarter. This
-assumption implies that the contemporaneous relationship runs from climate policy uncertainty to
-economic activity, not the reverse; this is a common assumption in SVAR modelling of the economic
-effects of uncertainty \citep[see the discussion in][]{ryan2025effect}.
-% [cut: description of 68% bands and HC3 standard errors -- superseded.]
-% TODO: reverse ordering (CPU last) as robustness -- Figure \ref{fig:cpulast}; predictability
-% tests: lagged drought, dairy prices, EPU, GDP and OCR do not predict CPU (HC3 Wald
-% p = 0.53--1.00).
+Including the CPU index at date $t$ alongside lags of all variables, including CPU itself, is the
+local projection analogue of a structural VAR in which the uncertainty shock is identified
+recursively with CPU ordered first \citep{plagborg2021local}. The identifying assumption is that, conditional on lagged
+values of CPU and the macroeconomic variables, economic activity does not affect climate policy
+uncertainty within the same quarter, so the contemporaneous relationship runs from uncertainty to
+activity. This is a common assumption in SVAR studies of the effects of uncertainty
+\citep[see the discussion in][]{ryan2025effect}. We regard it as plausible here because climate
+policy is set through legislative and electoral processes that unfold over months or years,
+which makes a within-quarter feedback from economic activity to the index unlikely; feedback at
+longer horizons is captured by the lags. The main threat is instead news that moves both CPU and
+agricultural outcomes in the same quarter. We control for drought contemporaneously, and in
+Section~\ref{sec:robust} we reverse the ordering so that EPU, world dairy prices, GDP, inflation
+and the OCR can all respond within the quarter (this is analagous to to climate policy uncertainty being ordered last in an SVAR);  our results are robust to this change. Our approach differs from \citet{gavriilidis2026macroeconomic}, who use
+climate policy events as an instrument for exogenous changes in climate policy uncertainty. With
+relatively few distinct policy events in New Zealand over 2000--2025, such an instrument would
+be weak, so we rely on the timing assumption instead.\footnote{Indeed, we tried this approach and we found our instrument to be weak.}
 
-% [DISS 5.3]  REFRAME: the dissertation also used a pre-COVID subsample, which is no longer
-% reported. Only the dummy carries over (now aligned with the outcome date).
-The specification includes a COVID-period dummy variable, with 1 assigned to periods when New
-Zealand was in COVID-19 alert level 3 or 4 and 0 assigned to all other periods. To designate which
-periods received the dummy, we used media statements. The dummy acts as an additional control for
-the unusual conditions during this period.
-% TODO: explain why the dummy is aligned with the outcome date (lockdowns affect outcomes at
-% t+h; the 2019 CPU peak was followed by the 2020 lockdown slump in farm expectations).
+ 
 
 % =====================================================================================
 \section{Results}\label{sec:results}
 % =====================================================================================
 
-% TODO: results text. Key numbers (results_memo_round4.md):
-%   Pooled h=2..5, per 1-SD index:     full sample (no COVID)   baseline (COVID dummy)
-%     investment intentions            -14.6 (t -5.4)           -10.4 (t -3.9)
-%     own-activity expectations        -15.3 (t -4.4)            -9.4 (t -3.0)
-%     export intentions                 -9.4 (t -3.0)            -5.3 (t -1.8)
-%     business confidence              -16.8 (t -1.4)            -4.7 (t -0.4)
-%     agriculture GDP (cum %)           -5.3 (t -1.4)            -5.0 (t -1.4)
-%   Troughs at h = 5 for the surveys; ag GDP 90% band excludes zero only at single horizons.
+ We begin by examining the impact on CPU on agricultural confidence; see Figure \ref{fig:main}. Whether or not, COVID is dummied out we see an uncertainty shock results in a fall of own activity intentions, investment intentions, and export intentions.  Consistently between the impulse responses we see the largest impact on expectations/ intentions around the fifth quarter post the uncertainty shock and after the impulse response recovers to not be statistically significant different from zero after two years.
+ 
+
 
 \begin{figure}[htbp]
 \centering
@@ -644,73 +614,9 @@ Dark bands: 68\% confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 
-% ---- Interpretation: dissertation text (6.3.2) ---------------------------------------
-% [DISS 6.3.2]  REFRAME: written when all four survey measures fell. In the rebuilt results
-% business confidence is not significant while own-activity expectations are -- which
-% sharpens the point made here.
-Business confidence reflects expectations about the wider economic environment, whereas
-own-activity expectations capture businesses' assessments of their own future operations. This
-distinction matters because a decline in general confidence does not necessarily imply that
-businesses are expecting weaker performance within their own operations. The decline in
-own-activity expectations suggests that the response extends beyond perceptions of the wider
-economy to farmers' assessments of their own economic potential and, in a similar vein, negative
-responses in investment and export intentions suggest that this extends to businesses' plans for
-future economic activity.
-
-% [DISS 6.3.2]
-Existing New Zealand evidence supports the relevance of government policy to agricultural
-expectations. Rabobank's March 2023 Rural Confidence Survey reported that 53\% of farmers with a
-negative outlook identified government policy as a major concern, second only to rising input
-costs \citep{rabobank2023confidence}. The Reserve Bank of New Zealand also highlighted declining
-farmer confidence alongside rising costs and regulatory uncertainty surrounding agricultural
-emissions pricing, though it should be noted that these findings concern broader government
-policy rather than CPU specifically. They do, however, illustrate the importance of the policy
-environment to agricultural business expectations \citep{lu2023developments}.
-\citet{niles2025regulatory} also find that regulatory complexity, implementation costs and
-changing requirements cause a lot of stress to New Zealand farmers, foresters and growers.
-
-% [DISS 6.3.2]
-The response of agricultural investment intentions is quite relevant given the long-lived and
-partly irreversible nature of agricultural capital expenditure. Investments in machinery,
-infrastructure and production systems may involve substantial commitments that are difficult to
-reverse. \citet{huttel2010investment} demonstrate the relevance of real-options considerations to
-agricultural investment decisions, while \citet{du2026agricultural} identify a negative
-relationship between climate policy uncertainty and agricultural investment in China. In New
-Zealand, the \citet{ccc2022agricultural} has stated how important certainty is for the timing and
-design of agricultural emissions pricing as it gives farmers the time to plan lower-emissions
-investments. The decline in investment intentions is consistent with businesses becoming more
-cautious about future capital commitments when policy settings are uncertain. However, investment
-intentions measure businesses' expectations about future investment rather than expenditure
-already undertaken, meaning the estimated response does not establish that realised agricultural
-investment subsequently declines.
-
-% [DISS 6.3.2]  REFRAME: export intentions are now marginal once COVID is controlled for.
-The export-intentions response is something else to consider for New Zealand. As a small open
-economy heavily reliant on agricultural exports, New Zealand producers face not only domestic
-regulatory requirements, but also the turbulent nature of changing expectations in international
-markets. The Climate Change Commission has argued that if emission policy is well designed, it can
-help maintain access to high-value international markets as overseas consumers put a lot of worth
-on lower emission products. Future climate policy may therefore influence not just domestic
-production costs but also the competitive position of New Zealand agricultural exporters. A
-predictable policy framework may have adjustment costs while providing businesses with greater
-certainty when planning investment and export activity and conversely, uncertainty surrounding
-future requirements might complicate both domestic production and international market decisions.
-
-% [DISS 6.3.2]
-The findings are consistent with the idea that climate policy uncertainty is reflected relatively
-quickly in agricultural expectations and intended activity, even where responses in realised
-output are not as precise. The distinction between forward-looking indicators and realised
-economic outcomes is particularly relevant to understanding how uncertainty may influence an
-agricultural sector exposed to evolving climate-policy requirements.
-
-% ---- Output responses: agriculture, food & beverage manufacturing, total GDP ----------------
+ 
 Figure~\ref{fig:gdp} turns from expectations to output. It reports the responses of real GDP in
-agriculture, in food and beverage manufacturing (the main downstream processor of farm output) and
-in the economy as a whole, each measured as the cumulative per cent change in its level. The
-industry series are Stats NZ production GDP, seasonally adjusted chain volumes. Total GDP is the
-official Stats NZ production measure of GDP in chain-volume terms, which is not seasonally
-adjusted, so for this outcome the regression adds quarter dummies, as for the import and consent
-series in Section~\ref{sec:imports}. The specification is otherwise the baseline.
+agriculture and in food and beverage manufacturing (the main downstream processor of farm output), each measured as the cumulative per cent change in its level.  
 Agriculture GDP falls after a CPU shock, to about 5.5\% below its pre-shock level after three to
 four quarters, and remains around 4--5\% lower until quarter nine before recovering. The 68\% bands
 exclude zero at most horizons up to quarter nine, but the 90\% bands do so only at single horizons
@@ -725,6 +631,9 @@ quarters three to five and to about 2.4\% below at quarter ten, but it is never 
 output declines are therefore concentrated in agriculture and, more weakly, in its processing
 industry rather than reflecting a broader economic slowdown, which is consistent with a
 sector-specific channel running through farmers' exposure to climate policy.
+
+
+
 
 \begin{figure}[htbp]
 \centering
