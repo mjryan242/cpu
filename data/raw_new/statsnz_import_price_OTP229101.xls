@@ -1,0 +1,1133 @@
+<html xmlns:x="urn:schemas-microsoft-com:office:excel">
+	<head>
+		<meta http-equiv="Content-Type" content="charset=windows-1252" />
+		<!--[if gte mso 9]>
+		<xml>
+			<x:ExcelWorkbook>
+				<x:ExcelWorksheets>
+					<x:ExcelWorksheet>
+						<x:Name>matrix</x:Name>
+						<x:WorksheetOptions>
+							<x:Print>
+								<x:ValidPrinterInfo/>
+							</x:Print>
+						</x:WorksheetOptions>
+					</x:ExcelWorksheet>
+				</x:ExcelWorksheets>
+			</x:ExcelWorkbook>
+		</xml>
+		<![endif]-->
+	</head>
+	<body>
+		<style>
+			.stub1 {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+				vertical-align:middle;
+			}
+			.headfirst {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+			}
+			.headlast {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+			}
+			.headmid {
+				mso-style-parent:style0;
+				mso-number-format:\@;
+			}
+			.title
+				mso-style-parent:style0;
+				text-align:left;
+			}
+		</style>
+<table class="pxtable" cellpadding="0" cellspacing="0" border="0">
+	<tr>
+		<th colspan="4">Import price indexes - by BEC (Qrtly-Mar/Jun/Sep/Dec)</th>
+	</tr>
+	<tr>
+		<td class="headfirst" colspan="1" rowspan="3">&nbsp;</td>
+		<th class="headfirst" colspan="3">Price</th>
+	</tr>
+	<tr>
+		<th class="headmid" colspan="1">Capital goods - machinery and plant.  BEC 41</th>
+		<th class="headmid" colspan="1">Capital goods - transport equipment, industrial.  BEC 521</th>
+		<th class="headmid" colspan="1">Capital goods - total.  BEC 41 &amp; 521</th>
+	</tr>
+	<tr>
+		<th class="headlast" colspan="1">June 2002 Quarter Base (=1000)</th>
+		<th class="headlast" colspan="1">June 2002 Quarter Base (=1000)</th>
+		<th class="headlast" colspan="1">June 2002 Quarter Base (=1000)</th>
+	</tr>
+	<tr>
+		<td class="stub1">1982Q3</td>
+		<td style="white-space: nowrap;">703</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1982Q4</td>
+		<td style="white-space: nowrap;">676</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q1</td>
+		<td style="white-space: nowrap;">713</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q2</td>
+		<td style="white-space: nowrap;">756</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q3</td>
+		<td style="white-space: nowrap;">733</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1983Q4</td>
+		<td style="white-space: nowrap;">752</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q1</td>
+		<td style="white-space: nowrap;">779</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q2</td>
+		<td style="white-space: nowrap;">762</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q3</td>
+		<td style="white-space: nowrap;">843</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1984Q4</td>
+		<td style="white-space: nowrap;">898</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q1</td>
+		<td style="white-space: nowrap;">933</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q2</td>
+		<td style="white-space: nowrap;">940</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q3</td>
+		<td style="white-space: nowrap;">908</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1985Q4</td>
+		<td style="white-space: nowrap;">855</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q1</td>
+		<td style="white-space: nowrap;">936</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q2</td>
+		<td style="white-space: nowrap;">893</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q3</td>
+		<td style="white-space: nowrap;">963</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1986Q4</td>
+		<td style="white-space: nowrap;">1004</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q1</td>
+		<td style="white-space: nowrap;">894</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q2</td>
+		<td style="white-space: nowrap;">909</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q3</td>
+		<td style="white-space: nowrap;">836</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1987Q4</td>
+		<td style="white-space: nowrap;">784</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q1</td>
+		<td style="white-space: nowrap;">841</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q2</td>
+		<td style="white-space: nowrap;">799</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q3</td>
+		<td style="white-space: nowrap;">769</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1988Q4</td>
+		<td style="white-space: nowrap;">824</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q1</td>
+		<td style="white-space: nowrap;">798</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q2</td>
+		<td style="white-space: nowrap;">804</td>
+		<td style="white-space: nowrap;">..</td>
+		<td style="white-space: nowrap;">..</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q3</td>
+		<td style="white-space: nowrap;">845</td>
+		<td style="white-space: nowrap;">595</td>
+		<td style="white-space: nowrap;">813</td>
+	</tr>
+	<tr>
+		<td class="stub1">1989Q4</td>
+		<td style="white-space: nowrap;">821</td>
+		<td style="white-space: nowrap;">557</td>
+		<td style="white-space: nowrap;">788</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q1</td>
+		<td style="white-space: nowrap;">798</td>
+		<td style="white-space: nowrap;">583</td>
+		<td style="white-space: nowrap;">773</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q2</td>
+		<td style="white-space: nowrap;">829</td>
+		<td style="white-space: nowrap;">523</td>
+		<td style="white-space: nowrap;">789</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q3</td>
+		<td style="white-space: nowrap;">848</td>
+		<td style="white-space: nowrap;">514</td>
+		<td style="white-space: nowrap;">805</td>
+	</tr>
+	<tr>
+		<td class="stub1">1990Q4</td>
+		<td style="white-space: nowrap;">749</td>
+		<td style="white-space: nowrap;">578</td>
+		<td style="white-space: nowrap;">729</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q1</td>
+		<td style="white-space: nowrap;">832</td>
+		<td style="white-space: nowrap;">588</td>
+		<td style="white-space: nowrap;">801</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q2</td>
+		<td style="white-space: nowrap;">698</td>
+		<td style="white-space: nowrap;">576</td>
+		<td style="white-space: nowrap;">683</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q3</td>
+		<td style="white-space: nowrap;">786</td>
+		<td style="white-space: nowrap;">580</td>
+		<td style="white-space: nowrap;">759</td>
+	</tr>
+	<tr>
+		<td class="stub1">1991Q4</td>
+		<td style="white-space: nowrap;">861</td>
+		<td style="white-space: nowrap;">639</td>
+		<td style="white-space: nowrap;">831</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q1</td>
+		<td style="white-space: nowrap;">866</td>
+		<td style="white-space: nowrap;">664</td>
+		<td style="white-space: nowrap;">838</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q2</td>
+		<td style="white-space: nowrap;">928</td>
+		<td style="white-space: nowrap;">671</td>
+		<td style="white-space: nowrap;">895</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q3</td>
+		<td style="white-space: nowrap;">884</td>
+		<td style="white-space: nowrap;">698</td>
+		<td style="white-space: nowrap;">856</td>
+	</tr>
+	<tr>
+		<td class="stub1">1992Q4</td>
+		<td style="white-space: nowrap;">932</td>
+		<td style="white-space: nowrap;">754</td>
+		<td style="white-space: nowrap;">904</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q1</td>
+		<td style="white-space: nowrap;">924</td>
+		<td style="white-space: nowrap;">737</td>
+		<td style="white-space: nowrap;">895</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q2</td>
+		<td style="white-space: nowrap;">928</td>
+		<td style="white-space: nowrap;">747</td>
+		<td style="white-space: nowrap;">902</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q3</td>
+		<td style="white-space: nowrap;">995</td>
+		<td style="white-space: nowrap;">825</td>
+		<td style="white-space: nowrap;">966</td>
+	</tr>
+	<tr>
+		<td class="stub1">1993Q4</td>
+		<td style="white-space: nowrap;">935</td>
+		<td style="white-space: nowrap;">825</td>
+		<td style="white-space: nowrap;">915</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q1</td>
+		<td style="white-space: nowrap;">888</td>
+		<td style="white-space: nowrap;">771</td>
+		<td style="white-space: nowrap;">869</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q2</td>
+		<td style="white-space: nowrap;">878</td>
+		<td style="white-space: nowrap;">733</td>
+		<td style="white-space: nowrap;">855</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q3</td>
+		<td style="white-space: nowrap;">927</td>
+		<td style="white-space: nowrap;">838</td>
+		<td style="white-space: nowrap;">915</td>
+	</tr>
+	<tr>
+		<td class="stub1">1994Q4</td>
+		<td style="white-space: nowrap;">924</td>
+		<td style="white-space: nowrap;">732</td>
+		<td style="white-space: nowrap;">901</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q1</td>
+		<td style="white-space: nowrap;">916</td>
+		<td style="white-space: nowrap;">715</td>
+		<td style="white-space: nowrap;">891</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q2</td>
+		<td style="white-space: nowrap;">868</td>
+		<td style="white-space: nowrap;">757</td>
+		<td style="white-space: nowrap;">853</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q3</td>
+		<td style="white-space: nowrap;">912</td>
+		<td style="white-space: nowrap;">755</td>
+		<td style="white-space: nowrap;">891</td>
+	</tr>
+	<tr>
+		<td class="stub1">1995Q4</td>
+		<td style="white-space: nowrap;">880</td>
+		<td style="white-space: nowrap;">720</td>
+		<td style="white-space: nowrap;">859</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q1</td>
+		<td style="white-space: nowrap;">896</td>
+		<td style="white-space: nowrap;">718</td>
+		<td style="white-space: nowrap;">871</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q2</td>
+		<td style="white-space: nowrap;">880</td>
+		<td style="white-space: nowrap;">735</td>
+		<td style="white-space: nowrap;">860</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q3</td>
+		<td style="white-space: nowrap;">864</td>
+		<td style="white-space: nowrap;">723</td>
+		<td style="white-space: nowrap;">845</td>
+	</tr>
+	<tr>
+		<td class="stub1">1996Q4</td>
+		<td style="white-space: nowrap;">860</td>
+		<td style="white-space: nowrap;">688</td>
+		<td style="white-space: nowrap;">836</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q1</td>
+		<td style="white-space: nowrap;">852</td>
+		<td style="white-space: nowrap;">727</td>
+		<td style="white-space: nowrap;">835</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q2</td>
+		<td style="white-space: nowrap;">834</td>
+		<td style="white-space: nowrap;">659</td>
+		<td style="white-space: nowrap;">811</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q3</td>
+		<td style="white-space: nowrap;">873</td>
+		<td style="white-space: nowrap;">707</td>
+		<td style="white-space: nowrap;">851</td>
+	</tr>
+	<tr>
+		<td class="stub1">1997Q4</td>
+		<td style="white-space: nowrap;">855</td>
+		<td style="white-space: nowrap;">724</td>
+		<td style="white-space: nowrap;">837</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q1</td>
+		<td style="white-space: nowrap;">845</td>
+		<td style="white-space: nowrap;">741</td>
+		<td style="white-space: nowrap;">831</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q2</td>
+		<td style="white-space: nowrap;">894</td>
+		<td style="white-space: nowrap;">744</td>
+		<td style="white-space: nowrap;">876</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q3</td>
+		<td style="white-space: nowrap;">877</td>
+		<td style="white-space: nowrap;">770</td>
+		<td style="white-space: nowrap;">862</td>
+	</tr>
+	<tr>
+		<td class="stub1">1998Q4</td>
+		<td style="white-space: nowrap;">941</td>
+		<td style="white-space: nowrap;">791</td>
+		<td style="white-space: nowrap;">919</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q1</td>
+		<td style="white-space: nowrap;">1004</td>
+		<td style="white-space: nowrap;">797</td>
+		<td style="white-space: nowrap;">972</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q2</td>
+		<td style="white-space: nowrap;">950</td>
+		<td style="white-space: nowrap;">752</td>
+		<td style="white-space: nowrap;">922</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q3</td>
+		<td style="white-space: nowrap;">891</td>
+		<td style="white-space: nowrap;">806</td>
+		<td style="white-space: nowrap;">878</td>
+	</tr>
+	<tr>
+		<td class="stub1">1999Q4</td>
+		<td style="white-space: nowrap;">931</td>
+		<td style="white-space: nowrap;">871</td>
+		<td style="white-space: nowrap;">924</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q1</td>
+		<td style="white-space: nowrap;">1040</td>
+		<td style="white-space: nowrap;">907</td>
+		<td style="white-space: nowrap;">1022</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q2</td>
+		<td style="white-space: nowrap;">1052</td>
+		<td style="white-space: nowrap;">947</td>
+		<td style="white-space: nowrap;">1036</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q3</td>
+		<td style="white-space: nowrap;">1081</td>
+		<td style="white-space: nowrap;">976</td>
+		<td style="white-space: nowrap;">1064</td>
+	</tr>
+	<tr>
+		<td class="stub1">2000Q4</td>
+		<td style="white-space: nowrap;">1179</td>
+		<td style="white-space: nowrap;">1013</td>
+		<td style="white-space: nowrap;">1152</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q1</td>
+		<td style="white-space: nowrap;">1062</td>
+		<td style="white-space: nowrap;">999</td>
+		<td style="white-space: nowrap;">1050</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q2</td>
+		<td style="white-space: nowrap;">1043</td>
+		<td style="white-space: nowrap;">1021</td>
+		<td style="white-space: nowrap;">1038</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q3</td>
+		<td style="white-space: nowrap;">1048</td>
+		<td style="white-space: nowrap;">1048</td>
+		<td style="white-space: nowrap;">1045</td>
+	</tr>
+	<tr>
+		<td class="stub1">2001Q4</td>
+		<td style="white-space: nowrap;">1068</td>
+		<td style="white-space: nowrap;">1050</td>
+		<td style="white-space: nowrap;">1063</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q1</td>
+		<td style="white-space: nowrap;">1069</td>
+		<td style="white-space: nowrap;">1034</td>
+		<td style="white-space: nowrap;">1062</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q2</td>
+		<td style="white-space: nowrap;">1000</td>
+		<td style="white-space: nowrap;">1000</td>
+		<td style="white-space: nowrap;">1000</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q3</td>
+		<td style="white-space: nowrap;">952</td>
+		<td style="white-space: nowrap;">999</td>
+		<td style="white-space: nowrap;">962</td>
+	</tr>
+	<tr>
+		<td class="stub1">2002Q4</td>
+		<td style="white-space: nowrap;">910</td>
+		<td style="white-space: nowrap;">973</td>
+		<td style="white-space: nowrap;">925</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q1</td>
+		<td style="white-space: nowrap;">816</td>
+		<td style="white-space: nowrap;">911</td>
+		<td style="white-space: nowrap;">837</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q2</td>
+		<td style="white-space: nowrap;">782</td>
+		<td style="white-space: nowrap;">894</td>
+		<td style="white-space: nowrap;">807</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q3</td>
+		<td style="white-space: nowrap;">751</td>
+		<td style="white-space: nowrap;">882</td>
+		<td style="white-space: nowrap;">781</td>
+	</tr>
+	<tr>
+		<td class="stub1">2003Q4</td>
+		<td style="white-space: nowrap;">713</td>
+		<td style="white-space: nowrap;">861</td>
+		<td style="white-space: nowrap;">746</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q1</td>
+		<td style="white-space: nowrap;">661</td>
+		<td style="white-space: nowrap;">809</td>
+		<td style="white-space: nowrap;">695</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q2</td>
+		<td style="white-space: nowrap;">668</td>
+		<td style="white-space: nowrap;">853</td>
+		<td style="white-space: nowrap;">710</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q3</td>
+		<td style="white-space: nowrap;">654</td>
+		<td style="white-space: nowrap;">864</td>
+		<td style="white-space: nowrap;">702</td>
+	</tr>
+	<tr>
+		<td class="stub1">2004Q4</td>
+		<td style="white-space: nowrap;">608</td>
+		<td style="white-space: nowrap;">843</td>
+		<td style="white-space: nowrap;">661</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q1</td>
+		<td style="white-space: nowrap;">592</td>
+		<td style="white-space: nowrap;">843</td>
+		<td style="white-space: nowrap;">647</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q2</td>
+		<td style="white-space: nowrap;">582</td>
+		<td style="white-space: nowrap;">841</td>
+		<td style="white-space: nowrap;">639</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q3</td>
+		<td style="white-space: nowrap;">578</td>
+		<td style="white-space: nowrap;">859</td>
+		<td style="white-space: nowrap;">639</td>
+	</tr>
+	<tr>
+		<td class="stub1">2005Q4</td>
+		<td style="white-space: nowrap;">562</td>
+		<td style="white-space: nowrap;">865</td>
+		<td style="white-space: nowrap;">628</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q1</td>
+		<td style="white-space: nowrap;">557</td>
+		<td style="white-space: nowrap;">873</td>
+		<td style="white-space: nowrap;">626</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q2</td>
+		<td style="white-space: nowrap;">591</td>
+		<td style="white-space: nowrap;">954</td>
+		<td style="white-space: nowrap;">670</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q3</td>
+		<td style="white-space: nowrap;">575</td>
+		<td style="white-space: nowrap;">956</td>
+		<td style="white-space: nowrap;">659</td>
+	</tr>
+	<tr>
+		<td class="stub1">2006Q4</td>
+		<td style="white-space: nowrap;">548</td>
+		<td style="white-space: nowrap;">921</td>
+		<td style="white-space: nowrap;">629</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q1</td>
+		<td style="white-space: nowrap;">525</td>
+		<td style="white-space: nowrap;">903</td>
+		<td style="white-space: nowrap;">607</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q2</td>
+		<td style="white-space: nowrap;">506</td>
+		<td style="white-space: nowrap;">886</td>
+		<td style="white-space: nowrap;">587</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q3</td>
+		<td style="white-space: nowrap;">483</td>
+		<td style="white-space: nowrap;">869</td>
+		<td style="white-space: nowrap;">564</td>
+	</tr>
+	<tr>
+		<td class="stub1">2007Q4</td>
+		<td style="white-space: nowrap;">476</td>
+		<td style="white-space: nowrap;">888</td>
+		<td style="white-space: nowrap;">562</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q1</td>
+		<td style="white-space: nowrap;">462</td>
+		<td style="white-space: nowrap;">887</td>
+		<td style="white-space: nowrap;">548</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q2</td>
+		<td style="white-space: nowrap;">457</td>
+		<td style="white-space: nowrap;">895</td>
+		<td style="white-space: nowrap;">545</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q3</td>
+		<td style="white-space: nowrap;">476</td>
+		<td style="white-space: nowrap;">951</td>
+		<td style="white-space: nowrap;">570</td>
+	</tr>
+	<tr>
+		<td class="stub1">2008Q4</td>
+		<td style="white-space: nowrap;">539</td>
+		<td style="white-space: nowrap;">1079</td>
+		<td style="white-space: nowrap;">645</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q1</td>
+		<td style="white-space: nowrap;">587</td>
+		<td style="white-space: nowrap;">1173</td>
+		<td style="white-space: nowrap;">702</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q2</td>
+		<td style="white-space: nowrap;">552</td>
+		<td style="white-space: nowrap;">1151</td>
+		<td style="white-space: nowrap;">666</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q3</td>
+		<td style="white-space: nowrap;">512</td>
+		<td style="white-space: nowrap;">1071</td>
+		<td style="white-space: nowrap;">618</td>
+	</tr>
+	<tr>
+		<td class="stub1">2009Q4</td>
+		<td style="white-space: nowrap;">465</td>
+		<td style="white-space: nowrap;">1003</td>
+		<td style="white-space: nowrap;">566</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q1</td>
+		<td style="white-space: nowrap;">480</td>
+		<td style="white-space: nowrap;">1036</td>
+		<td style="white-space: nowrap;">583</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q2</td>
+		<td style="white-space: nowrap;">478</td>
+		<td style="white-space: nowrap;">1077</td>
+		<td style="white-space: nowrap;">584</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q3</td>
+		<td style="white-space: nowrap;">466</td>
+		<td style="white-space: nowrap;">1071</td>
+		<td style="white-space: nowrap;">571</td>
+	</tr>
+	<tr>
+		<td class="stub1">2010Q4</td>
+		<td style="white-space: nowrap;">450</td>
+		<td style="white-space: nowrap;">1049</td>
+		<td style="white-space: nowrap;">553</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q1</td>
+		<td style="white-space: nowrap;">449</td>
+		<td style="white-space: nowrap;">1065</td>
+		<td style="white-space: nowrap;">554</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q2</td>
+		<td style="white-space: nowrap;">432</td>
+		<td style="white-space: nowrap;">1054</td>
+		<td style="white-space: nowrap;">535</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q3</td>
+		<td style="white-space: nowrap;">408</td>
+		<td style="white-space: nowrap;">999</td>
+		<td style="white-space: nowrap;">506</td>
+	</tr>
+	<tr>
+		<td class="stub1">2011Q4</td>
+		<td style="white-space: nowrap;">409</td>
+		<td style="white-space: nowrap;">1042</td>
+		<td style="white-space: nowrap;">512</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q1</td>
+		<td style="white-space: nowrap;">405</td>
+		<td style="white-space: nowrap;">1047</td>
+		<td style="white-space: nowrap;">509</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q2</td>
+		<td style="white-space: nowrap;">398</td>
+		<td style="white-space: nowrap;">1051</td>
+		<td style="white-space: nowrap;">502</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q3</td>
+		<td style="white-space: nowrap;">386</td>
+		<td style="white-space: nowrap;">1059</td>
+		<td style="white-space: nowrap;">490</td>
+	</tr>
+	<tr>
+		<td class="stub1">2012Q4</td>
+		<td style="white-space: nowrap;">374</td>
+		<td style="white-space: nowrap;">1066</td>
+		<td style="white-space: nowrap;">478</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q1</td>
+		<td style="white-space: nowrap;">358</td>
+		<td style="white-space: nowrap;">1034</td>
+		<td style="white-space: nowrap;">458</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q2</td>
+		<td style="white-space: nowrap;">354</td>
+		<td style="white-space: nowrap;">1006</td>
+		<td style="white-space: nowrap;">452</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q3</td>
+		<td style="white-space: nowrap;">354</td>
+		<td style="white-space: nowrap;">1029</td>
+		<td style="white-space: nowrap;">454</td>
+	</tr>
+	<tr>
+		<td class="stub1">2013Q4</td>
+		<td style="white-space: nowrap;">336</td>
+		<td style="white-space: nowrap;">1039</td>
+		<td style="white-space: nowrap;">436</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q1</td>
+		<td style="white-space: nowrap;">329</td>
+		<td style="white-space: nowrap;">1028</td>
+		<td style="white-space: nowrap;">428</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q2</td>
+		<td style="white-space: nowrap;">317</td>
+		<td style="white-space: nowrap;">995</td>
+		<td style="white-space: nowrap;">413</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q3</td>
+		<td style="white-space: nowrap;">307</td>
+		<td style="white-space: nowrap;">1028</td>
+		<td style="white-space: nowrap;">407</td>
+	</tr>
+	<tr>
+		<td class="stub1">2014Q4</td>
+		<td style="white-space: nowrap;">311</td>
+		<td style="white-space: nowrap;">1075</td>
+		<td style="white-space: nowrap;">416</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q1</td>
+		<td style="white-space: nowrap;">313</td>
+		<td style="white-space: nowrap;">1070</td>
+		<td style="white-space: nowrap;">418</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q2</td>
+		<td style="white-space: nowrap;">313</td>
+		<td style="white-space: nowrap;">1071</td>
+		<td style="white-space: nowrap;">418</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q3</td>
+		<td style="white-space: nowrap;">338</td>
+		<td style="white-space: nowrap;">1156</td>
+		<td style="white-space: nowrap;">451</td>
+	</tr>
+	<tr>
+		<td class="stub1">2015Q4</td>
+		<td style="white-space: nowrap;">343</td>
+		<td style="white-space: nowrap;">1166</td>
+		<td style="white-space: nowrap;">457</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q1</td>
+		<td style="white-space: nowrap;">338</td>
+		<td style="white-space: nowrap;">1158</td>
+		<td style="white-space: nowrap;">452</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q2</td>
+		<td style="white-space: nowrap;">330</td>
+		<td style="white-space: nowrap;">1161</td>
+		<td style="white-space: nowrap;">444</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q3</td>
+		<td style="white-space: nowrap;">312</td>
+		<td style="white-space: nowrap;">1139</td>
+		<td style="white-space: nowrap;">424</td>
+	</tr>
+	<tr>
+		<td class="stub1">2016Q4</td>
+		<td style="white-space: nowrap;">299</td>
+		<td style="white-space: nowrap;">1127</td>
+		<td style="white-space: nowrap;">410</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q1</td>
+		<td style="white-space: nowrap;">309</td>
+		<td style="white-space: nowrap;">1141</td>
+		<td style="white-space: nowrap;">421</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q2</td>
+		<td style="white-space: nowrap;">314</td>
+		<td style="white-space: nowrap;">1152</td>
+		<td style="white-space: nowrap;">427</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q3</td>
+		<td style="white-space: nowrap;">304</td>
+		<td style="white-space: nowrap;">1134</td>
+		<td style="white-space: nowrap;">416</td>
+	</tr>
+	<tr>
+		<td class="stub1">2017Q4</td>
+		<td style="white-space: nowrap;">303</td>
+		<td style="white-space: nowrap;">1162</td>
+		<td style="white-space: nowrap;">419</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q1</td>
+		<td style="white-space: nowrap;">291</td>
+		<td style="white-space: nowrap;">1157</td>
+		<td style="white-space: nowrap;">403</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q2</td>
+		<td style="white-space: nowrap;">300</td>
+		<td style="white-space: nowrap;">1165</td>
+		<td style="white-space: nowrap;">413</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q3</td>
+		<td style="white-space: nowrap;">309</td>
+		<td style="white-space: nowrap;">1186</td>
+		<td style="white-space: nowrap;">425</td>
+	</tr>
+	<tr>
+		<td class="stub1">2018Q4</td>
+		<td style="white-space: nowrap;">317</td>
+		<td style="white-space: nowrap;">1182</td>
+		<td style="white-space: nowrap;">432</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q1</td>
+		<td style="white-space: nowrap;">309</td>
+		<td style="white-space: nowrap;">1195</td>
+		<td style="white-space: nowrap;">424</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q2</td>
+		<td style="white-space: nowrap;">314</td>
+		<td style="white-space: nowrap;">1254</td>
+		<td style="white-space: nowrap;">431</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q3</td>
+		<td style="white-space: nowrap;">314</td>
+		<td style="white-space: nowrap;">1260</td>
+		<td style="white-space: nowrap;">437</td>
+	</tr>
+	<tr>
+		<td class="stub1">2019Q4</td>
+		<td style="white-space: nowrap;">308</td>
+		<td style="white-space: nowrap;">1273</td>
+		<td style="white-space: nowrap;">428</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q1</td>
+		<td style="white-space: nowrap;">311</td>
+		<td style="white-space: nowrap;">1255</td>
+		<td style="white-space: nowrap;">430</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q2</td>
+		<td style="white-space: nowrap;">325</td>
+		<td style="white-space: nowrap;">1273</td>
+		<td style="white-space: nowrap;">448</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q3</td>
+		<td style="white-space: nowrap;">311</td>
+		<td style="white-space: nowrap;">1269</td>
+		<td style="white-space: nowrap;">431</td>
+	</tr>
+	<tr>
+		<td class="stub1">2020Q4</td>
+		<td style="white-space: nowrap;">308</td>
+		<td style="white-space: nowrap;">1278</td>
+		<td style="white-space: nowrap;">429</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q1</td>
+		<td style="white-space: nowrap;">288</td>
+		<td style="white-space: nowrap;">1259</td>
+		<td style="white-space: nowrap;">406</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q2</td>
+		<td style="white-space: nowrap;">296</td>
+		<td style="white-space: nowrap;">1274</td>
+		<td style="white-space: nowrap;">415</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q3</td>
+		<td style="white-space: nowrap;">294</td>
+		<td style="white-space: nowrap;">1263</td>
+		<td style="white-space: nowrap;">411</td>
+	</tr>
+	<tr>
+		<td class="stub1">2021Q4</td>
+		<td style="white-space: nowrap;">300</td>
+		<td style="white-space: nowrap;">1262</td>
+		<td style="white-space: nowrap;">419</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q1</td>
+		<td style="white-space: nowrap;">305</td>
+		<td style="white-space: nowrap;">1348</td>
+		<td style="white-space: nowrap;">430</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q2</td>
+		<td style="white-space: nowrap;">310</td>
+		<td style="white-space: nowrap;">1327</td>
+		<td style="white-space: nowrap;">433</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q3</td>
+		<td style="white-space: nowrap;">330</td>
+		<td style="white-space: nowrap;">1350</td>
+		<td style="white-space: nowrap;">457</td>
+	</tr>
+	<tr>
+		<td class="stub1">2022Q4</td>
+		<td style="white-space: nowrap;">334</td>
+		<td style="white-space: nowrap;">1405</td>
+		<td style="white-space: nowrap;">465</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q1</td>
+		<td style="white-space: nowrap;">321</td>
+		<td style="white-space: nowrap;">1351</td>
+		<td style="white-space: nowrap;">447</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q2</td>
+		<td style="white-space: nowrap;">327</td>
+		<td style="white-space: nowrap;">1399</td>
+		<td style="white-space: nowrap;">457</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q3</td>
+		<td style="white-space: nowrap;">329</td>
+		<td style="white-space: nowrap;">1412</td>
+		<td style="white-space: nowrap;">461</td>
+	</tr>
+	<tr>
+		<td class="stub1">2023Q4</td>
+		<td style="white-space: nowrap;">328</td>
+		<td style="white-space: nowrap;">1451</td>
+		<td style="white-space: nowrap;">462</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q1</td>
+		<td style="white-space: nowrap;">322</td>
+		<td style="white-space: nowrap;">1415</td>
+		<td style="white-space: nowrap;">453</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q2</td>
+		<td style="white-space: nowrap;">327</td>
+		<td style="white-space: nowrap;">1461</td>
+		<td style="white-space: nowrap;">462</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q3</td>
+		<td style="white-space: nowrap;">322</td>
+		<td style="white-space: nowrap;">1442</td>
+		<td style="white-space: nowrap;">455</td>
+	</tr>
+	<tr>
+		<td class="stub1">2024Q4</td>
+		<td style="white-space: nowrap;">315</td>
+		<td style="white-space: nowrap;">1467</td>
+		<td style="white-space: nowrap;">451</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q1</td>
+		<td style="white-space: nowrap;">332</td>
+		<td style="white-space: nowrap;">1525</td>
+		<td style="white-space: nowrap;">471</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q2</td>
+		<td style="white-space: nowrap;">333</td>
+		<td style="white-space: nowrap;">1484</td>
+		<td style="white-space: nowrap;">469</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q3</td>
+		<td style="white-space: nowrap;">327</td>
+		<td style="white-space: nowrap;">1497</td>
+		<td style="white-space: nowrap;">463</td>
+	</tr>
+	<tr>
+		<td class="stub1">2025Q4</td>
+		<td style="white-space: nowrap;">325</td>
+		<td style="white-space: nowrap;">1548</td>
+		<td style="white-space: nowrap;">464</td>
+	</tr>
+	<tr>
+		<td class="stub1">2026Q1</td>
+		<td style="white-space: nowrap;">330</td>
+		<td style="white-space: nowrap;">1518</td>
+		<td style="white-space: nowrap;">468</td>
+	</tr>
+	<tr>
+		<td class="stub1">2026Q2</td>
+		<td style="white-space: nowrap;">330</td>
+		<td style="white-space: nowrap;">1521</td>
+		<td style="white-space: nowrap;">468</td>
+	</tr>
+	<tr>
+		<td class="stub1">2026Q3</td>
+		<td style="white-space: nowrap;">341</td>
+		<td style="white-space: nowrap;">1530</td>
+		<td style="white-space: nowrap;">482</td>
+	</tr>
+	<tr>
+		<td class="footnote" colspan="4">
+			<a id="information">
+				<b>Table information:</b>
+			</a>
+			<br />Units:<br />Index, Magnitude = Units<br /><br /><a id="footnotes"><b>Footnotes:</b></a><br /> <br />Symbols:<br />.. figure not available<br />C: Confidential<br />E: Early Estimate<br />P: Provisional<br />R: Revised<br />S: Suppressed<br /><br />Status flags are not displayed<br /><br />Table reference: <br />OTP005AA<br /><br />Last updated:<br />02 December 2026 10:45am<br /><br />Source: Statistics New Zealand<br />Contact: Information Centre<br />Telephone: 0508 525 525<br />Email:<a href="mailto:info@stats.govt.nz">info@stats.govt.nz</a><br /><br /><br /></td>
+	</tr>
+</table>	</body>
+</html>

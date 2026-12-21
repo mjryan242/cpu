@@ -103,7 +103,7 @@ estimate the dynamic responses of a range of agricultural variables including ou
 to innovations in the CPU index. We find that increases in climate policy uncertainty are followed
 by declines in agricultural investment intentions and own-activity
 expectations, with the largest estimated declines occurring
-approximately five quarters after the shock. Lower investment intentions translate into lower investment, with farm building consents falling and tractor imports also being lower.  Finally, the volume of output in the Agriculture sector falls by around five per cent and remains subdued longer than expectations.  
+approximately five quarters after the shock. Lower investment intentions translate into lower investment, with farm building consents falling and farm machinery imports also being lower.  Finally, the volume of output in the Agriculture sector falls by around five per cent and remains subdued longer than expectations.  
 
 This paper contributes to the literature in two principal ways.
 First, we   provide evidence on the agricultural consequences of
@@ -710,36 +710,102 @@ credit demand from changes in credit supply or debt repayment behaviour.
 The survey measures record what farmers intend to do rather than what they spend. To examine whether
 the decline in intentions carries through to realised expenditure, we estimate the baseline
 specification for three measures of farm capital and input purchases: building consents for farm
-buildings, and imports of tractors (HS heading 8701) and fertilisers (HS chapter 31) from Stats NZ
-Harmonised Trade statistics. Building consents record approved construction of sheds, barns,
+buildings, imports of farm machinery, and imports of fertilisers. The import data are from the Stats NZ
+Harmonised Trade statistics.
+
+\paragraph{Farm building consents.} Building consents record approved construction of sheds, barns,
 dairy sheds and other farm buildings before work begins, and so are an early indicator of farm
 construction investment. We use the floor area of new farm buildings consented (Stats NZ building
 consents issued, farm buildings), a volume measure that needs no deflator; the value of consents
 combines new buildings and alterations and has no farm-specific construction price deflator.
-Tractors and fertilisers are largely imported in New Zealand, so imports provide a quarterly
-measure of purchases that is available over the full sample.
 
-The import statistics are reported at cost including insurance and freight (CIF) for a set of
-country groups (APEC, ASEAN, Asia, the European Union, the Gulf Cooperation Council, the OECD and
-South America) rather than as a single all-country total. Because several groups overlap (ASEAN
-lies within Asia, APEC includes seven ASEAN members, and the OECD includes most EU members), we
-construct each series by summing groups that share no members, which gives a lower bound on total
-imports. Of the disjoint combinations available, we use the one with the largest value: OECD +
-ASEAN + GCC for tractors, which is the largest in every quarter and covers the main suppliers
-(Japan, Korea, the United States, the United Kingdom, Turkey and the European Union), and APEC +
-EU + GCC for fertilisers, which is the largest in 80\% of quarters and covers China, Russia,
-Australia, North America, South-East Asia and the Gulf states. The fertiliser series is therefore the sum of imports from APEC, EU and GCC member countries, and the tractor series the sum of imports from OECD, ASEAN and GCC member countries. The alternative aggregations have
-quarterly growth rates that are highly correlated with these (0.98 for tractors and 0.96 for
-fertilisers), and give similar results. Tractor imports are deflated by the consumer price index.
-Fertiliser imports are deflated by the Stats NZ farm expense price index for fertiliser, lime and
+\paragraph{Farm machinery imports.} There is no quarterly series for farm investment in machinery that
+covers our sample, so we construct one from imports, which supply most of the tractors and much of the
+other machinery used on New Zealand farms. The series is built in four steps.
+
+First, we choose the products. Table~\ref{tab:machinery} lists the categories included: tractors,
+harvesting and mowing machinery, soil-preparation machinery and milking machines. Road tractors for
+semi-trailers fall under the same HS heading as farm tractors (8701) but are freight
+vehicles, so we exclude them. We also exclude track-laying tractors, which are used in construction and
+forestry as well as in farming. The HS classification replaced the single code for other tractors with
+five codes defined by engine power from 2017Q1. We sum the old and new codes, so the series is
+continuous across the change.
+
+Second, we add up imports across countries. We use the value for duty in New Zealand dollars, which
+excludes international freight and insurance, so that changes in shipping costs are not recorded as
+changes in investment. The number of cells that can be downloaded from Stats NZ at one time is limited,
+so we use country groups rather than every individual country: the OECD, ASEAN and the Gulf
+Cooperation Council (GCC), plus China and India. No country belongs to more than one of these, so
+nothing is counted twice. Together they account for 99.7\% of the value of imports of
+tractors and soil-preparation machinery from all countries between 2024Q4 and 2026Q3, the period for which
+we checked coverage. Total farm machinery imports in quarter $t$ are then
+\begin{equation}
+M_t = \sum_{i \in \mathcal{P}} \sum_{c \in \mathcal{C}} V_{ict},
+\end{equation}
+where $V_{ict}$ is the value for duty of product $i$ from country or country group $c$, $\mathcal{P}$ is the
+set of products in Table~\ref{tab:machinery} and $\mathcal{C}$ is the set of five countries and groups.
+
+Third, we seasonally adjust the total. Machinery imports are highly seasonal: they are about 40\% above
+their underlying level in the September quarter and about 20\% below it in the first half of the year.
+We decompose $\ln M_t$ into trend, seasonal and remainder components using
+the robust version of the STL procedure \citep{cleveland1990stl}, estimated over 1998Q3--2026Q3, and
+subtract the seasonal component $S_t$. The adjusted series shows no remaining
+seasonality in its quarterly growth rate ($F$-test, $p = 0.70$).
+
+Fourth, we deflate by the price of farm machinery, $P^{K}_t$, measured by the Stats NZ capital goods price index for
+agricultural or forestry machinery. The real series is
+\begin{equation}
+X_t = \frac{\exp\left(\ln M_t - S_t\right)}{P^{K}_t}.
+\end{equation}
+This index is preferable to a general price index because it follows the prices of the
+goods being imported, including changes that result from movements in the exchange rate. We do not use the
+import price index for all machinery and plant: it falls by almost two-thirds between 1999 and 2022, while farm
+machinery prices rise by 43\%, so it would greatly overstate the growth in real farm machinery imports.
+
+The series has three limitations. It omits machinery made in New Zealand. It includes some
+non-farm equipment, principally lawn mowers, which are classified with harvesting machinery. It also excludes
+any values that Stats NZ suppresses as confidential.
+
+\begin{table}[htbp]
+\centering
+\caption{Products included in the farm machinery import series}
+\label{tab:machinery}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xlr}
+\toprule
+Product & HS code & Share (\%) \\
+\midrule
+Other tractors (not single-axle, road or track-laying) & 8701.90; 8701.91--95 from 2017 & 53.6 \\
+Single-axle tractors & 8701.10 & $<0.1$ \\
+Harvesting and threshing machinery, balers, mowers, and machines for cleaning, sorting or grading produce & 8433 & 35.9 \\
+Machinery for soil preparation or cultivation (including lawn and sports-ground rollers) & 8432 & 10.2 \\
+Milking machines & 8434.10 & 0.3 \\
+\bottomrule
+\end{tabularx}
+\vspace{4pt}
+
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Share of the total nominal value for duty, 2000Q1--2025Q4. Source: Stats NZ, Harmonised Trade
+Imports. Countries: OECD, ASEAN and GCC members, China and India.
+\end{minipage}
+\end{table}
+
+\paragraph{Fertiliser imports.} Fertilisers (HS chapter 31) are also largely imported. These data are measured
+at cost including insurance and freight (CIF) for a set of country groups. Because several groups overlap
+(ASEAN lies within Asia, APEC includes seven ASEAN members, and the OECD includes most EU members), we
+sum groups that share no members, which gives a lower bound on total imports. Of the disjoint
+combinations available, we use APEC + EU + GCC, which is the largest in 80\% of quarters and
+covers China, Russia, Australia, North America, South-East Asia and the Gulf states. The main alternative
+(OECD + ASEAN + GCC) has a quarterly growth rate that is highly correlated with this series (0.96) and gives
+similar results. Fertiliser imports are deflated by the Stats NZ farm expense price index for fertiliser, lime and
 seeds, so that the series approximates import volumes rather than reflecting the large swings in
-world fertiliser prices in 2008 and 2022. Each outcome enters as the cumulative change in its log
+world fertiliser prices in 2008 and 2022.
+
+\paragraph{Specification.} Each outcome enters as the cumulative change in its log
 level, $z_{t+h} = 100\,(\ln X_{t+h} - \ln X_{t-1})$, so responses are per cent changes in the
-level. Because the consent and import series are not seasonally adjusted, the regressions add quarter
+level. Because the consent and fertiliser series are not seasonally adjusted, their regressions add quarter
 dummies; with the outcome measured relative to $t-1$, the seasonal component at each horizon
 depends only on the quarter of the shock, so these dummies absorb it. All other controls, the
-lag structure and inference follow the baseline. The import series end in 2025Q4, when the
-deflators end; the consent series runs to 2026Q3.
+lag structure and inference follow the baseline.
 
 Figure~\ref{fig:imports} reports the responses. The floor area of farm buildings consented falls
 with a delay. It is little changed in the first year, falls to 28\% below its pre-shock level at
@@ -753,33 +819,37 @@ fall in consents following the trough in investment intentions at quarter five, 
 intentions translating into fewer construction projects once planning lags have passed, although
 the evidence rests on individual horizons rather than on a significant average effect.
 
-Real tractor imports drift down after a CPU shock,
-reaching roughly 20\% below their pre-shock level after seven quarters and 29--36\% after
-twelve, but the response is imprecise: no horizon is significant at the 90\% level and the average
-over quarters two to five is close to zero ($-1.9\%$, $p = 0.93$). Fertiliser import volumes show
-no systematic response. Both series are volatile at a quarterly frequency (the standard deviation
-of quarterly growth is about 33\% for tractors and 60\% for fertilisers) because imports arrive in
-lumpy shipments, which limits what can be inferred from them. Heading 8701 also includes road
-tractors for semi-trailers, so the tractor series mixes farm machinery with heavy transport
-equipment. Taken together, the realised measures point in the same direction as the survey
+Real farm machinery imports also fall with a delay. They show no fall up to
+quarter two, are 16\% below their pre-shock level at quarter five and 19\% below at quarter seven in the
+baseline (13\% and 15\% in the full sample), and are 29\% lower at quarter twelve (21\% in the full
+sample). The fall at quarter five coincides with the trough in investment intentions. The estimates are
+imprecise, however. The 68\% bands exclude zero at quarters five to seven, eleven and twelve in the
+baseline, but the 90\% band does so only at quarter twelve, and only narrowly; in the full sample no horizon is
+significant at the 90\% level. The average response is $-7.0\%$ over quarters two to five ($p = 0.51$) and
+$-12.9\%$ over quarters six to nine ($p = 0.34$). The path is similar if we use the unadjusted
+series with quarter dummies, or exclude harvesting and mowing machinery and with it lawn mowers,
+although quarter twelve is then no longer significant at the 90\% level. Fertiliser import volumes show
+no systematic response. Both import series are volatile at a quarterly frequency (the standard deviation
+of quarterly growth is about 18\% for farm machinery after seasonal adjustment and 60\% for fertilisers) because
+imports arrive in lumpy shipments, which limits what can be inferred from them. Taken together, the realised measures point in the same direction as the survey
 evidence, most clearly for farm buildings, but they are noisy enough that we do not regard them
 as establishing that realised investment falls.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.92\textwidth]{fig_D_invest_imports.png}
-\caption{Responses of farm building consents and tractor and fertiliser imports to a climate
+\caption{Responses of farm building consents and farm machinery and fertiliser imports to a climate
 policy uncertainty shock}
 \label{fig:imports}
 \begin{minipage}{\textwidth}\footnotesize
 \textit{Notes:} Responses to a one-standard-deviation increase in the CPU index, as cumulative per
 cent changes in the level. Farm building consents: floor area of new farm buildings consented
-(Stats NZ). Tractor imports: HS 8701, sum of the CIF values of imports from OECD, ASEAN and GCC members,
-deflated by the CPI. Fertiliser import volume: HS chapter 31, sum of the CIF values of imports
+(Stats NZ). Farm machinery imports: value for duty of the products in Table~\ref{tab:machinery}, seasonally adjusted and
+deflated by the capital goods price index for agricultural or forestry machinery. Fertiliser import volume: HS chapter 31, sum of the CIF values of imports
 from APEC, EU and GCC member countries (groups with no members in common), deflated by the Stats NZ farm expense price index for fertiliser, lime and seeds. Left
 column: full sample without a COVID-19 control. Right column: baseline with the COVID-19 dummy
 aligned with the outcome date. Specification as in Figure~\ref{fig:main}, with quarter dummies
-added. Dark bands: 68\% confidence intervals; light bands: 90\%.
+added for consents and fertiliser. Dark bands: 68\% confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 

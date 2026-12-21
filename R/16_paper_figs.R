@@ -3,11 +3,12 @@
 #   fig_B_surveys.png      Figure 2: investment intentions, own-activity expectations, export intentions
 #   fig_B_gdp.png          Figure 3: agriculture GDP, food & beverage manufacturing GDP, total real GDP
 #                          (total GDP: official Stats NZ GDP(P), chain volume, seasonally adjusted)
-#   fig_D_invest_imports.png  Figure 4: farm building consents (floor area), tractor imports, fertiliser volume
+#   fig_D_invest_imports.png  farm building consents (floor area), farm machinery imports, fertiliser volume
+#                          (farm machinery: built, seasonally adjusted and deflated in 21_farm_machinery.R)
 # Each row: full sample without a COVID control (left) vs baseline with the COVID dummy at the outcome date (right).
 # Baseline system: lag-augmented LP, p = 5, HC3, h = 0..12; W = [CPU, EPU, world dairy, GDP, inflation, OCR, own];
 # drought contemporaneous + 5 lags; CPU ordered first. GDP and import/consent outcomes are cumulative % changes in
-# the level; consents and imports are not seasonally adjusted, so quarter-of-shock dummies are added.
+# the level; consents and fertiliser are not seasonally adjusted, so quarter-of-shock dummies are added for them.
 # Survey and sector-GDP responses are read from 04_phaseB.R; total GDP, consents and imports are estimated here.
 
 source(file.path("R", "lp_functions.R"))
@@ -20,7 +21,8 @@ pb  <- merge(pb, fi, by = "quarter", all.x = TRUE)
 pb  <- pb[order(pb$year, pb$qtr), ]
 g   <- function(x) c(NA, 100 * diff(log(x)))
 pb$fb_floor <- g(pb$fb_floor_new)                    # floor area of new farm buildings consented (volume)
-pb$trac     <- g(pb$trac_cif) - pb$infl              # real tractor imports (OECD + ASEAN + GCC)
+fm <- read.csv(file.path("data", "farm_machinery.csv"))      # quarterly, consecutive quarters, from 1998 Q3
+pb$mach     <- (g(fm$mach_sa) - g(fm$p_defl))[match(pb$quarter, fm$quarter)]   # real farm machinery imports, seas. adj.
 pb$fert_vol <- g(pb$fert_cif) - g(pb$fpi_fls)        # fertiliser imports (APEC + EU + GCC) / FPI fertiliser
 go <- read.csv(file.path("..", "final", "GDP_P.csv"), check.names = FALSE)   # Stats NZ GDP(P), $m, chain volume, seasonally adjusted
 names(go) <- c("q", "lvl"); go$quarter <- sub("Q", " Q", go$q)
@@ -46,21 +48,21 @@ for (s in c("ag_invint", "ag_activity", "ag_export", "gdp_ag", "gdp_foodbev"))
   R[[s]] <- lapply(phaseB_names, function(v) res[[v]][[s]])
 R$gdp_p    <- lapply(versions, function(cv) lp1("gdp_p", cv))   # W keeps the dissertation GDP control
 R$fb_floor <- lapply(versions, function(cv) lp1("fb_floor", cv, exog = seas))
-R$trac     <- lapply(versions, function(cv) lp1("trac", cv, exog = seas))
+R$mach     <- lapply(versions, function(cv) lp1("mach", cv))
 R$fert_vol <- lapply(versions, function(cv) lp1("fert_vol", cv, exog = seas))
 
 labs <- c(ag_invint = "Ag investment intentions (net %)", ag_activity = "Ag own-activity expectations (net %)",
           ag_export = "Ag export intentions (net %)", gdp_ag = "Agriculture GDP (% level)",
           gdp_foodbev = "Food & beverage manufacturing GDP (% level)", gdp_p = "Real GDP (% level)",
           fb_floor = "Farm building consents, floor area (% level)",
-          trac = "Tractor imports, real (% level)", fert_vol = "Fertiliser import volume (% level)")
+          mach = "Farm machinery imports, real (% level)", fert_vol = "Fertiliser import volume (% level)")
 pair <- function(s) {
   yl <- range(unlist(lapply(R[[s]], function(r) c(r$lo90, r$hi90))))
   Map(function(r, nm) plot_irf(r, sprintf("%s\n%s", labs[s], nm)) + coord_cartesian(ylim = yl), R[[s]], names(versions))
 }
 figs <- list(fig_B_surveys = c("ag_invint", "ag_activity", "ag_export"),
              fig_B_gdp = c("gdp_ag", "gdp_foodbev", "gdp_p"),
-             fig_D_invest_imports = c("fb_floor", "trac", "fert_vol"))
+             fig_D_invest_imports = c("fb_floor", "mach", "fert_vol"))
 dir.create(file.path("paper", "figures"), recursive = TRUE, showWarnings = FALSE)
 for (f in names(figs))
   suppressMessages(save_panel(unlist(lapply(figs[[f]], pair), recursive = FALSE),
@@ -77,7 +79,7 @@ write.csv(tab, file.path("output", "tables", "paper_fig_irfs.csv"), row.names = 
 cat("\n=== Paper figures: responses h0-12 ===\n")
 for (s in names(R)) for (nm in names(versions)) cat(sprintf("%-11s %-38s %s\n", s, nm, sig(R[[s]][[nm]])))
 
-new_series <- list(gdp_p = NULL, fb_floor = seas, trac = seas, fert_vol = seas)
+new_series <- list(gdp_p = NULL, fb_floor = seas, mach = NULL, fert_vol = seas)
 P <- do.call(rbind, lapply(names(new_series), function(s) do.call(rbind, lapply(c(2, 6), function(h0)
   do.call(rbind, Map(function(cv, nm) cbind(version = nm, hs = sprintf("h%d-%d", h0, h0 + 3),
     pool1(s, cv, exog = new_series[[s]], hs = h0:(h0 + 3))), versions, names(versions)))))))

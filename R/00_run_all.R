@@ -21,6 +21,7 @@ source(file.path("R", "11_fx_control.R"),     echo = FALSE)
 source(file.path("R", "12_twi.R"),            echo = FALSE)
 source(file.path("R", "14_farm_invest_lp.R"), echo = FALSE)
 source(file.path("R", "15_fert_price.R"),     echo = FALSE)
+source(file.path("R", "21_farm_machinery.R"), echo = FALSE)   # farm machinery imports: build, seasonally adjust, deflate, LP checks
 source(file.path("R", "16_paper_figs.R"),     echo = FALSE)   # main-text figures 2-4
 source(file.path("R", "17_gdp_sector_decomp.R"), echo = FALSE) # industry decomposition of the GDP response
 source(file.path("R", "18_gdp_official.R"),   echo = FALSE)   # official GDP(P) vs dissertation GDP series
