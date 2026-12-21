@@ -54,7 +54,7 @@ in 2013; in 2009, entry was deferred to 2015; in 2012, the start date
 was removed altogether; in 2019, farm-level pricing was promised by
 2025; in 2024, agriculture was removed from the ETS; and in 2025, the
 government abandoned any pricing commitment before 2030. These six
-decisions across four governments has meant the question for farmers has been less about what emissions (or emissions reduction) will cost, and more about whether farmers will need to deal with emissions at all. This creats considerable
+decisions across four governments has meant the question for farmers has been less about what emissions (or emissions reduction) will cost, and more about whether farmers will need to deal with emissions at all. This creates considerable
 uncertainty for farmers making long-lived decisions about land use,
 herd size, irrigation and on-farm infrastructure. This paper examines
 how climate policy uncertainty affects investment intentions, expectations, and
@@ -64,8 +64,7 @@ Climate policy is particularly susceptible to two sources of
 uncertainty. First, climate change, and therefore the need for abatement in its causes, is politically contested, so
 uncertainty about electoral outcomes translates into uncertainty
 about future climate policy. Second, climate policy suffers from time % EDIT
-inconsistency \citep{kydland1977rules, helm2003credible,
-brunner2012credible}. Governments may have incentives to revise
+inconsistency \citep{kydland1977rules, helm2003credible}. Governments may have incentives to revise
 or withdraw previously announced policies once their costs become
 apparent to voters, particularly when many of the policy benefits
 accrue beyond the electoral cycle. For agricultural producers,
@@ -441,26 +440,24 @@ substantial climate-policy development or debate.
 
 % [DISS 3.3]  Comparison with EPU. Figure drawn by R/19_fig_cpu_epu.R (both indices standardised
 % in levels; correlation with the log-EPU control used in the LPs is 0.53).
-One concern is that our approach might pick up general economic policy uncertainty. In
-Figure~\ref{fig:cpuepu} we compare our New Zealand Climate Policy Uncertainty (CPU) index with the Economic Policy
-Uncertainty (EPU) index of \cite{ali2022economic} from 2000Q1 to 2025Q4.   Both indices show similar movements, and this is
-clear in the 2016 period and onward, when uncertainty generally rises across both measures.
-However, the timing and magnitude of their fluctuations differ. The two indices have a correlation
-of 0.50 in levels, which largely reflects this common upward movement, but their quarter-to-quarter
-changes are essentially uncorrelated (correlation $-0.03$). For example, the EPU index
-records a substantial increase around 2009 in line with the Global Financial Crisis, while the
-CPU index rises more sharply around 2019 and reaches a particularly high level in 2023. The EPU
-index sees a sharp rise in 2025, while the CPU index does not rise by a similarly large amount.
-This divergence may reflect heightened uncertainty about international trade policy, especially
-as this was a time of deep uncertainty with changing US tariff announcements and ongoing
-geopolitical tensions \citep{treasury2025befu}. There were also concerns surrounding the energy
-market linked to ongoing wars. These developments contributed to broader economic uncertainty but
-were not necessarily linked to uncertainty about New Zealand's domestic climate policy. These
-differences suggest that the constructed CPU index is not simply reproducing movements in general
-economic policy uncertainty but may be capturing uncertainty associated with climate policy
-developments. While this comparison does not independently establish the index's validity, it is
-useful to see the shared movements and periods of divergence that demonstrate that the measure
-captures a distinct trait of policy uncertainty in New Zealand.
+ One concern is that our index might pick up general economic policy uncertainty. In
+Figure~\ref{fig:cpuepu} we compare our New Zealand Climate Policy Uncertainty (CPU) index with
+the Economic Policy Uncertainty (EPU) index of \citet{ali2022economic} from 2000Q1 to 2025Q4.
+Both indices show a similar trend: after both having a near-zero trend, from 2016 onwards, uncertainty generally rises on both
+measures. The correlation between the two indices in levels is 0.50, which largely reflects this
+common upward movement. The timing and magnitude of their fluctuations, however, differ. The EPU
+index rises sharply in late 2008, with the Global Financial Crisis, and in 2020, during the
+COVID-19 pandemic, when the CPU index falls on both those occasions. The CPU index instead rises from late 2006 to 2008,
+as the Emissions Trading Scheme was designed and legislated; it also rises around the passage of the Zero
+Carbon Act in 2019, and in 2023. In 2025 the EPU index rises sharply while
+the CPU index does not, which likely reflects heightened uncertainty about international trade
+policy as US tariff announcements changed repeatedly amid ongoing geopolitical tensions
+\citep{treasury2025befu}. As a result, quarter-to-quarter
+changes in the two indices are essentially uncorrelated (correlation $-0.03$). The differences we document, and the low correlation,
+suggest that the CPU index is not simply reproducing movements in general economic policy
+uncertainty but captures uncertainty associated with climate policy developments. Nevertheless,
+because the two indices share a common trend, we include the EPU index as a control in the
+local projections, so that the CPU shocks are identified net of fluctuations in general economic policy uncertainty
 
 \begin{figure}[htbp]
 \centering
@@ -477,7 +474,8 @@ ETS: Emissions Trading Scheme; ERP: Emissions Reduction Plan; HWEN: He Waka Eke 
 \end{figure}
 
 % =====================================================================================
-\section{Data}\label{sec:data}
+\section{Methodology}\label{sec:data}
+\subsection{Data}\label{sec:data}
 % =====================================================================================
 
 % [DISS 4]  REFRAME: the dissertation's data section listed the macro variables. Only the
@@ -505,7 +503,7 @@ business confidence, own-activity expectations, investment intentions and export
 each converted to quarterly averages and used in levels.
 
 % =====================================================================================
-\section{Empirical methodology}\label{sec:method}
+\subsection{Empirical methodology}\label{sec:method}
 % =====================================================================================
 
 % [DISS 5]
@@ -524,16 +522,45 @@ in climate policy uncertainty. The analysis aims to answer a similar question to
 \subsection{Local projections}
 
 % [DISS 5.1]
-Local projections are an econometric method used to examine dynamic relationships in which a
-variable's response may develop over time rather than produce a single static outcome, with the
-central idea being to estimate a separate regression at each horizon of interest, rather than
-extrapolating increasingly distant responses from a single dynamic model
-\citep{jorda2005estimation}. Local projections estimate impulse response functions (IRFs), which
-track how an economic variable responds to a change in another variable. At $h = 0$, the model
-estimates the response right after a CPU shock and at $h = 1$, the response one quarter later;
-and so on.
-% [cut: "In this study, we estimate responses over a 20-quarter horizon ..." -- the paper uses
-%  h = 0..12 in the main text and h = 0..20 in the appendix.]
+The response of macroeconomic variables to climate policy uncertainty might unfold over many quarters post the initial change in uncertainty. For example, if uncertainty leads to less investment and thus a permanently lower capital stock, the impact on output could be long-lived. Local projections \citep{jorda2005estimation} is an econometric method used to estimate how a
+variable's response may develop over time.  Specifically, we estimate:
+
+\begin{equation}\label{eq:lp}
+ z_{i,t+h} = \alpha_h + \beta_h \,\mathrm{CPU}_t + \sum_{l=1}^{5} \Gamma_{h,l}' W_{t-l}
+  + \sum_{l=0}^{5} \delta_{h,l}\, D_{t-l} + \phi_h\, c_{t,h} + u_{t+h},
+ \end{equation}
+
+  $z = y_{t+h}$ is our outcome of interest. When our outcome of interest is an Agricultural business
+expectations measure, from the ANZ Business Outlook survey, we use it in levels and $z = y_{t+h}$ measures the change in the net balance of respondents (those who say they expect an increase less those that expect a decrease in the particular activity being asked about). We lok at expectations about the following activities: own-activity expectations, investment intentions and export intentions,
+each converted to quarterly averages and used in levels. For variables, where the outcome of interest is growth rates (real, i.e. volume, sector GDP) we report the outcome as the cumulative \% change in the level $z = sum_{k=0}^{h} g_{t+k}$ (cumulative \% change in level). The
+coefficient at horizon $h$ is then the percentage change in the level of output
+relative to the quarter before the shock.
+
+We examine two industry measures from Stats NZ's production measure of GDP,
+both seasonally adjusted chain volumes of value added. The first is
+agriculture, which covers dairy farming; sheep, beef and grain farming;
+horticulture and fruit growing; and other livestock farming. It excludes
+forestry, fishing and agricultural support services. The second is food,
+beverage and tobacco product manufacturing, which covers the processing of farm
+output, chiefly dairy product manufacturing and meat processing, along with
+seafood, fruit and vegetable, bakery and beverage manufacturing. Because GDP
+measures value added, the value created when milk is made into milk powder, or
+livestock are processed into meat, is recorded in manufacturing rather than in
+agriculture. Much of New Zealand's agricultural production is processed in this
+way before export, so a fall in farm activity should also show up in food
+manufacturing.
+
+There is also a vector of control variables $W$ which contains lags of
+the Climate Policy Uncertainty index, Economic Policy Uncertainty Index, world dairy price growth, GDP growth, inflation, the Official Cash Rate, as well as lags of $z$. Our initial instinct is to include four lags owing to the seasonal nature of agricultural production.  However, following lag-augmented approach of \citet{montielolea2021local} we include an extra lag (so $p$ =5). \cite{montielolea2021local} note this allows the use of  heteroskedastically-robust standard errors, rather than auto , normally used with local projections. We also include $D$, drought index,  which is the soil-dryness (drought) index: ERA5-based national index from \citet{chipeniuk2026elnino}.\footnote{Agricultural output is sensitive to physical climate conditions such as droughts and extreme
+weather events, which can affect production regardless of climate policy uncertainty.
+\citet{kamber2013drying}, for example, estimate that the 2013 New Zealand drought reduced annual
+real GDP by approximately 0.3\%, potentially reaching 0.6\% given its severity in the North
+Island. Severe climate events may also coincide with increased public discussion of climate
+policy, so measured CPU and agricultural output may respond to a common physical climate event.} Finally, we report the impulse responses for two versions of the model. One without COVID-period dummy variable, and one with COVID-period dummy variable ($c_{t,h}$). The COVID-period dummy variable as a 1 assigned to quarters when New
+Zealand was in COVID-19 alert level 3 or 4 and 0 assigned to all other quarters.\footnote{To designate which
+periods received the dummy, we used media statements.}
+
+
 Local projections provide an alternative to estimating impulse responses using vector
 autoregressions (VARs). While VAR-based impulse responses are derived from an estimated dynamic
 system, which imposes restrictions on the shape of the response path, local projections estimate
