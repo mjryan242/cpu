@@ -658,152 +658,33 @@ confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 
-% ---- Agricultural output: dissertation text (6.3.1) ------------------------------------
-% [DISS 6.3.1]  REFRAME: written for AFF output growth; the paper uses agriculture GDP
-% (cumulative level). The forestry-offset argument applied to the combined AFF series.
-The timing of the estimated response may also reflect the gradual adjustment of agricultural
-supply. Biological production cycles, fixed capital and long-term land-use commitments can limit
-how quickly producers can respond to changing economic conditions. Agricultural supply-response
-models recognise these constraints through partial-adjustment mechanisms, whereby realised
-production adjusts gradually to changes in expectations and economic incentives
-\citep{siegle2024estimating}. Adjustment may also occur along different margins: producers can
-alter inputs, technology or production intensity without immediately changing the amount of land
-in production, while shifts between agricultural and alternative land uses represent a more
-extensive and potentially slower form of adjustment \citep{babcock2015extensive}.
-
-% [DISS 6.3.1]
-Climate policy may also influence how land and capital are allocated between agricultural and
-forestry activities. \citet{adams2012investigation} show that expectations about future carbon
-prices affect afforestation incentives and land-use decisions under New Zealand's Emissions
-Trading Scheme. More recently, approximately 3,300 square kilometres of pastoral land were
-reported to have been converted to forestry in New Zealand since 2017 \citep{craymer2026carbon}.
-Although these changes cannot be attributed solely to climate policy uncertainty, they do
-illustrate the potential scale of land-use adjustments associated with carbon incentives and
-other economic factors.
-
-% [DISS 6.3.1]  NOTE: the rebuilt model controls for drought directly; this paragraph now
-% motivates that control rather than stating a limitation.
-Agricultural output is sensitive to physical climate conditions such as droughts and extreme
-weather events, which can affect production regardless of climate policy uncertainty.
-\citet{kamber2013drying}, for example, estimate that the 2013 New Zealand drought reduced annual
-real GDP by approximately 0.3\%, potentially reaching 0.6\% given its severity in the North
-Island. Severe climate events may also coincide with increased public discussion of climate
-policy, so measured CPU and agricultural output may respond to a common physical climate event.
-
-% ---- Lending: dissertation text (6.3.3) ------------------------------------------------
-% [DISS 6.3.3]  NOTE: lending remains a null in the rebuilt results (pooled t = -0.7).
-Unlike forward-looking indicators, outstanding agricultural lending represents a stock of debt
-accumulated through borrowing and repayment decisions over previous periods and so changes in
-investment plans may not immediately translate into changes in outstanding debt. A decline in
-lending growth could reflect reduced demand for new borrowing as farmers postpone investment,
-increased repayments as businesses seek to reduce their debt exposure, or it could be a
-combination of both. Credit supply may also play a role if climate-related risks influence banks'
-assessments of agricultural borrowers. \citet{adamskane2023climate}, in a Reserve Bank of New
-Zealand climate-risk assessment, examine how alternative agricultural emissions-pricing scenarios
-could affect farm profitability and credit risk within major banks' agricultural lending
-portfolios but their analysis focuses on the consequences of different policy settings rather
-than uncertainty about future policy. The aggregate lending series cannot distinguish changes in
-credit demand from changes in credit supply or debt repayment behaviour.
+ 
+ 
 
 \subsection{Realised investment and input use}\label{sec:imports}
 
-The survey measures record what farmers intend to do rather than what they spend. To examine whether
-the decline in intentions carries through to realised expenditure, we estimate the baseline
-specification for two measures of farm investment, building consents for farm buildings and imports of
-farm machinery, and one measure of input use, imports of fertilisers. The import data are from the Stats NZ
+The survey measures reported in Figure \ref{fig:main} record what farmers intend to do rather than what they spend. To examine whether
+the decline in intentions carries through to realised expenditure/ investment, we estimate the baseline
+specification for two measures of farm investment, building consents for farm buildings  and imports of
+farm machinery; we also look at one measure of input use, imports of fertilisers. The import data are from the Stats NZ
 Harmonised Trade statistics.
 
-\paragraph{Farm building consents.} Building consents record approved construction of sheds, barns,
+ Building consents record approved construction of sheds, barns,
 dairy sheds and other farm buildings before work begins, and so are an early indicator of farm
-construction investment. We use the floor area of new farm buildings consented (Stats NZ building
-consents issued, farm buildings), a volume measure that needs no deflator; the value of consents
-combines new buildings and alterations and has no farm-specific construction price deflator.
+construction investment. We use the floor area of new farm buildings consented and this was sourced from Statistics New Zealand Infoshare; the value of consents
+combines new buildings and alterations.  
 
-\paragraph{Farm machinery imports.} There is no quarterly series for farm investment in machinery that
-covers our sample, so we construct one from imports, which supply most of the tractors and much of the
-other machinery used on New Zealand farms. The series is built in four steps.
-
-First, we choose the products. Table~\ref{tab:machinery} lists the categories included: tractors,
-harvesting and mowing machinery, soil-preparation machinery and milking machines. Road tractors for
-semi-trailers fall under the same HS heading as farm tractors (8701) but are freight
-vehicles, so we exclude them. We also exclude track-laying tractors, which are used in construction and
-forestry as well as in farming. The HS classification replaced the single code for other tractors with
-five codes defined by engine power from 2017Q1. We sum the old and new codes, so the series is
-continuous across the change.
-
-Second, we add up imports across countries. We use the value for duty in New Zealand dollars, which
-excludes international freight and insurance, so that changes in shipping costs are not recorded as
-changes in investment. The number of cells that can be downloaded from Stats NZ at one time is limited,
-so we use country groups rather than every individual country: the OECD, ASEAN and the Gulf
-Cooperation Council (GCC), plus China and India. No country belongs to more than one of these, so
-nothing is counted twice. Together they account for 99.7\% of the value of imports of
-tractors and soil-preparation machinery from all countries between 2024Q4 and 2026Q3, the period for which
-we checked coverage. Total farm machinery imports in quarter $t$ are then
-\begin{equation}
-M_t = \sum_{i \in \mathcal{P}} \sum_{c \in \mathcal{C}} V_{ict},
-\end{equation}
-where $V_{ict}$ is the value for duty of product $i$ from country or country group $c$, $\mathcal{P}$ is the
-set of products in Table~\ref{tab:machinery} and $\mathcal{C}$ is the set of five countries and groups.
-
-Third, we seasonally adjust the total. Machinery imports are highly seasonal: they are about 40\% above
-their underlying level in the September quarter and about 20\% below it in the first half of the year.
-We decompose $\ln M_t$ into trend, seasonal and remainder components using
-the robust version of the STL procedure \citep{cleveland1990stl}, estimated over 1998Q3--2026Q3, and
-subtract the seasonal component $S_t$. The adjusted series shows no remaining
-seasonality in its quarterly growth rate ($F$-test, $p = 0.70$).
-
-Fourth, we deflate by the price of farm machinery, $P^{K}_t$, measured by the Stats NZ capital goods price index for
-agricultural or forestry machinery. The real series is
-\begin{equation}
-X_t = \frac{\exp\left(\ln M_t - S_t\right)}{P^{K}_t}.
-\end{equation}
-This index is preferable to a general price index because it follows the prices of the
-goods being imported, including changes that result from movements in the exchange rate. We do not use the
-import price index for all machinery and plant: it falls by almost two-thirds between 1999 and 2022, while farm
-machinery prices rise by 43\%, so it would greatly overstate the growth in real farm machinery imports.
-
-The series has three limitations. It omits machinery made in New Zealand. It includes some
-non-farm equipment, principally lawn mowers, which are classified with harvesting machinery. It also excludes
-any values that Stats NZ suppresses as confidential.
-
-\begin{table}[htbp]
-\centering
-\caption{Products included in the farm machinery import series}
-\label{tab:machinery}
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xlr}
-\toprule
-Product & HS code & Share (\%) \\
-\midrule
-Other tractors (not single-axle, road or track-laying) & 8701.90; 8701.91--95 from 2017 & 53.6 \\
-Single-axle tractors & 8701.10 & $<0.1$ \\
-Harvesting and threshing machinery, balers, mowers, and machines for cleaning, sorting or grading produce & 8433 & 35.9 \\
-Machinery for soil preparation or cultivation (including lawn and sports-ground rollers) & 8432 & 10.2 \\
-Milking machines & 8434.10 & 0.3 \\
-\bottomrule
-\end{tabularx}
-\vspace{4pt}
-
-\begin{minipage}{\textwidth}\footnotesize
-\textit{Notes:} Share of the total nominal value for duty, 2000Q1--2025Q4. Source: Stats NZ, Harmonised Trade
-Imports. Countries: OECD, ASEAN and GCC members, China and India.
-\end{minipage}
-\end{table}
-
-\paragraph{Fertiliser imports.} Fertiliser is a running cost rather than an investment, so we use it to examine
+ We construct a  farm investment in machinery series from imports,\footnote{There is very little domestic production of farm  machinery in New Zealand [this claim needs to be checked]}. The series is an aggregation of the `value for duty' of tractors,
+harvesting and mowing machinery, soil-preparation machinery and milking machines and is deflated by the Statistics NZ capital goods price index for
+agricultural or forestry machinery. We seasonally-adjust the series using xxx; more details of the construction of the series is contained in Appendix \ref{sec:appM}. [is this logged?]
+ 
+ Fertiliser is a running cost rather than an investment, so we use it to examine
 whether farmers also cut back on inputs. New Zealand imports much of its finished fertiliser, but
 superphosphate is manufactured domestically from imported phosphate rock. We therefore sum imports of finished
-fertilisers (HS chapter 31) and of phosphate rock (natural calcium phosphates, HS 2510). The two do not overlap,
-and phosphate rock accounts for 17\% of the total over 2000--2025. As with machinery, imports are measured by value
-for duty, but here we sum over all countries individually. This matters because Morocco, the source of 61\% of phosphate
-rock imports, does not belong to any of the main country groups. We seasonally adjust the logged total with the same STL
-procedure ($F$-test for remaining seasonality, $p = 0.45$). The adjustment is applied to the total rather than to each
-component because phosphate rock arrives in a few large shipments and is close to zero in some quarters. We then
-deflate by the Stats NZ farm expense price index for fertiliser, lime and seeds, so that the series approximates
-import volumes rather than reflecting the large swings in world fertiliser prices in 2008 and 2022. Because
-manufacturers and distributors hold stocks, the series measures supply to the farm sector and need not
-match the timing of fertiliser use on farms.
+fertilisers   and of phosphate rock.  We seasonally adjust the logged total  and we then
+deflate the value series by the Stats NZ farm expense price index for fertiliser, lime and seeds.
 
-\paragraph{Specification.} Each outcome enters as the cumulative change in its log
+  Each outcome enters the local projections model set out in Equation as the cumulative change in its log
 level, $z_{t+h} = 100\,(\ln X_{t+h} - \ln X_{t-1})$, so responses are per cent changes in the
 level. Because the consent series is not seasonally adjusted, its regression adds quarter
 dummies; with the outcome measured relative to $t-1$, the seasonal component at each horizon
@@ -1014,7 +895,75 @@ part of climate policy itself.
 \appendix
 \renewcommand{\thefigure}{A\arabic{figure}}
 \setcounter{figure}{0}
-% =====================================================================================
+% 
+\section{Construction of data series}\label{sec:appM}
+ The series is built in four steps.
+
+First, we choose the products. Table~\ref{tab:machinery} lists the categories included: tractors,
+harvesting and mowing machinery, soil-preparation machinery and milking machines. Road tractors for
+semi-trailers fall under the same HS heading as farm tractors (8701) but are freight
+vehicles, so we exclude them. We also exclude track-laying tractors, which are used in construction and
+forestry as well as in farming. The HS classification replaced the single code for other tractors with
+five codes defined by engine power from 2017Q1. We sum the old and new codes, so the series is
+continuous across the change.
+
+Second, we add up imports across countries. We use the value for duty in New Zealand dollars, which
+excludes international freight and insurance, so that changes in shipping costs are not recorded as
+changes in investment. The number of cells that can be downloaded from Stats NZ at one time is limited,
+so we use country groups rather than every individual country: the OECD, ASEAN and the Gulf
+Cooperation Council (GCC), plus China and India. No country belongs to more than one of these, so
+nothing is counted twice. Together they account for 99.7\% of the value of imports of
+tractors and soil-preparation machinery from all countries between 2024Q4 and 2026Q3, the period for which
+we checked coverage. Total farm machinery imports in quarter $t$ are then
+\begin{equation}
+M_t = \sum_{i \in \mathcal{P}} \sum_{c \in \mathcal{C}} V_{ict},
+\end{equation}
+where $V_{ict}$ is the value for duty of product $i$ from country or country group $c$, $\mathcal{P}$ is the
+set of products in Table~\ref{tab:machinery} and $\mathcal{C}$ is the set of five countries and groups.
+
+Third, we seasonally adjust the total. Machinery imports are highly seasonal: they are about 40\% above
+their underlying level in the September quarter and about 20\% below it in the first half of the year.
+We decompose $\ln M_t$ into trend, seasonal and remainder components using
+the robust version of the STL procedure \citep{cleveland1990stl}, estimated over 1998Q3--2026Q3, and
+subtract the seasonal component $S_t$. The adjusted series shows no remaining
+seasonality in its quarterly growth rate ($F$-test, $p = 0.70$).
+
+Fourth, we deflate by the price of farm machinery, $P^{K}_t$, measured by the Stats NZ capital goods price index for
+agricultural or forestry machinery. The real series is
+\begin{equation}
+X_t = \frac{\exp\left(\ln M_t - S_t\right)}{P^{K}_t}.
+\end{equation}
+This index is preferable to a general price index because it follows the prices of the
+goods being imported, including changes that result from movements in the exchange rate. We do not use the
+import price index for all machinery and plant: it falls by almost two-thirds between 1999 and 2022, while farm
+machinery prices rise by 43\%, so it would greatly overstate the growth in real farm machinery imports.
+
+The series has three limitations. It omits machinery made in New Zealand. It includes some
+non-farm equipment, principally lawn mowers, which are classified with harvesting machinery. It also excludes
+any values that Stats NZ suppresses as confidential.
+
+\begin{table}[htbp]
+\centering
+\caption{Products included in the farm machinery import series}
+\label{tab:machinery}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xlr}
+\toprule
+Product & HS code & Share (\%) \\
+\midrule
+Other tractors (not single-axle, road or track-laying) & 8701.90; 8701.91--95 from 2017 & 53.6 \\
+Single-axle tractors & 8701.10 & $<0.1$ \\
+Harvesting and threshing machinery, balers, mowers, and machines for cleaning, sorting or grading produce & 8433 & 35.9 \\
+Machinery for soil preparation or cultivation (including lawn and sports-ground rollers) & 8432 & 10.2 \\
+Milking machines & 8434.10 & 0.3 \\
+\bottomrule
+\end{tabularx}
+\vspace{4pt}
+
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Share of the total nominal value for duty, 2000Q1--2025Q4. Source: Stats NZ, Harmonised Trade
+Imports. Countries: OECD, ASEAN and GCC members, China and India.
+\end{minipage}
+\end{table}=====================================================================================
 \section{Structural VAR estimates}\label{sec:appsvar}
 % =====================================================================================
 % Figure and numbers: R/20_svar_figs.R (output/tables/svar_fig_irfs.csv).
