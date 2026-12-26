@@ -748,19 +748,18 @@ aligned with the outcome date. Specification as in Figure~\ref{fig:main}. Dark b
 
 There are two key modelling decisions in our analysis. The first was assuming that no other variables in our local projections model affect climate change policy uncertainty contemporaneously. To test the importance of this assumption, we re-estimate the alternative version of the local projections model below:
 
-\begin{equation}\label{eq:lp}
+\begin{equation}\label{eq:lplast}
  z_{i,t+h} = \alpha_h + \beta_h \,\mathrm{CPU}_t + \sum_{l=0}^{5} \Gamma_{h,l}' W_{t-l}
   + \sum_{l=0}^{5} \delta_{h,l}\, D_{t-l} + \phi_h\, c_{t,h} + u_{t+h},
  \end{equation}
 
  
 
- The key change is that control variables, $W$, enter contemporaneously. In other words, it is assumed other variables in the model can affect climate change uncertainty in the same quarter. Figure \ref{fig:cpulast} shows our results are robust to this alternative ordering, we see the impacts of uncertainty on expectations and Agricultural output are of a similar magnitude and timing as estimated with the original model.
+ The key change is that control variables, $W$, enter contemporaneously. In other words, it is assumed other variables in the model can affect climate change uncertainty in the same quarter. Figure \ref{fig:cpulast} shows our results are robust to this alternative ordering, we see the impacts of uncertainty on expectations and Agricultural output are of a similar magnitude and timing as estimated with the original model. Food and beverage manufacturing GDP also falls gradually and reaches its trough at quarter nine, as in the original model, but the estimated fall is larger: 6.1\% in the baseline and 4.8\% in the full sample, compared with 4.1\% and 3.5\% when CPU is ordered first. It remains imprecisely estimated, with the 90\% band excluding zero only at quarter three.
 
-[need to add food and bev. GDP to this figure]
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.92\textwidth]{fig_B_covid_control_cpulast.png}
+\includegraphics[width=0.82\textwidth]{fig_B_covid_control_cpulast.png}
 \caption{Robustness: climate policy uncertainty ordered last}
 \label{fig:cpulast}
 \begin{minipage}{\textwidth}\footnotesize
