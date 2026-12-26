@@ -658,66 +658,68 @@ confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 
+Previous research has estimated the role of the New Zealand dollar as a shock absorber for the New Zealand economy \citep{karagedikli2016happens}.
+Figure~\ref{fig:twiresp} reports the response of the TWI; this is the quarterly per cent change in the
+Reserve Bank of New Zealand's nominal trade-weighted index (TWI-17), averaged from monthly data. The New Zealand
+dollar depreciates by around 3\% within three quarters of a CPU shock and remains 3--5\% lower
+over the following two years. The response is significant at the 68\% level in quarters three to
+six and eight but not at the 90\% level. A depreciation of this kind would raise New Zealand
+dollar returns for exporters and so partly offset the effect of the shock on the agricultural
+sector. This is consistent with the New Zealand dollar acting as a shock absorber for the New Zealand economy.
+
  
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_B_twi_response.png}
+\caption{Response of the trade-weighted exchange rate to a climate policy uncertainty shock}
+\label{fig:twiresp}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Cumulative per cent change in the RBNZ nominal trade-weighted index (TWI-17)
+following a one-standard-deviation increase in the CPU index; a negative value is a depreciation of
+the New Zealand dollar. Specification as in Figure~\ref{fig:main}, with the TWI as the outcome.
+Left column: full sample without a COVID-19 control. Right column: baseline with the COVID-19
+dummy aligned with the outcome date. Dark bands: 68\% confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
  
 
 \subsection{Realised investment and input use}\label{sec:imports}
 
-The survey measures reported in Figure \ref{fig:main} record what farmers intend to do rather than what they spend. To examine whether
-the decline in intentions carries through to realised expenditure/ investment, we estimate the baseline
-specification for two measures of farm investment, building consents for farm buildings  and imports of
-farm machinery; we also look at one measure of input use, imports of fertilisers. The import data are from the Stats NZ
-Harmonised Trade statistics.
+The survey measures reported in Figure \ref{fig:main} record what farmers intend to do rather than what they spend. Next we examine whether
+the decline in intentions carries through to actual on-farm decisions. We focus on two measures of farm investment: building consents for farm buildings  and imports of
+farm machinery. We also look at one measure of input use: imports of fertilisers.  
+All the data used to construct these measures come from Statistics New Zealand's Infoshare and are seasonally-adjusted and the  import data are from the Statistics NZ Harmonised Trade statistics.
 
- Building consents record approved construction of sheds, barns,
-dairy sheds and other farm buildings before work begins, and so are an early indicator of farm
-construction investment. We use the floor area and the number of new farm buildings consented, both sourced from Statistics New Zealand Infoshare; the value of consents
-combines new buildings and alterations. Both series are seasonal, and we seasonally adjust them in the same way as the import series described below.  
+Building consents record approved construction of sheds, barns,
+dairy sheds and other farm buildings. Because they are issued before work begins, they are an early indicator of farm
+construction investment. We examine the impact of climate change uncertainty on the floor area and the number of new farm buildings consented separately. 
 
- We construct a  farm investment in machinery series from imports,\footnote{There is very little domestic production of farm  machinery in New Zealand [this claim needs to be checked]}. The series is an aggregation of the `value for duty' of tractors,
+We construct an investment in farm machinery series from imports,\footnote{There is very little domestic production of farm  machinery in New Zealand [this claim needs to be checked]}. The series is an aggregation of the `value for duty' of tractors,
 harvesting and mowing machinery, soil-preparation machinery and milking machines and is deflated by the Statistics NZ capital goods price index for
-agricultural or forestry machinery. We seasonally adjust the logged series using the robust version of the STL procedure \citep{cleveland1990stl}; more details of the construction of the series are contained in Appendix \ref{sec:appM}.
+agricultural or forestry machinery; more details of the construction of the series are contained in Appendix \ref{sec:appM}.
  
- Fertiliser is a running cost rather than an investment, so we use it to examine
+Fertiliser is a running cost rather than an investment, so we use it to examine
 whether farmers also cut back on inputs. New Zealand imports much of its finished fertiliser, but
 superphosphate is manufactured domestically from imported phosphate rock. We therefore sum imports of finished
 fertilisers   and of phosphate rock.  We seasonally adjust the logged total  and we then
 deflate the value series by the Stats NZ farm expense price index for fertiliser, lime and seeds.
 
-  Each outcome enters the local projections model set out in Equation as the cumulative change in its log
+Each of the aforementioned series enters the local projections model set out in Equation \ref{eq:lp} as an outcome, specifically the cumulative change in its log
 level, $z_{t+h} = 100\,(\ln X_{t+h} - \ln X_{t-1})$, so responses are per cent changes in the
-level. All four series are seasonally adjusted before they enter, so no quarter dummies are added. The controls, the
-lag structure and inference follow the baseline.
+level.  
 
 Figure~\ref{fig:imports} reports the responses. The floor area of farm buildings consented falls
-with a delay. It shows no fall up to quarter two, is 25\% below its pre-shock level at
-quarter six (22\% in the full sample), where the 90\% band excludes zero in both specifications (and also at quarter seven in the baseline), and remains 11--21\% lower
-through quarter twelve in the baseline, with the 68\% bands excluding zero at quarters three, four, six to
-nine and eleven. The average response over quarters two to five is small ($-8.1\%$, $p = 0.31$), while
-the average over quarters six to nine is $-18.8\%$ ($p = 0.10$; $-17.6\%$, $p = 0.10$, in the full
-sample). The number of new farm buildings consented shows a similar delayed fall, reaching 16\% at
-quarter nine (13\% in the full sample); the 90\% band excludes zero at quarters seven and nine in the baseline but at no
-horizon in the full sample, and the average over quarters six to nine is $-12.3\%$ ($p = 0.14$). The real value of consents shows no clear response. The timing, with the
-fall in consents following the trough in investment intentions at quarter five, is consistent with
-intentions translating into fewer construction projects once planning lags have passed, although
-the average effect is only marginally significant.
+with a delay and is is 25\% below its pre-shock level at
+quarter six in our preferred specification (22\% in the full sample with no COVID dummies), where the 90\% band excludes zero in both specifications. The effect is long lasting, with the level of consents still being below zero in quarter 12 (although not statistically different from zero). The number of new farm buildings consented shows a similar delayed fall, although the number of consents recover more quickly than the floor area. The larger impact on floor area as opposedto the number of consents is suggestive that the  impacts are concentrated in larger projects. On both measures the peak impact is in the six to nine quarter range. In This timing,  following the trough in investment intentions at quarter five, is consistent with
+intentions translating into fewer projects once existing projects have been completed.
 
-Real farm machinery imports also fall with a delay. They show no fall up to
-quarter two, are 16\% below their pre-shock level at quarter five and 19\% below at quarter seven in the
+Real farm machinery imports also fall, again with a delay. They show no fall up to
+quarter two, but are 16\% below their pre-shock level at quarter five and 19\% below at quarter seven in the
 baseline (13\% and 15\% in the full sample), and are 29\% lower at quarter twelve (21\% in the full
-sample). The fall at quarter five coincides with the trough in investment intentions. The estimates are
-imprecise, however. The 68\% bands exclude zero at quarters five to seven, eleven and twelve in the
-baseline, but the 90\% band does so only at quarter twelve, and only narrowly; in the full sample no horizon is
-significant at the 90\% level. The average response is $-7.0\%$ over quarters two to five ($p = 0.51$) and
-$-12.9\%$ over quarters six to nine ($p = 0.34$). The path is similar if we use the unadjusted
-series with quarter dummies, or exclude harvesting and mowing machinery and with it lawn mowers,
-although quarter twelve is then no longer significant at the 90\% level. Fertiliser imports show
-no systematic response: the estimates change sign across horizons, neither band excludes zero at any horizon in either
-specification, and the average over quarters two to five is $-3.7\%$ ($p = 0.67$). Both import series are volatile at a quarterly frequency (the standard deviation
-of quarterly growth after seasonal adjustment is about 18\% for farm machinery and 31\% for fertilisers) because
-imports arrive in lumpy shipments, which limits what can be inferred from them. Taken together, the two investment measures point in the same direction as the survey
-evidence, most clearly for farm buildings, but they are noisy enough that we do not regard them
-as establishing that realised investment falls.
+sample). The lagged response is to be expected given the lags between orders being places and machinery actually arriving in New Zealand. The estimated effects are only statistically significant at a 68\% level of confidence.
+
+Fertiliser imports show no systematic response: the estimates change sign across horizons, and neither confidence band excludes zero at any horizon in either specification. Fertiliser application is a more reversible decision than investment in additional buildings or machinery, since it can be adjusted each season and involves little sunk cost. The option value of waiting is therefore small.
 
 \begin{figure}[htbp]
 \centering
@@ -744,6 +746,18 @@ aligned with the outcome date. Specification as in Figure~\ref{fig:main}. Dark b
 % -8.7 (t -2.3). Other checks on the baseline: no EPU / no dairy / no drought, all-commodity
 % index, NZD dairy prices, detrended CPU, p = 4 and 6, HC1, h = 0..20.
 
+There are two key modelling decisions in our analysis. The first was assuming that no other variables in our local projections model affect climate change policy uncertainty contemporaneously. To test the importance of this assumption, we re-estimate the alternative version of the local projections model below:
+
+\begin{equation}\label{eq:lp}
+ z_{i,t+h} = \alpha_h + \beta_h \,\mathrm{CPU}_t + \sum_{l=0}^{5} \Gamma_{h,l}' W_{t-l}
+  + \sum_{l=0}^{5} \delta_{h,l}\, D_{t-l} + \phi_h\, c_{t,h} + u_{t+h},
+ \end{equation}
+
+ 
+
+ The key change is that control variables, $W$, enter contemporaneously. In other words, it is assumed other variables in the model can affect climate change uncertainty in the same quarter. Figure \ref{fig:cpulast} shows our results are robust to this alternative ordering, we see the impacts of uncertainty on expectations and Agricultural output are of a similar magnitude and timing as estimated with the original model.
+
+[need to add food and bev. GDP to this figure]
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.92\textwidth]{fig_B_covid_control_cpulast.png}
@@ -757,60 +771,15 @@ the outcome date. Dark bands: 68\% confidence intervals; light bands: 90\%.
 \end{minipage}
 \end{figure}
 
-\paragraph{Structural VAR.} Appendix~\ref{sec:appsvar} replaces the local projections with a
+A second key modelling choice is the use of local projections methodology as opposed to the structural VAR model.  Appendix~\ref{sec:appsvar} replaces the local projections with a
 recursive structural VAR that contains the same variables, again with CPU ordered first
-(Figure~\ref{fig:svar}). The SVAR gives the same sign and timing for the falls in agricultural
+(Figure~\ref{fig:svar}). We noted earlier that the VAR's parametric
+structure gives more precise estimates at longer horizons, at the cost of possible bias if its
+dynamics are misspecified \citep{li2024local}. Consistent with this, the confidence intervals are tighter in Figure \ref{fig:svar}. The SVAR gives the same sign and timing for the falls in agricultural
 expectations and agricultural GDP, but the effects are smaller and less persistent than in the
-local projections.
+local projections; the effects however, are statistically significant at a 90\% level of confidence. The estimated effect on food and beverage GDP using the SVAR model shows a different dynamic than with local projections: the effect is more long-lived and is still statistically different from zero after 3 years. 
 
-\paragraph{Exchange rate.} The baseline controls for world dairy prices but not for the exchange
-rate through which they are converted into New Zealand dollar returns. If periods of high CPU
-coincided with exchange-rate movements, the estimated responses could partly reflect changes in
-farm-gate returns rather than uncertainty. We therefore add the quarterly per cent change in the
-Reserve Bank of New Zealand's nominal trade-weighted index (TWI-17), averaged from monthly data,
-to the set of lagged controls. Figure~\ref{fig:twi} shows that the responses of investment
-intentions and own-activity expectations are essentially unchanged. Investment intentions reach a
-trough of $-19.8$ net per cent in quarter five, compared with $-20.4$ in the baseline, and the
-average response over quarters two to five is $-10.7$ ($t = -3.1$), against $-10.4$ ($t = -3.9$)
-in the baseline. Own-activity expectations reach $-16.2$ in quarter five ($-16.6$ in the baseline)
-and remain significant at the 90\% level in quarters two, three and five; the average over
-quarters two to five is $-8.6$ ($t = -2.6$). Using the real TWI instead gives almost identical
-results.
-
-Figure~\ref{fig:twiresp} reports the response of the TWI itself, estimated with the same
-specification and expressed as the cumulative per cent change in its level. The New Zealand
-dollar depreciates by around 3\% within three quarters of a CPU shock and remains 3--5\% lower
-over the following two years. The response is significant at the 68\% level in quarters three to
-six and eight but not at the 90\% level. A depreciation of this kind would raise New Zealand
-dollar returns for exporters and so partly offset the effect of the shock on the agricultural
-sector, rather than account for it.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.92\textwidth]{fig_B_twi_control.png}
-\caption{Robustness: controlling for the exchange rate}
-\label{fig:twi}
-\begin{minipage}{\textwidth}\footnotesize
-\textit{Notes:} Responses to a one-standard-deviation increase in the CPU index. Left column:
-baseline, as in the right column of Figure~\ref{fig:main}. Right column: baseline with five lags
-of the quarterly per cent change in the RBNZ nominal trade-weighted index (TWI-17) added to the
-controls. Dark bands: 68\% confidence intervals; light bands: 90\%.
-\end{minipage}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.92\textwidth]{fig_B_twi_response.png}
-\caption{Response of the trade-weighted exchange rate to a climate policy uncertainty shock}
-\label{fig:twiresp}
-\begin{minipage}{\textwidth}\footnotesize
-\textit{Notes:} Cumulative per cent change in the RBNZ nominal trade-weighted index (TWI-17)
-following a one-standard-deviation increase in the CPU index; a negative value is a depreciation of
-the New Zealand dollar. Specification as in Figure~\ref{fig:main}, with the TWI as the outcome.
-Left column: full sample without a COVID-19 control. Right column: baseline with the COVID-19
-dummy aligned with the outcome date. Dark bands: 68\% confidence intervals; light bands: 90\%.
-\end{minipage}
-\end{figure}
+ 
 
 \FloatBarrier
 % =====================================================================================
