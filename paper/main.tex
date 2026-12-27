@@ -53,12 +53,12 @@ emissions were scheduled to enter the Emissions Trading Scheme (ETS)
 in 2013; in 2009, entry was deferred to 2015; in 2012, the start date
 was removed altogether; in 2019, farm-level pricing was promised by
 2025; in 2024, agriculture was removed from the ETS; and in 2025, the
-government abandoned any pricing commitment before 2030. These six
+government abandoned any pricing commitment by 2030. These six
 decisions across four governments has meant the question for farmers has been less about what emissions (or emissions reduction) will cost, and more about whether farmers will need to deal with emissions at all. This creates considerable
 uncertainty for farmers making long-lived decisions about land use,
 herd size, irrigation and on-farm infrastructure. This paper examines
 how climate policy uncertainty affects investment intentions, expectations, and
-economic activity in New Zealand agriculture.  Documenting these effects are important given the importance of agriculture to the New Zealand economy: [document]
+economic activity in New Zealand agriculture.  Documenting these effects are important given the importance of agriculture to the New Zealand economy. In the March 2026 year, food and fibre exports were 82.0 percent of New Zealand’s totoal goods exports \citep{mpi2026sopi}.
 
 Climate policy is particularly susceptible to two sources of
 uncertainty. First, climate change, and therefore the need for abatement in its causes, is politically contested, so
@@ -78,9 +78,9 @@ bloom2009impact}. Real-options models of agricultural investment
 highlight a similar mechanism \citep{dicorato2022investment}.
 
 A growing empirical literature documents the economic consequences
-of uncertainty. In New Zealand, economic and policy uncertainty
+of uncertainty; \cite{castelnuovo2023uncertainty} provides a summary. In New Zealand, economic and policy uncertainty
 has been associated with weaker economic activity and, in particular,
-investment \citep{ryan2024TODO, ryan2025effect}. Internationally,
+investment \citep{ryan2025effect}. Internationally,
 climate policy uncertainty has been linked to lower investment
 and output \citep{gavriilidis2026macroeconomic, basaglia2025climate}. The impact of climate policy uncertainty on agriculture is less well studied. \citet{du2026agricultural} apply rolling-window Granger causality tests between China's climate policy uncertainty index and agricultural fixed-asset investment, using monthly data for 2012 to 2024. They find some periods where the effects of climate policy uncertainty has a negative, and statistically significant, effect on investment. Because the approach tests for predictive causality between two variables, it does not identify the mechanisms through which climate policy uncertainty affects agricultural investment. Nor do they examine whether lower investment ultimately affects agricultural output. % CHECK: full-sample result (CPU does not Granger-cause investment, bootstrap p = 0.675) is from
 % Du et al. Table 3 as reported in a summary of the article; confirm against the paper.
@@ -112,41 +112,45 @@ production is  directly exposed
 to prospective emissions pricing and we clearly identify the channels through which the effects might operate. The experience of New Zealand
 therefore offers insights into the potential economic costs of
 policy uncertainty for other countries seeking to manage
-agricultural greenhouse gas emissions.  Second, we are   the first paper to provide a measure of climate policy uncertainty that
-captures domestic policy developments in New Zealand, rather than
-relying on uncertainty measures constructed for larger economies.
+agricultural greenhouse gas emissions.  Second, we are   the first paper to provide a measure of climate policy uncertainty for  New Zealand.
  
 
- [Road map]
+The remainder of the paper is organised as follows. Section 2 outlines the New Zealand climate policy background and reviews the literature on uncertainty and investment. Section 3 describes the construction of the CPU index and compares its movements with major climate policy developments and with general economic policy uncertainty. Section 4 sets out the data and the local projections methodology. Section 5 presents the main results, as well as our robustness tests. Section 6 concludes.
 % =====================================================================================
-\section{Literature}\label{sec:lit}
+\section{Background and literature review}\label{sec:background}
 % =====================================================================================
 
-% [DISS 1]
-The New Zealand Emissions Trading Scheme began phasing in from 2008, while the Climate Change
-Response (Zero Carbon) Amendment Act 2019 established long-term emissions targets, emission
-budgets and the independent Climate Change Commission. These measures were intended to provide
-a framework for climate policy that was more stable, predictable and able to stand the test of
-time. Simultaneously, specific policies have continued to evolve in this space, especially
-those that concern agricultural emissions policies, discussed further in
-Section~\ref{sec:validation}. The first Emissions Reduction Plan envisaged agricultural
-emissions pricing from 2025 which was then delayed to 2030 before plans to introduce pricing by
-that date were abandoned altogether in 2025 \citep{mfe2026erp2}. These changes do not
-themselves demonstrate an economic effect of uncertainty, but they illustrate why firms making
-long-lived investment and production decisions may have faced an environment in which
-expectations about future rules weren't clear. Policy predictability in New Zealand is not only
-a theoretical concern. Uncertainty can also affect government priorities such as how the NZ ETS
-is defined, with major implications for the market, including investor confidence
-\citep{ccc2024ets}. This was further supported by research from the
-\citet{imf2023selected}, which found that higher policy uncertainty was reflected in sharp
-movements in New Zealand carbon pricing during 2022--2023. Earlier work by the
-\citet{nzpc2018lowemissions} followed a similar line of argument, stating that a stable,
-credible policy environment matters for firms planning the behavioural and structural changes
-required for a lower-emissions transition. These findings suggest that the predictability of
-the policy environment may have economic significance separate from the eventual level or
-stringency of regulation.
+\subsection{The evolving nature of agriculture's obligations under climate change policy}
+ 
 
-% [DISS 2]
+New Zealand's main climate policy instrument is the Emissions Trading Scheme (ETS), which was
+legislated in 2008 and phased in by sector. Agriculture was due to face obligations from 2013, but a
+2009 amendment deferred this to 2015 and a 2012 amendment removed the start date altogether
+\citep{nzgovt2009moderated, mfe2012ets}. The Climate Change Response (Zero Carbon) Amendment Act 2019
+was intended to provide a more stable and predictable framework. It established an independent Climate
+Change Commission, a system of emissions budgets and separate targets for 2050: net zero for most
+greenhouse gases, and a 24--47\% reduction from 2017 levels for biogenic methane, which comes largely
+from livestock.
+
+Policy for agriculture nonetheless continued to change. In 2019 the government and the sector formed
+a partnership, He Waka Eke Noa, to design a farm-level pricing system by 2025, with entry into the
+ETS as the legislated fallback. The partnership reported in 2022 and the government consulted on a
+pricing scheme \citep{mfe2022pricing}, but none was in place when the government changed in 2023. The
+new government removed agriculture from the ETS in 2024, with the aim of pricing emissions by 2030
+instead \citep{nzgovt2024agets}. In 2025 it decided not to proceed with on-farm pricing by 2030, relying instead on new technology and
+industry incentives \citep{mfe2026erp2}, and lowered the 2050 methane target to a 14--24\% reduction
+\citep{nzgovt2025target}. Section~\ref{sec:theindex}
+compares these developments with movements in our index.
+
+New Zealand climate policy has therefore changed repeatedly, and official bodies have raised concerns
+about the uncertainty this creates. The \citet{nzpc2018lowemissions} argued that firms need stable
+and credible climate policy to plan and make long-term decisions. The \citet{ccc2024ets} reported that
+uncertainty about government priorities and plans was affecting market and investor confidence in the
+ETS, and market participants told it that this was undermining investment in decarbonisation and
+forestry. The \citet{imf2023selected} noted that policy uncertainty was among the reasons cited for
+failed ETS auctions and falling carbon prices in 2022--2023. 
+
+\subsection{Literature} 
 Uncertainty and investment have a well-established relationship in economic theory when
 investment decisions involve irreversible costs. \citet{bernanke1983irreversibility}
 established that the value of waiting for additional information in uncertain environments
@@ -710,14 +714,14 @@ level, $z_{t+h} = 100\,(\ln X_{t+h} - \ln X_{t-1})$, so responses are per cent c
 level.  
 
 Figure~\ref{fig:imports} reports the responses. The floor area of farm buildings consented falls
-with a delay and is is 25\% below its pre-shock level at
-quarter six in our preferred specification (22\% in the full sample with no COVID dummies), where the 90\% band excludes zero in both specifications. The effect is long lasting, with the level of consents still being below zero in quarter 12 (although not statistically different from zero). The number of new farm buildings consented shows a similar delayed fall, although the number of consents recover more quickly than the floor area. The larger impact on floor area as opposedto the number of consents is suggestive that the  impacts are concentrated in larger projects. On both measures the peak impact is in the six to nine quarter range. In This timing,  following the trough in investment intentions at quarter five, is consistent with
+with a delay and is 25\% below its pre-shock level at
+quarter six in our preferred specification (22\% in the full sample with no COVID dummies), where the 90\% band excludes zero in both specifications. The effect is long lasting, with the impact on the level of consents still being below zero in quarter 12 (although not statistically different from zero). The number of new farm buildings consented shows a similar delayed fall, although the number of consents recover more quickly than the floor area. The larger impact on floor area as opposedto the number of consents is suggestive that the  impacts are concentrated in larger projects. On both measures the peak impact is in the six to nine quarter range. In This timing,  following the trough in investment intentions at quarter five, is consistent with
 intentions translating into fewer projects once existing projects have been completed.
 
 Real farm machinery imports also fall, again with a delay. They show no fall up to
 quarter two, but are 16\% below their pre-shock level at quarter five and 19\% below at quarter seven in the
 baseline (13\% and 15\% in the full sample), and are 29\% lower at quarter twelve (21\% in the full
-sample). The lagged response is to be expected given the lags between orders being places and machinery actually arriving in New Zealand. The estimated effects are only statistically significant at a 68\% level of confidence.
+sample). The lagged response is to be expected given the lags between orders being places and machinery actually arriving in New Zealand. The estimated effects are only statistically significant at a 68\% level of confidence, apart from the 12th quarter in the baseline model where the effect is statistically significant at a 90\% level of confidence.
 
 Fertiliser imports show no systematic response: the estimates change sign across horizons, and neither confidence band excludes zero at any horizon in either specification. Fertiliser application is a more reversible decision than investment in additional buildings or machinery, since it can be adjusted each season and involves little sunk cost. The option value of waiting is therefore small.
 
@@ -754,7 +758,7 @@ There are two key modelling decisions in our analysis. The first was assuming th
  \end{equation}
 where $\widetilde{W}_t$ contains Economic Policy Uncertainty, world dairy price growth, GDP growth, inflation and the Official Cash Rate.
 
- The key change is that these control variables, $\widetilde{W}$, also enter contemporaneously. In other words, it is assumed other variables in the model can affect climate change uncertainty in the same quarter. Figure \ref{fig:cpulast} shows our results are robust to this alternative ordering. The responses of expectations are of a similar magnitude and timing to those estimated with the original model. Agricultural GDP falls by a similar amount over the first six quarters, but its trough is later and slightly deeper (about 7\% at quarter ten, compared with about 5.5--6\% at quarter four). Food and beverage manufacturing GDP also falls gradually and reaches its trough at quarter nine, as in the original model, but the estimated fall is larger: 6.1\% in the baseline and 4.8\% in the full sample, compared with 4.1\% and 3.5\% when CPU is ordered first. It remains imprecisely estimated, with the 90\% band excluding zero only at quarter three.
+ The key change is that the control variables, $\widetilde{W}$, also enter contemporaneously. In other words, it is assumed other variables in the model can affect climate change uncertainty in the same quarter. Figure \ref{fig:cpulast} shows our results are robust to this alternative ordering. The responses of expectations are of a similar magnitude and timing to those estimated with the original model. Agricultural GDP falls by a similar amount over the first six quarters, but its trough is later and slightly deeper (about 7\% at quarter ten, compared with about 5.5--6\% at quarter four). Food and beverage manufacturing GDP also falls gradually and reaches its trough at quarter nine, as in the original model, but the estimated fall is larger: 6.1\% in the baseline and 4.8\% in the full sample, compared with 4.1\% and 3.5\% when CPU is ordered first. 
 
 \begin{figure}[htbp]
 \centering
@@ -777,7 +781,25 @@ dynamics are misspecified \citep{li2024local}. Consistent with this, the confide
 expectations and agricultural GDP, but the effects are smaller and less persistent than in the
 local projections; the effects however, are statistically significant at a 90\% level of confidence. The estimated effect on food and beverage GDP using the SVAR model shows a different dynamic than with local projections: the effect is more long-lived and is still statistically different from zero after 3 years. 
 
-Finally, one of the control variables, world dairy prices, might be objected to on the grounds that it omits other commid 
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.70\textwidth]{fig_svar_combined.png}
+\caption{Structural VAR: responses of agricultural expectations and output to a climate policy
+uncertainty shock}
+\label{fig:svar}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Recursive SVAR with CPU ordered first: [CPU, EPU, world dairy price growth, GDP
+growth, inflation, OCR, outcome], five lags, drought index (contemporaneous and five lags) as an
+exogenous variable. Left column: full sample without a COVID-19 control. Right column: baseline
+with the COVID-19 dummy. The shock raises CPU by one standard deviation on impact. Survey balances
+are in net per cent; GDP responses are cumulative per cent changes in the level. Dark bands: 68\%
+confidence intervals; light bands: 90\%. Recursive-design wild bootstrap percentile intervals
+with leverage-adjusted residuals, 2,000 replications.
+\end{minipage}
+\end{figure}
+
+Finally, one of the control variables, world dairy prices, might be objected to on the grounds that it omits other important commodities.\footnote{Our initial reluctance to use the overall commodity index was that it included Aluminum and therefore created some consistency issues as we were focused on Agriculture.  }
 Replacing world dairy prices with the ANZ all-commodity index, which has a correlation of 0.93 with the dairy index in growth rates, leaves the results essentially unchanged: the average response of investment intentions over quarters two to five is −10.7, compared with −10.4 in the baseline
 
 \FloatBarrier
@@ -931,57 +953,6 @@ Imports. Countries: OECD, ASEAN and GCC members, China and India.
 \end{minipage}
 \end{table}
 
-% =====================================================================================
-\section{Structural VAR estimates}\label{sec:appsvar}
-% =====================================================================================
-% Figure and numbers: R/20_svar_figs.R (output/tables/svar_fig_irfs.csv).
-
-As an alternative to the local projections, we estimate a recursive structural VAR for each
-outcome. The system contains the same variables as the local projections: the CPU index, the EPU
-index, world dairy price growth, GDP growth, inflation, the OCR and the outcome, in that order,
-with five lags. The drought index enters as an exogenous variable, contemporaneously and with five
-lags, and the baseline adds the COVID-19 dummy. The CPU shock is identified by a Cholesky
-decomposition with CPU ordered first and is scaled to raise the index by one standard deviation on
-impact, so the responses are on the same scale as the local projection estimates. The responses of
-agricultural and food and beverage manufacturing GDP growth are cumulated, so they measure the per
-cent change in the level. Confidence bands are percentile intervals from a recursive-design wild
-bootstrap with 2,000 replications \citep{goncalves2004bootstrapping}. Before resampling, each
-residual is divided by one minus its leverage, the bootstrap analogue of the HC3 standard errors
-used for the local projections.
-
-With CPU ordered first and the same lags, the SVAR and the local projections give identical
-responses on impact. Figure~\ref{fig:svar} shows that the SVAR responses have the same sign and
-timing as the local projections but are smaller and less persistent. Investment intentions fall
-by about 11 points by the third quarter, own-activity expectations by about 12 points and export
-intentions by about 8 points. The falls are significant at the 90 per cent level in quarters three
-to five for investment intentions, quarters two to five for own-activity expectations and quarter
-three for export intentions, and none is significant at that level after the fifth quarter.
-Agricultural GDP falls by about 4 per cent by the third quarter in the baseline (4.6 per cent by
-the fourth quarter in the full sample), significant at the 90 per cent level from impact to the
-third quarter, and then returns towards its pre-shock level. Food and beverage manufacturing GDP
-declines gradually to about 4 per cent below its pre-shock level after three years, but the
-decline is significant at the 90 per cent level only in quarter six of the baseline. The SVAR
-bands are narrower than the local projection bands. This is expected: the VAR's parametric
-structure gives more precise estimates at longer horizons, at the cost of possible bias if its
-dynamics are misspecified \citep{li2024local}. The SVAR therefore confirms the direction and
-timing of the main results, while the local projections point to larger and longer-lasting
-effects.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.70\textwidth]{fig_svar_combined.png}
-\caption{Structural VAR: responses of agricultural expectations and output to a climate policy
-uncertainty shock}
-\label{fig:svar}
-\begin{minipage}{\textwidth}\footnotesize
-\textit{Notes:} Recursive SVAR with CPU ordered first: [CPU, EPU, world dairy price growth, GDP
-growth, inflation, OCR, outcome], five lags, drought index (contemporaneous and five lags) as an
-exogenous variable. Left column: full sample without a COVID-19 control. Right column: baseline
-with the COVID-19 dummy. The shock raises CPU by one standard deviation on impact. Survey balances
-are in net per cent; GDP responses are cumulative per cent changes in the level. Dark bands: 68\%
-confidence intervals; light bands: 90\%. Recursive-design wild bootstrap percentile intervals
-with leverage-adjusted residuals, 2,000 replications.
-\end{minipage}
-\end{figure}
+ 
 
 \end{document}
