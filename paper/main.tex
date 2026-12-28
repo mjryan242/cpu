@@ -58,7 +58,7 @@ decisions across four governments has meant the question for farmers has been le
 uncertainty for farmers making long-lived decisions about land use,
 herd size, irrigation and on-farm infrastructure. This paper examines
 how climate policy uncertainty affects investment intentions, expectations, and
-economic activity in New Zealand agriculture.  Documenting these effects are important given the importance of agriculture to the New Zealand economy. In the March 2026 year, food and fibre exports were 82.0 percent of New Zealand’s totoal goods exports \citep{mpi2026sopi}.
+economic activity in New Zealand agriculture.  Documenting these effects are important given the importance of agriculture to the New Zealand economy. In the March 2026 year, food and fibre exports were 82.0 percent of New Zealand’s total goods exports \citep{mpi2026sopi}.
 
 Climate policy is particularly susceptible to two sources of
 uncertainty. First, climate change, and therefore the need for abatement in its causes, is politically contested, so
@@ -80,9 +80,9 @@ highlight a similar mechanism \citep{dicorato2022investment}.
 A growing empirical literature documents the economic consequences
 of uncertainty; \cite{castelnuovo2023uncertainty} provides a summary. In New Zealand, economic and policy uncertainty
 has been associated with weaker economic activity and, in particular,
-investment \citep{ryan2025effect}. Internationally,
+investment \citep{ryan2025effect} \citet{harris2025macroeconomic}. Internationally,
 climate policy uncertainty has been linked to lower investment
-and output \citep{gavriilidis2026macroeconomic, basaglia2025climate}. The impact of climate policy uncertainty on agriculture is less well studied. \citet{du2026agricultural} apply rolling-window Granger causality tests between China's climate policy uncertainty index and agricultural fixed-asset investment, using monthly data for 2012 to 2024. They find some periods where the effects of climate policy uncertainty has a negative, and statistically significant, effect on investment. Because the approach tests for predictive causality between two variables, it does not identify the mechanisms through which climate policy uncertainty affects agricultural investment. Nor do they examine whether lower investment ultimately affects agricultural output. % CHECK: full-sample result (CPU does not Granger-cause investment, bootstrap p = 0.675) is from
+and output \citep{gavriilidis2026macroeconomic, basaglia2025climate}. The impact of climate policy uncertainty on agriculture is less well studied. \citet{du2026agricultural} apply rolling-window Granger causality tests between China's climate policy uncertainty index and agricultural fixed-asset investment, using monthly data for 2012 to 2024. They find some periods where the effects of climate policy uncertainty has a  statistically significant effect on investment. Because the approach tests for predictive causality between two variables, it does not identify the mechanisms through which climate policy uncertainty affects agricultural investment. Nor do they examine whether lower investment ultimately affects agricultural output. % CHECK: full-sample result (CPU does not Granger-cause investment, bootstrap p = 0.675) is from
 % Du et al. Table 3 as reported in a summary of the article; confirm against the paper.
 
 
@@ -123,128 +123,90 @@ The remainder of the paper is organised as follows. Section 2 outlines the New Z
 \subsection{The evolving nature of agriculture's obligations under climate change policy}
  
 
-New Zealand's main climate policy instrument is the Emissions Trading Scheme (ETS), which was
-legislated in 2008 and phased in by sector. Agriculture was due to face obligations from 2013, but a
-2009 amendment deferred this to 2015 and a 2012 amendment removed the start date altogether
-\citep{nzgovt2009moderated, mfe2012ets}. The Climate Change Response (Zero Carbon) Amendment Act 2019
-was intended to provide a more stable and predictable framework. It established an independent Climate
-Change Commission, a system of emissions budgets and separate targets for 2050: net zero for most
-greenhouse gases, and a 24--47\% reduction from 2017 levels for biogenic methane, which comes largely
-from livestock.
+Agriculture produces about half of New Zealand's gross greenhouse gas emissions (53\% in 2023), largely
+methane from livestock \citep{mfe2025inventory}. Pricing these emissions has been contested for almost
+two decades. Successive governments have accepted that agriculture should contribute to national
+emissions targets, but also that farmers have few ways to reduce emissions and that pricing
+could harm export competitiveness \citep{nzgovt2009cabinet, mfe2012ets}. Policy has moved back and forth
+between these positions, as Table~\ref{tab:policy} shows.
 
-Policy for agriculture nonetheless continued to change. In 2019 the government and the sector formed
-a partnership, He Waka Eke Noa, to design a farm-level pricing system by 2025, with entry into the
-ETS as the legislated fallback. The partnership reported in 2022 and the government consulted on a
-pricing scheme \citep{mfe2022pricing}, but none was in place when the government changed in 2023. The
-new government removed agriculture from the ETS in 2024, with the aim of pricing emissions by 2030
-instead \citep{nzgovt2024agets}. In 2025 it decided not to proceed with on-farm pricing by 2030, relying instead on new technology and
-industry incentives \citep{mfe2026erp2}, and lowered the 2050 methane target to a 14--24\% reduction
-\citep{nzgovt2025target}. Section~\ref{sec:theindex}
-compares these developments with movements in our index.
+\begin{table}[htbp]
+\centering
+\caption{Main decisions on pricing agricultural emissions, 2008--2025}
+\label{tab:policy}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{1.35cm}p{2.0cm}X>{\raggedright\arraybackslash}p{4.9cm}@{}}
+\toprule
+Year & Government & Decision & What farmers could then expect \\
+\midrule
+2008 & Labour-led & Emissions Trading Scheme (ETS) legislated, with agriculture to enter last & Pricing from 2013 \\
+\addlinespace
+2009 & National-led & Entry deferred by two years & Pricing from 2015 \\
+\addlinespace
+2012 & National-led & Start date removed & Pricing only if mitigation technologies were available and competitor countries were acting \\
+\addlinespace
+2019--20 & Labour-led & He Waka Eke Noa partnership set up to design farm-level pricing; ETS entry legislated as the fallback & Pricing from 2025, either on farms or through the ETS \\
+\addlinespace
+2022--23 & Labour-led & Farm-level levy proposed; start date then moved back & Pricing from late 2025 \\
+\addlinespace
+2024 & National-led & Agriculture removed from the ETS & Pricing by 2030, design undecided \\
+\addlinespace
+2025 & National-led & Commitment to pricing by 2030 dropped; 2050 methane target lowered & No date for pricing \\
+\bottomrule
+\end{tabularx}
+\begin{minipage}{\textwidth}\footnotesize
+\vspace{4pt}
+\textit{Sources:} \citet{nzgovt2009cabinet}, \citet{mfe2012ets}, \citet{mfe2022pricing},
+\citet{nzgovt2023levy}, \citet{nzgovt2024agets}, \citet{nzgovt2024cabinet}, \citet{mfe2026erp2} and
+\citet{nzgovt2025target}.
+\end{minipage}
+\end{table}
 
-New Zealand climate policy has therefore changed repeatedly, and official bodies have raised concerns
-about the uncertainty this creates. The \citet{nzpc2018lowemissions} argued that firms need stable
-and credible climate policy to plan and make long-term decisions. The \citet{ccc2024ets} reported that
-uncertainty about government priorities and plans was affecting market and investor confidence in the
-ETS, and market participants told it that this was undermining investment in decarbonisation and
-forestry. The \citet{imf2023selected} noted that policy uncertainty was among the reasons cited for
-failed ETS auctions and falling carbon prices in 2022--2023. 
+The ETS, New Zealand's main climate policy instrument, was legislated in 2008 and phased in by sector.
+Agriculture was to enter in 2013, but this was deferred to 2015 and then, in 2012, left without a date.
+The Climate Change Response (Zero Carbon) Amendment Act 2019 was intended to make policy more
+predictable. It created an independent Climate Change Commission, a system of emissions budgets, and
+2050 targets of net zero for most greenhouse gases and a 24--47\% reduction from 2017 levels for
+biogenic methane. The government and the sector also agreed to design a farm-level alternative to the
+ETS through a partnership, He Waka Eke Noa, with pricing to begin in 2025. In August 2023 the start date
+was moved to the end of 2025 \citep{nzgovt2023levy}, but legislation had not been introduced when the
+government changed later that year. The new government removed agriculture from the ETS in 2024 and
+undertook to price on-farm emissions by 2030 \citep{nzgovt2024agets, nzgovt2024cabinet}. In 2025 it
+dropped that commitment in favour of new technology and industry incentives \citep{mfe2026erp2}, and
+lowered the methane target to a 14--24\% reduction \citep{nzgovt2025target}.
+
+Official bodies have raised concerns about the uncertainty created by New Zealand climate policy more
+generally. The \citet{nzpc2018lowemissions} argued that firms need stable and credible policy to make
+long-term decisions. The \citet{ccc2024ets} reported that uncertainty about government priorities was
+affecting investor confidence in the ETS, and market participants told it that this was undermining
+investment in decarbonisation and forestry. The \citet{imf2023selected} noted that policy uncertainty was
+among the reasons cited for failed ETS auctions and falling carbon prices. 
 
 \subsection{Literature} 
-Uncertainty and investment have a well-established relationship in economic theory when
-investment decisions involve irreversible costs. \citet{bernanke1983irreversibility}
-established that the value of waiting for additional information in uncertain environments
-before committing resources and capital was crucial, especially when those investments were
-expensive to reverse. \citet{dixit1992investment} builds on this by showing how uncertainty and
-sunk investment costs can incentivise firms to delay investment decisions, even when
-opportunities look profitable. In economics, this is known as the real-options mechanism.
-\citet{bloom2007uncertainty} contribute to this argument by providing empirical evidence that
-uncertainty reduces investment when capital is difficult to reverse. In a similar manner,
-\citet{gulen2016policy} find that policy uncertainty is negatively associated with corporate
-investment, which demonstrates the relevance of uncertainty surrounding government decisions
-rather than broader economic conditions. Uncertainty can also influence aggregate economic
-activity. \citet{bloom2009impact} shows that uncertainty shocks can generate an initial
-contraction in investment, hiring, and output, which is followed by a rebound as uncertainty
-diminishes. The effects do not necessarily imply a permanent decline in economic activity
-because firms may respond to the changing information by adjusting the timing of their
-decisions.
+When an investment is costly to reverse and can be postponed, uncertainty raises the value of waiting
+\citep{bernanke1983irreversibility, dixit1992investment}. Firm-level evidence is consistent with this:
+uncertainty makes firms more cautious about investing \citep{bloom2007uncertainty}, and policy
+uncertainty in particular is associated with lower corporate investment, especially where investment is
+harder to reverse \citep{gulen2016policy}. The argument applies naturally to farming, where buildings,
+machinery and land improvements are often specific to one use.  
 
-% [DISS 2]
-Climate policy uncertainty (CPU) is a specific kind of policy uncertainty and is a result of the
-ambiguity surrounding what form and direction climate policy will take. CPU differs from the
-direct economic effects of emissions pricing and regulation by being a more abstract notion
-that concerns the policy environment where firms make decisions. This is an important
-distinction and is relevant for those long-lived investments whose expected profits are
-directly dependent on future costs of emissions or regulatory requirements. This is why
-measuring uncertainty is an empirical challenge. To try and solve this,
-\citet{alexopoulos2015power} developed text-based indicators of general economic and
-policy-specific uncertainty using newspaper coverage, \citet{baker2016measuring} then address
-this problem by developing a newspaper-based Economic Policy Uncertainty (EPU) index, using the
-frequency of articles discussing economic uncertainty and government policy.
-\citet{gavriilidis2021measuring} extends this approach to climate policy, demonstrating how
-newspaper coverage can be used to construct a measure of CPU. Rather than observing uncertainty
-directly, these indices use the prevalence of relevant newspaper discussion as a proxy for
-changes in policy uncertainty over time, although newspaper-based indices may also reflect
-changes in media attention and the salience of policy debates. Theoretical research suggests
-that the soundness of future climate policy is needed for investment decisions; this leads into
-the model of \citet{campiglio2024believe} in which firms form heterogeneous expectations about
-future carbon prices and policymakers' commitment to announced policies, with their findings
-demonstrating how weak policy credibility can influence investment choices and potentially
-incentivise carbon-intensive investments. This shows that firms may respond not just to
-anticipated policy costs but also to uncertainty about whether announced policy settings will
-remain. Empirical evidence increasingly supports the economic relevance of CPU, with
-\citet{basaglia2025climate} finding that climate policy uncertainty negatively affects capital
-expenditure, employment, and innovation for US firms that have greater exposure to
-carbon-intensive activities. Their findings suggest that the effects of CPU may differ according
-to firms' exposure to climate policy. \citet{gavriilidis2026macroeconomic} examine the effects
-of CPU shocks on US economic activity, and their results find that it causes declines in
-investment and R\&D among firms with greater exposure to climate policy uncertainty. The results
-show that CPU can impact both firm-level decisions and aggregate economic outcomes.
+The long timelines associated with climate change means that there is particular uncertainty associated with climate policy  which is whether announced policies will last.
+\citet{campiglio2024believe} model firms that hold different beliefs about future carbon prices, and show
+that weak policy commitment can lead to more carbon-intensive investment. For the United States,
+\citet{basaglia2025climate} find that climate policy uncertainty reduces capital expenditure, employment
+and research and development, with the losses concentrated in emissions-intensive sectors, and
+\citet{gavriilidis2026macroeconomic} find that it lowers output, with larger falls in investment and
+research and development among firms more exposed to climate change. Uncertainty about a policy is
+different from its expected cost, although news can change both at once: a proposal to price agricultural
+emissions may make the future less certain and also raise the costs farmers expect.
+\citet{basaglia2025climate} find that the effect of uncertainty is distinct from that of changes in
+climate policy itself. We cannot separate the two fully, so our estimates are best read as responses to
+news that raises climate policy uncertainty, some of which may also change expected costs.
 
-% [DISS 2]
-New Zealand research establishes that economic uncertainty can have a significant impact on
-domestic activity. \citet{ryan2025effect} examine the effects of uncertainty on output and show
-the importance of investment as a transmission mechanism, while \citet{harris2025macroeconomic}
-find that macroeconomic uncertainty negatively affects business investment, production and
-household consumption. These findings suggest that uncertainty can have a real impact on
-economic decisions within the New Zealand economy, but they do not specifically isolate
-uncertainty surrounding climate policy. Agriculture provides a useful setting for examining
-these relationships because production and investment decisions often involve high fixed costs,
-long planning periods, and limited reversibility. \citet{huttel2010investment} examine
-agricultural investment reluctance in terms of irreversibility and capital-market constraints
-and use that to demonstrate why farm investment decisions may be sensitive to uncertainty.
-Related real-options models consider how uncertainty can affect the timing and scale of
-agricultural investment with producers responding to an uncertain policy environment before
-they have the relevant information \citep{dicorato2022investment}. These characteristics suggest
-agricultural producers may change their investment intentions due to uncertainty before the
-changes are reflected in output or investment. For example, if there is uncertainty around
-future emissions pricing, a farmer might postpone investments in farm expansion until the policy
-requirements become clearer. This affects business confidence and investment intentions before
-the decisions are even reflected in actual investment expenditure or production.
-\citet{du2026agricultural} are an example of more recent evidence that connects climate policy
-uncertainty directly to agricultural investment. They examine the relationship between CPU and
-agricultural investment in China and identify a mostly negative, time-varying relationship which
-is strong during periods of policy uncertainty. Although China's institutional and agricultural
-systems are very different from New Zealand's, the study implies that the
-uncertainty--investment relationship extends to agricultural production systems. New Zealand's
-agricultural sector provides a distinctive setting because of its central role in the economy,
-and decisions surrounding agricultural emissions pricing, mitigation technologies and land use
-may affect expectations about future production costs and investment returns. Moreover, this
-means that the effects of uncertainty may first become visible in forward-looking indicators,
-such as business confidence, own-activity expectations and investment intentions, before they
-are reflected in realised production or borrowing. Examining these measures alongside aggregate
-economic outcomes may provide additional insight into how CPU is associated with economic
-activity. While existing research establishes the economic consequences of uncertainty and
-provides growing international evidence on climate policy uncertainty, relatively little is
-known about its effects in New Zealand, particularly within agriculture. This paper builds on
-these literatures by examining the responses of
-% REFRAME: dissertation read "aggregate economic activity and agricultural output,
-% expectations, and intended investment"
-agricultural output, expectations, and intended investment to a New Zealand-specific measure of
-CPU.
-% TODO: add the agricultural economics literature AJARE referees will expect (farm investment
-% under policy and price uncertainty; Australian/NZ agricultural emissions policy; survey-based
-% expectations in agriculture).
+Evidence on how climate policy uncertainty affects farmers is limited, and it does not all point the same way.
+For China, \citet{du2026agricultural} find no predictive effect of climate policy uncertainty on
+agricultural investment over their full sample. In shorter windows the effect is sometimes negative and
+sometimes positive. 
 
 % =====================================================================================
 \section{The New Zealand Climate Policy Uncertainty Index}\label{sec:index}
