@@ -25,7 +25,8 @@ Two versions are reported:
 | `R/04_phaseB.R` | Main model, robustness checks, pooled h = 2–5 estimates |
 | `R/05_fig_covid_control.R` | Full-sample vs baseline figures (CPU first and CPU last) |
 | `R/06_fig_cpu_index.R` | CPU index figure |
-| `R/19_fig_cpu_epu.R` | CPU index against EPU and the Basaglia et al. (2025) New Zealand index |
+| `R/19_fig_cpu_epu.R` | CPU index against EPU |
+| `R/23_fig_cpu_basaglia.R` | CPU index against the Basaglia et al. (2025) New Zealand index |
 | `R/24_basaglia_appendix.R` | Appendix results using the Basaglia et al. (2025) index |
 | `R/lp_functions.R`, `R/plot_functions.R` | Local-projection estimator and plotting helpers |
 | `R/extract_rbnz_fig3.py` | Recovers the soil-dryness series from Figure 3 of RBNZ Analytical Note AN2026/08 |
