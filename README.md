@@ -25,6 +25,8 @@ Two versions are reported:
 | `R/04_phaseB.R` | Main model, robustness checks, pooled h = 2–5 estimates |
 | `R/05_fig_covid_control.R` | Full-sample vs baseline figures (CPU first and CPU last) |
 | `R/06_fig_cpu_index.R` | CPU index figure |
+| `R/19_fig_cpu_epu.R` | CPU index against EPU and the Basaglia et al. (2025) New Zealand index |
+| `R/24_basaglia_appendix.R` | Appendix results using the Basaglia et al. (2025) index |
 | `R/lp_functions.R`, `R/plot_functions.R` | Local-projection estimator and plotting helpers |
 | `R/extract_rbnz_fig3.py` | Recovers the soil-dryness series from Figure 3 of RBNZ Analytical Note AN2026/08 |
 | `data/raw_new/` | Soil-dryness and drought-episode series extracted from that figure |
@@ -38,6 +40,8 @@ The estimation panels (`data/panel.csv`, `data/panel_b.csv`) are **not included*
 - `../final/sector_gdp.csv`: Stats NZ GDP(P) by industry, seasonally adjusted, quarter-on-quarter %.
 - `../final/commodity prices.csv`: ANZ Commodity Price Index, monthly (world-price and NZD terms).
 - `../final/New_Zealand_EPU_Data (1).xlsx`: NZ Economic Policy Uncertainty from policyuncertainty.com.
+
+`data/raw_new/basaglia_cpu_nz_monthly.csv` is the monthly New Zealand climate policy uncertainty series of Basaglia et al. (2025), *Climate policy uncertainty and firms' and investors' behavior*, from policyuncertainty.com.
 
 The soil-dryness index is from Chipeniuk, Jacob & Turnip (2026), *El Niño, droughts and the New Zealand business cycle*, RBNZ Analytical Note AN2026/08, Figure 3.
 

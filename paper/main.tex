@@ -423,18 +423,28 @@ changes in the two indices are essentially uncorrelated (correlation $-0.03$). T
 suggest that the CPU index is not simply reproducing movements in general economic policy
 uncertainty but captures uncertainty associated with climate policy developments. Nevertheless,
 because the two indices share a common trend, we include the EPU index as a control in the
-local projections, so that the CPU shocks are identified net of fluctuations in general economic policy uncertainty
+local projections, so that the CPU shocks are identified net of fluctuations in general economic policy uncertainty.
+
+Figure~\ref{fig:cpuepu} also plots the New Zealand climate policy uncertainty series from the cross-country dataset of
+\citet{basaglia2025climate}, which is also newspaper-based but uses different search terms. Averaged to
+quarterly frequency, it has a correlation with our index of 0.82 in levels and 0.39 in quarterly changes over
+2000Q1--2025Q4. Part of the correlation in levels reflects a common rise after 2017, but the two are also
+positively correlated before 2017 (0.60) and from 2017 onwards (0.67). Both rise in late 2006, around the Zero
+Carbon Act and before the 2023 election. They differ most from late 2024, when their index rises sharply and
+ours does not. Appendix~\ref{sec:appbas} repeats our analysis using their index.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{fig_cpu_vs_epu.png}
-\caption{New Zealand climate policy uncertainty and economic policy uncertainty, 2000Q1--2025Q4}
+\caption{New Zealand climate policy uncertainty indices and economic policy uncertainty, 2000Q1--2025Q4}
 \label{fig:cpuepu}
 \begin{minipage}{\textwidth}\footnotesize
-\textit{Notes:} Quarterly. The CPU index is as in Figure~\ref{fig:cpu}. The EPU index is the
+\textit{Notes:} Quarterly. The CPU index of this paper is as in Figure~\ref{fig:cpu}. The second CPU index is the
+New Zealand series of \citet{basaglia2025climate}, averaged over the months of each quarter. The EPU index is the
 news-based New Zealand Economic Policy Uncertainty index of \citet{ali2022economic}, averaged over
-the months of each quarter. Both series are standardised to a mean of zero and a standard
-deviation of one over 2000Q1--2025Q4. Correlation: 0.50 in levels, $-0.03$ in quarterly changes.
+the months of each quarter. All series are standardised to a mean of zero and a standard
+deviation of one over 2000Q1--2025Q4. Correlation of our index with EPU: 0.50 in levels, $-0.03$ in quarterly
+changes; with the Basaglia et al.\ index: 0.82 in levels, 0.39 in quarterly changes.
 ETS: Emissions Trading Scheme; ERP: Emissions Reduction Plan; HWEN: He Waka Eke Noa.
 \end{minipage}
 \end{figure}
@@ -762,7 +772,14 @@ with leverage-adjusted residuals, 2,000 replications.
 \end{figure}
 
 Finally, one of the control variables, world dairy prices, might be objected to on the grounds that it omits other important commodities.\footnote{Our initial reluctance to use the overall commodity index was that it included Aluminum and therefore created some consistency issues as we were focused on Agriculture.  }
-Replacing world dairy prices with the ANZ all-commodity index, which has a correlation of 0.93 with the dairy index in growth rates, leaves the results essentially unchanged: the average response of investment intentions over quarters two to five is −10.7, compared with −10.4 in the baseline
+Replacing world dairy prices with the ANZ all-commodity index, which has a correlation of 0.93 with the dairy index in growth rates, leaves the results essentially unchanged: the average response of investment intentions over quarters two to five is $-10.7$, compared with $-10.4$ in the baseline.
+
+We also repeat the analysis with the New Zealand climate policy uncertainty series of \citet{basaglia2025climate} in
+place of our index (Appendix~\ref{sec:appbas}). Investment intentions again fall most at quarter five, by about half
+as much as with our index, and the 90\% band excludes zero in that quarter only. Own-activity expectations and
+export intentions also fall, but these responses are significant only at the 68\% level. Total GDP falls by more
+than it does with our index, by up to 3\%, and the response is significant at the 90\% level at several horizons from
+quarter eight.
 
 \FloatBarrier
 % =====================================================================================
@@ -916,5 +933,81 @@ Imports. Countries: OECD, ASEAN and GCC members, China and India.
 \end{table}
 
  
+
+\clearpage
+\section{Results using the index of Basaglia et al. (2025)}\label{sec:appbas}
+
+This appendix repeats Figures~\ref{fig:cpuepu}--\ref{fig:imports} with the New Zealand climate policy
+uncertainty series of \citet{basaglia2025climate} in place of our index. Their monthly series is averaged to
+quarterly frequency and standardised over 2000Q1--2025Q4, as ours is. Nothing else changes: the sample,
+controls, lags, COVID-19 dummy and standard errors are those of the main results.
+
+The response of investment intentions has the same shape and timing as in the main results. It is largest
+at quarter five, where the 90\% band excludes zero in both specifications, but at about 10 points it is half
+the size of the response to our index (about 20 points). Own-activity expectations and export intentions also
+fall over the first six quarters, but only the 68\% bands exclude zero, and only at a few horizons. The
+responses of agricultural GDP, farm building consents and farm machinery imports are again negative and mostly
+imprecise, although the fall in consents comes later, and fertiliser imports again show no systematic response. One difference is that total GDP falls by up to 3\%, and its 90\% band excludes zero at
+several horizons from quarter eight.
+
+Weaker responses are to be expected if the alternative index is a noisier measure of the same uncertainty.
+It is based on monthly counts that are zero in 20 of the 312 months, and its quarterly changes are about 1.6
+times as variable as those of our index.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{fig_A_bas_epu.png}
+\caption{Climate policy uncertainty (Basaglia et al.) and economic policy uncertainty, 2000Q1--2025Q4}
+\label{fig:basepu}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} As Figure~\ref{fig:cpuepu}, with the New Zealand series of \citet{basaglia2025climate} in place
+of our index. Correlation: 0.61 in levels, 0.04 in quarterly changes.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_A_bas_surveys.png}
+\caption{Responses of agricultural expectations, using the Basaglia et al. index}
+\label{fig:bassurveys}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} As Figure~\ref{fig:main}, with the New Zealand series of \citet{basaglia2025climate} in place of
+our index. Responses to a one-standard-deviation increase in that series. Dark bands: 68\% confidence
+intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{fig_A_bas_gdp.png}
+\caption{Responses of agriculture, food and beverage manufacturing and total GDP, using the Basaglia et al. index}
+\label{fig:basgdp}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} As Figure~\ref{fig:gdp}, with the New Zealand series of \citet{basaglia2025climate} in place of
+our index. Dark bands: 68\% confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_A_bas_twi.png}
+\caption{Response of the trade-weighted exchange rate, using the Basaglia et al. index}
+\label{fig:bastwi}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} As Figure~\ref{fig:twiresp}, with the New Zealand series of \citet{basaglia2025climate} in place of
+our index. Dark bands: 68\% confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.84\textwidth]{fig_A_bas_invest.png}
+\caption{Responses of farm building consents and farm machinery and fertiliser imports, using the Basaglia et al. index}
+\label{fig:basinvest}
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} As Figure~\ref{fig:imports}, with the New Zealand series of \citet{basaglia2025climate} in place of
+our index. Dark bands: 68\% confidence intervals; light bands: 90\%.
+\end{minipage}
+\end{figure}
 
 \end{document}
